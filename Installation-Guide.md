@@ -1,5 +1,5 @@
-## 1. Download the release
-   1. Download the latest `Ironmon-Tracker-X.Y.Z.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest)
+## 1. Download the latest release
+   1. Download the latest `Ironmon-Tracker-#.#.#.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest)
    2. Move the extracted folder somewhere easy to find; anywhere is fine
    3. **If you are Upgrading your tracker** from a previous version, move the following files from your old Ironmon Tracker folder to the new release folder, choose 'Yes' to overwrite
       - `Settings.ini` - This file keeps all of your Tracker settings and themes
