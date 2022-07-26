@@ -8,4 +8,4 @@
 - Manage Settings/Controls
 - Manage Themes
 - FAQ / Error help
-- Version Changelog
+- [Version Changelog](https://github.com/besteon/Ironmon-Tracker/wiki/Version-Changelog)
