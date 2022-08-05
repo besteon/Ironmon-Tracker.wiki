@@ -1,3 +1,15 @@
+## 0.6.x - Code Optimizations & Information Look up
+### Version 0.6.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v0.6.0)
+- New Pokémon icon set with updated visuals for the pixel images
+- All abilities that activate during battle are now properly tracked
+- Wild encounters for each route are now tracked with a full info database available for each route
+- Last damage received by an attack is noted for you during battle
+- Detrimental status icons are now shown on the Tracker screen
+- Localization of France, Spain, and Italy game data is now shown on the Tracker
+- Brand new Tracker navigation menu for changing the settings
+   - You can also estimate your Pokémon's potential strength (similar to IVs) in Gameplay Options
+- Several bug fixes and visual improvements
+
 ## 0.5.x - Code Optimizations & Information Look up
 ### Version 0.5.4 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v0.5.4)
 - Support for Spanish and French versions of Fire Red
