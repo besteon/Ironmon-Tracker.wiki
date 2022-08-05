@@ -5,8 +5,8 @@
 - Wild encounters for each route are now tracked with a full info database available for each route
 - Last damage received by an attack is noted for you during battle
 - Detrimental status icons are now shown on the Tracker screen
-- Localization of France, Spain, and Italy game data is now shown on the Tracker
-- Brand new Tracker navigation menu for changing the settings
+- Localization of France, German, Italy, and Spain game data is now shown on the Tracker
+- A brand new Tracker navigation menu for changing the settings
    - You can also estimate your Pokémon's potential strength (similar to IVs) in Gameplay Options
 - Several bug fixes and visual improvements
 
