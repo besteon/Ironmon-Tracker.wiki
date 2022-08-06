@@ -7,7 +7,10 @@
    1. Depending on what version you are upgrading from, the timing for *when* you perform the upgrade is important:
       - From any version **0.5.2 and older**: Wait until after you finish your entire current game playthrough before upgrading
       - From version **0.5.3 or newer**: You can upgrade at any time, even in the middle of a playthrough, but only outside of battle. End any current battles first and save your game
-   2. To perform the upgrade: Simply replace all your old Tracker files with the new ones; it's safe to overwrite
+   2. To perform the upgrade: 
+      1. Close the Lua Console if it's still open
+      2. Replace all your old Tracker files with the new ones; it's safe to overwrite
+      3. Open the Lua Console back up
    3. Upgrading will preserve all of your Tracker's Settings, Themes, and any tracked data (TDAT) for your current game session
 
 ## 2. Load the Ironmon Tracker script
@@ -25,4 +28,5 @@
 ## 3. Setup the Ironmon Tracker
    1. The Ironmon Tracker should now be loaded an appear on Bizhawk. If not, make sure your game isn't paused
    2. Click the Gear icon ![image](https://user-images.githubusercontent.com/4258818/181112754-0fdc3514-c2bc-4842-9dc6-1e0447f57939.png) near the top of the Ironmon Tracker to change options and customize your Tracker's theme
-   3. If you want to use the quick-load feature to load up the next seed, then set the `ROMS_FOLDER` to the folder with all of your game ROMs/seeds. Quick-load activates when you press `A + B + SELECT + START` all at once on your controller
+   3. If you want to use the quick-load feature to load up the next seed, then set the `ROMS_FOLDER` to the folder with all of your game ROMs/seeds.
+      - Quick-load activates when you press `A + B + SELECT + START` all at once on your controller
