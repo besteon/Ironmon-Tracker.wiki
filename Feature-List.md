@@ -26,7 +26,11 @@ Note: If you want to use your controller to toggle stat prediction markers on op
 
 **Move Info Look-up**: Click on any move to learn more details about that move. This will often provide useful and cool details about the move you might not otherwise have known existed.
 
+   > ![image](https://user-images.githubusercontent.com/4258818/181117644-8e37257e-6645-4bdb-97bb-9f4359097095.png)
+
 **Route Info Look-up**: While fighting a wild Pokémon, you can click on the route icon on the tracker to see more information about that particular route. It will show you each unique Pokémon species you've encountered thus far, as well as the original encounter rates you'd find in the base game (like in a walkthrough).
+
+   > ![image](https://user-images.githubusercontent.com/4258818/183269070-4ab20627-1364-47c1-ba99-b20115cc5609.png)
 
 ## Other Features
 **Quick-load a new randomized seed**:
