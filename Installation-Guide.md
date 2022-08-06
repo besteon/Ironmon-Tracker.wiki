@@ -1,16 +1,26 @@
 ## 1. Download the latest release
-   1. Download the latest `Ironmon-Tracker-#.#.#.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest)
-   2. Move the **entire extracted folder ** somewhere easy to find; anywhere is fine
-   3. If you are **Upgrading your tracker from a previous version**, simply replace all your old files with the new ones; it's safe to overwrite
-      - Upgrading will preserve all of your Tracker's Settings, Themes, and any tracked data (TDAT) for your current game session
+   1. Download the latest `Ironmon-Tracker-#.#.#.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
+   2. Extract the contents of the `.zip` file using a program such as 7-zip, or right-click "Extract All" in Windows
+   3. _Optional_: Move the entire folder somewhere easy to find, such as "My Documents"
+
+### Upgrading from an older tracker version?
+   1. Depending on what version you are upgrading from, the timing for *when* you perform the upgrade is important:
+      - From any version **0.5.2 and older**: Wait until after you finish your entire current game playthrough before upgrading
+      - From version **0.5.3 or newer**: You can upgrade at any time, even in the middle of a playthrough, but only outside of battle. End any current battles first and save your game
+   2. To perform the upgrade: Simply replace all your old Tracker files with the new ones; it's safe to overwrite
+   3. Upgrading will preserve all of your Tracker's Settings, Themes, and any tracked data (TDAT) for your current game session
 
 ## 2. Load the Ironmon Tracker script
    1. Open [Bizhawk 2.8+](https://github.com/TASEmulators/BizHawk/releases/latest/) (EmuHawk.exe) and open a Pokémon game ROM
    2. On Bizhawk, click `Tools -> Lua Console`
-      - If there are any existing Ironmon Tracker scripts, highlight them one at a time and remove them: click the `X` icon button or press the `Delete` key
-   3. Click the folder icon or click `Script -> Open Script...`
-      - ![image](https://user-images.githubusercontent.com/4258818/180903784-0690f15c-6327-477f-9930-cf07bb07a2d3.png) _(Be careful not to click the New file icon)_
-   4. Locate and select the `Ironmon-Tracker.lua` script file from the new Ironmon-Tracker release folder you downloaded, and open it
+      - ![image](https://user-images.githubusercontent.com/4258818/183259257-36493551-bfa0-46df-92c9-d19903bfd68f.png)
+
+   3. If there are any existing Ironmon Tracker scripts, highlight them one at a time and remove them: click the `X` icon button or press the `Delete` key
+   4. Click the folder icon or click `Script -> Open Script...`
+      - ![image](https://user-images.githubusercontent.com/4258818/183259130-f312bb3b-2454-44e6-85fc-d6e425308367.png)
+      - Note: Be careful not to click the New file icon by accident!
+   5. Locate and select the `Ironmon-Tracker.lua` script file from the new Ironmon-Tracker release folder you downloaded, and open it
+      - ![image](https://user-images.githubusercontent.com/4258818/183259095-5a1f0f20-e4b4-4a6c-9031-a6b1684a1980.png)
 
 ## 3. Setup the Ironmon Tracker
    1. The Ironmon Tracker should now be loaded an appear on Bizhawk. If not, make sure your game isn't paused
