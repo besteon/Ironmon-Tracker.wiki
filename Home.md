@@ -1,10 +1,11 @@
-## Welcome to the Ironmon-Tracker wiki!
+## Welcome to the Ironmon-Tracker wiki
 
 (Work-in-progress)
 
 - [Installation Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide)
 - [Quickstart User's Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Quickstart-Guide)
-   - How-to: Quick-load next seed
+- [Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
+   - [How-to: Quick-load next seed](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#other-features)
 - Manage Settings/Controls
 - Manage Themes
 - FAQ / Error help
