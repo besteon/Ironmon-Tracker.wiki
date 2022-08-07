@@ -1,6 +1,7 @@
 ## 1. Download the latest release
    1. Download the latest `Ironmon-Tracker-#.#.#.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
    2. Extract the contents of the `.zip` file using a program such as 7-zip, or right-click "Extract All" in Windows
+      > ![image](https://user-images.githubusercontent.com/4258818/183269527-9e8b8818-0fde-47a1-a61b-9378f98eeec3.png)
    3. _Optional_: Move the entire folder somewhere easy to find, such as "My Documents"
 
 ### Upgrading from an older tracker version?
@@ -16,14 +17,13 @@
 ## 2. Load the Ironmon Tracker script
    1. Open [Bizhawk 2.8+](https://github.com/TASEmulators/BizHawk/releases/latest/) (EmuHawk.exe) and open a Pokémon game ROM
    2. On Bizhawk, click `Tools -> Lua Console`
-      - ![image](https://user-images.githubusercontent.com/4258818/183259257-36493551-bfa0-46df-92c9-d19903bfd68f.png)
+      > ![image](https://user-images.githubusercontent.com/4258818/183259257-36493551-bfa0-46df-92c9-d19903bfd68f.png)
 
    3. If there are any existing Ironmon Tracker scripts, highlight them one at a time and remove them: click the `X` icon button or press the `Delete` key
    4. Click the folder icon or click `Script -> Open Script...`
-      - ![image](https://user-images.githubusercontent.com/4258818/183259130-f312bb3b-2454-44e6-85fc-d6e425308367.png)
-      - Note: Be careful not to click the New file icon by accident!
+      > ![image](https://user-images.githubusercontent.com/4258818/183259130-f312bb3b-2454-44e6-85fc-d6e425308367.png)
    5. Locate and select the `Ironmon-Tracker.lua` script file from the new Ironmon-Tracker release folder you downloaded, and open it
-      - ![image](https://user-images.githubusercontent.com/4258818/183259095-5a1f0f20-e4b4-4a6c-9031-a6b1684a1980.png)
+      > ![image](https://user-images.githubusercontent.com/4258818/183259095-5a1f0f20-e4b4-4a6c-9031-a6b1684a1980.png)
 
 ## 3. Setup the Ironmon Tracker
    1. The Ironmon Tracker should now be loaded an appear on Bizhawk. If not, make sure your game isn't paused
