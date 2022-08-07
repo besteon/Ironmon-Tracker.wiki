@@ -30,3 +30,7 @@
    2. Click the Gear icon ![image](https://user-images.githubusercontent.com/4258818/181112754-0fdc3514-c2bc-4842-9dc6-1e0447f57939.png) near the top of the Ironmon Tracker to change options and customize your Tracker's theme
    3. If you want to use the quick-load feature to load up the next seed, then set the `ROMS_FOLDER` to the folder with all of your game ROMs/seeds.
       - Quick-load activates when you press `A + B + SELECT + START` all at once on your controller
+
+## 4. Start Playing!
+   1. Now that you've got everything setup, you're ready to start playing and enjoy using the Tracker.
+   2. If this is your first time using it, check out the [Quickstart Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Quickstart-Guide) to learn more about the type of information that it shows as well as all of it's features
