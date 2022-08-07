@@ -1,7 +1,7 @@
 ## 1. Download the latest release
    1. Download the latest `Ironmon-Tracker-#.#.#.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
    2. Extract the contents of the `.zip` file using a program such as 7-zip, or right-click "Extract All" in Windows
-      > ![image](https://user-images.githubusercontent.com/4258818/183269527-9e8b8818-0fde-47a1-a61b-9378f98eeec3.png)
+      > ![image](https://user-images.githubusercontent.com/4258818/183278070-f7ff3d40-8254-4aeb-90ca-b7acbeef7a80.png)
    3. _Optional_: Move the entire folder somewhere easy to find, such as "My Documents"
 
 ### Upgrading from an older tracker version?
