@@ -35,7 +35,7 @@ Note: If you want to use your controller to toggle stat prediction markers on op
 ## Other Features
 **Quick-load a new randomized seed**:
 You can create a bunch of seeds (ROMs) ahead of time, and then use a button combination to instantly restart your game to load the next seed in order. To setup this feature, you'll need to:
-   1. Tell the Tracker where your ROMs folder is, the folder that contains all your randomized seeds. Click the Gear icon ![image](https://user-images.githubusercontent.com/4258818/181112754-0fdc3514-c2bc-4842-9dc6-1e0447f57939.png) near the top of the Ironmon Tracker, then click on **Tracker Setup**.
+   1. Tell the Tracker where your ROMs folder is, the folder that contains all your randomized seeds. Click the Gear icon ![image](https://user-images.githubusercontent.com/4258818/181112754-0fdc3514-c2bc-4842-9dc6-1e0447f57939.png) near the top of the Ironmon Tracker, then click on **Tracker Setup**. Then click on the "Roms Folder" button and select any of your seeds in the folder you want to set, the tracker will set that folder as the Roms Folder setting.
    2. Next, make sure all of your seeds are in a numerical order. For example: you can start at 13 with a file name like `kaizo13.gba`. Pressing the button combination would then load `kaizo14.gba`. Press it again and `kaizo15.gba` is loaded, and so on.
    3. By default, quick-load activates when you press `A + B + SELECT + START` all at once on your controller. You can change this button combination in Tracker Setup -> Edit Controls. Be careful about making it too easy to activate, or you may accidentally restart your game.
 
