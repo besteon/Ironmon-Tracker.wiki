@@ -8,5 +8,5 @@ _(Work-in-progress)_
    - [How-to: Quick-load next seed](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#other-features)
 - Manage Settings/Controls
 - Manage Themes
-- FAQ / Error help
+- [FAQ / Troubleshooting](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ---Troubleshooting)
 - [Version Changelog](https://github.com/besteon/Ironmon-Tracker/wiki/Version-Changelog)
