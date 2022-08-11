@@ -9,7 +9,7 @@ _(Work-in-progress)_
 
 ## Additional Information
 - [Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
-   - [How-to: Quick-load next seed](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#other-features)
-   - Manage Themes
+   - [How-to: Quick-load next seed](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#quick-load-a-new-randomized-seed)
+   - [Customizing Tracker Themes](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#themes)
 - [FAQ / Troubleshooting](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ---Troubleshooting)
 - [Version Changelog](https://github.com/besteon/Ironmon-Tracker/wiki/Version-Changelog)
