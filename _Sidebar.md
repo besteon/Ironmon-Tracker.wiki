@@ -1,0 +1,14 @@
+## Getting Started
+
+[Installation Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide)
+
+[Quickstart User's Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Quickstart-Guide)
+
+## Additional Information
+
+[Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
+   - [How-to: Quick-load next seed](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#other-features)
+
+[FAQ / Troubleshooting](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ---Troubleshooting)
+
+[Version Changelog](https://github.com/besteon/Ironmon-Tracker/wiki/Version-Changelog)
