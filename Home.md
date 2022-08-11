@@ -5,7 +5,7 @@ _(Work-in-progress)_
 ## Getting Started
 - [Installation Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide)
 - [Quickstart User's Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Quickstart-Guide)
-- [Manage Settings/Controls](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings)
+- [Tracker Settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings)
 
 ## Additional Information
 - [Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
