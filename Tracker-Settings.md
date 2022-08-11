@@ -30,7 +30,7 @@
 - Use the "Export button to get a string to copy and share with others!
 - Click on a color to edit it individually, a preview will be shown of the tracker screen as you edit the color.
 
-  > ![image](https://user-images.githubusercontent.com/106463662/184141971-a91bf738-6899-4615-b866-10a05018aebe.png)
+  > ![image](https://user-images.githubusercontent.com/4258818/184210553-585ad7ed-6de4-49e0-ac8f-951a6571c177.png)
 
 ### Manage Tracked Data
 
