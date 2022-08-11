@@ -4,6 +4,10 @@
 - [Installation Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide)
 - [Quickstart User's Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Quickstart-Guide)
 - [Tracker Settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings)
+   - [Tracker Setup](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#tracker-setup)
+   - [Gameplay Options](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#gameplay-options)
+   - [Customize Theme](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#customize-theme)
+   - [Manage Tracked Data](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#manage-tracked-data)
 
 ## Additional Information
 - [Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
