@@ -4,9 +4,9 @@ _(Work-in-progress)_
 
 - [Installation Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide)
 - [Quickstart User's Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Quickstart-Guide)
+- [Manage Settings/Controls](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings)
 - [Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
    - [How-to: Quick-load next seed](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#other-features)
-- Manage Settings/Controls
-- Manage Themes
+   - Manage Themes
 - [FAQ / Troubleshooting](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ---Troubleshooting)
 - [Version Changelog](https://github.com/besteon/Ironmon-Tracker/wiki/Version-Changelog)
