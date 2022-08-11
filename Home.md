@@ -1,5 +1,7 @@
 # Welcome to the Ironmon-Tracker wiki
 
+This wiki documents various features and options available with the Ironmon-Tracker, with some guides on setting it all up!
+
 ## Getting Started
 - [Installation Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide)
 - [Quickstart User's Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Quickstart-Guide)
