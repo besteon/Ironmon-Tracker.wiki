@@ -4,6 +4,8 @@
 
 [Quickstart User's Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Quickstart-Guide)
 
+[Tracker Settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings)
+
 ## Additional Information
 
 [Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
