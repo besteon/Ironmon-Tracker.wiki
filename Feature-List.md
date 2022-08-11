@@ -7,11 +7,11 @@
 
 **Stat Prediction**: Enemy Pokémon stats are unknown, but you can mark a prediction on which stats may be high or low by adding a + or - icon to the appropriate stat. This is accomplished on the enemy Pokémon by cycling through the stats with the L button and toggling the prediction with the R button.
 
-Note: If you want to use your controller to toggle stat prediction markers on opponent Pokémon, set "Button Mode" in the in-game options to "LR" to prevent the help menu from displaying.
+  - Note: If you want to use your controller to toggle stat prediction markers on opponent Pokémon, set "Button Mode" in the in-game options to "LR" to prevent the help menu from displaying.
 
 **Healing items**: The tracker displays the number of healing items on hand in the bag and what percentage of max HP of the currently displayed Pokémon those items will heal by.
 
-**Move effectiveness**: Moves that are super effective or not very effective against the opposing Pokémon will display one or two chevrons next to the move's power stat. Moves that are completely ineffective will display a red `X`.
+**Move effectiveness**: Moves that are super effective or not very effective against the opposing Pokémon will display one or two chevrons next to the move's power stat. Moves that are completely ineffective will display an `X` instead.
 
 **Attack type icons**: Icons for moves that are physical or special attack types can be displayed next to the move name.
 
@@ -32,21 +32,17 @@ Note: If you want to use your controller to toggle stat prediction markers on op
 
    > ![image](https://user-images.githubusercontent.com/4258818/183269070-4ab20627-1364-47c1-ba99-b20115cc5609.png)
 
-## Other Features
-**Quick-load a new randomized seed**:
+## Quick-load a new randomized seed
+
 You can create a bunch of seeds (ROMs) ahead of time, and then use a button combination to instantly restart your game to load the next seed in order. To setup this feature, you'll need to:
-   1. Tell the Tracker where your ROMs folder is, the folder that contains all your randomized seeds. Click the Gear icon ![image](https://user-images.githubusercontent.com/4258818/181112754-0fdc3514-c2bc-4842-9dc6-1e0447f57939.png) near the top of the Ironmon Tracker, then click on **Tracker Setup**. Then click on the "Roms Folder" button and select any of your seeds in the folder you want to set, the tracker will set that folder as the Roms Folder setting.
+   1. Tell the Tracker where your ROMs folder is, the folder that contains all your randomized seeds. Access the [Tracker Setup](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#tracker-setup) menu by clicking the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184146554-f69c05f1-ace5-4ece-b6ef-96a86a8fe0a0.png) near the top of the Ironmon Tracker, then click on the "ROMs Folder" button and select any of your seeds in the folder you want to set, the tracker will set that folder as the Roms Folder setting.
    2. Next, make sure all of your seeds are in a numerical order. For example: you can start at 13 with a file name like `kaizo13.gba`. Pressing the button combination would then load `kaizo14.gba`. Press it again and `kaizo15.gba` is loaded, and so on.
-   3. By default, quick-load activates when you press `A + B + SELECT + START` all at once on your controller. You can change this button combination in Tracker Setup -> Edit Controls. Be careful about making it too easy to activate, or you may accidentally restart your game.
+   3. By default, quick-load activates when you press `A + B + SELECT + START` all at once on your controller. You can change this button combination in `Tracker Setup -> Edit Controls`. Be careful about making it too easy to activate, or you may accidentally restart your game.
 
-**Settings**: Click on the gear icon near the Pokémon name to open the Navigation menu.
-  - Click on a setting to turn it on or off!
-  - Click on the Roms Folder setting to open a dialog that allows you to pick the folder where your files are stored.
-    - Note: Pick any file in the desired folder. The folder itself will be saved as the setting.
-  - Edit Controller configuration to change up what buttons are used to toggle the view, or load the next seed.
-  - The Settings.ini file will update with your changes when you close the settings menu. You can still modify this file if you really need to..
+## Themes
 
-**Themes**: Customize the way your tracker looks by editing the theme colors for any of it's element.
+Customize the way your tracker looks by editing the theme colors for any of it's element. Access this in the [Customize Theme](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#customize-theme) menu by clicking the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184146554-f69c05f1-ace5-4ece-b6ef-96a86a8fe0a0.png) near the top of the tracker screen.
+
   - Choose from a handful of preloaded themes.
   - Want to make a small change, or change everything? Go for it! Changes will save in your Settings.ini file so they persist between play sessions.
   - Got a cool theme you want to share, or want to try using a theme someone else has created? You can use Export and Import to do just that.
