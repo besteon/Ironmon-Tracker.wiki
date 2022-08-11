@@ -18,6 +18,7 @@
 ### Gameplay Options
 
 - Access Settings relating to gameplay.
+- The "Reveal info if randomized" setting toggles whether to show randomized move pp, power, accuracy, and/or randomized pokémon types if you are playing with either of those randomization settings. If the setting is disabled they will appear as unknown values.
 - Click on "Estimate Pokémon's Potential" to judge a pokémon similarly to the in-game [stats judge](https://bulbapedia.bulbagarden.net/wiki/Stats_judge).
 
   > ![image](https://user-images.githubusercontent.com/106463662/184140366-7e2646f3-b1d8-4399-a683-8858adfac48c.png)
