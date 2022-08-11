@@ -1,7 +1,5 @@
 # Welcome to the Ironmon-Tracker wiki
 
-_(Work-in-progress)_
-
 ## Getting Started
 - [Installation Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide)
 - [Quickstart User's Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Quickstart-Guide)
