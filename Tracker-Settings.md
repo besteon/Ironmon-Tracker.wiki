@@ -3,6 +3,7 @@
 **Click the Gear icon open the Navigation menu, where you can access pages for individual tracker settings.**
 - Click on a setting in any menu to turn it on or off! 
 - The Settings.ini file will update with your changes when you close the settings menu. You can still modify this file if you really need to..
+- If you want to keep settings between tracker upgrades, copy over your Settings.ini file to the new version.
 
    > ![image](https://user-images.githubusercontent.com/106463662/184130132-5d2458da-5ade-4da4-99b0-3ccbdc62797a.png)
 
