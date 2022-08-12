@@ -13,10 +13,10 @@ This feature add-on allows the Tracker display the lead Pokémon in your party a
 ### Required Files
  - _(download link for animated image files will be added later)_
 ### Install and Setup
-1. Download and extract the required files, using a program such as 7-zip or Windows Extract All
-2. Open the extracted folder and locate the GIF files. You can select them all at once by clicking on any file and pressing `Ctrl + A`
-3. Move all the image files to your Tracker by putting them in the `pokemonAnimated` folder:
-   - `(TRACKER FOLDER)../ironmon_tracker/images/pokemonAnimated/`
+1. Download and extract the required files, using a program such as 7-zip or Windows -> Extract All
+2. Open the extracted folder and locate the `pokemonAnimated` folder
+3. Move the entire `pokemonAnimated` folder to your Tracker by placing it in the `/ironmon_tracker/images` folder:
+   - ![image](https://user-images.githubusercontent.com/4258818/184327263-7bfc2b25-89bb-4228-86a3-221728b9f7f5.png)
 4. Reload the Tracker script in the Lua Console, or simply turn it off and on again
 5. Finally, enable the feature on the Tracker under: Settings -> Tracker Setup -> "Animated Pokemon Popout"
 ### Usage Notes
