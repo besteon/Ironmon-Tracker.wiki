@@ -7,6 +7,8 @@ Occasionally a new feature will get added to the Tracker that is either quite la
 > ![image](https://user-images.githubusercontent.com/4258818/184241184-77186359-247e-422c-ace3-3cd4bf905bf5.png)
 
 ### About
+**Version Compatibility**: v0.6.1+
+
 This feature add-on allows the Tracker display the lead Pokémon in your party as a 3D animated mode, opened in a separate transparent window. You can add this window as a source to your stream setup and display it anywhere on your overlay.
 ### Required Files
  - _(download link for animated image files will be added later)_
@@ -17,7 +19,7 @@ This feature add-on allows the Tracker display the lead Pokémon in your party a
    - `(TRACKER FOLDER)../ironmon_tracker/images/pokemonAnimated/`
 4. Reload the Tracker script in the Lua Console, or simply turn it off and on again
 5. Finally, enable the feature on the Tracker under: Settings -> Tracker Setup -> "Animated Pokemon Popout"
-### User Notes
+### Usage Notes
 - Currently the 3D Pokémon models can only be drawn from the bottom-up on the pop-out window
 - Use `Window Capture` when adding the pop-out window source to your stream setup. Recommended settings for the capture are:
    - **[Emuhawk.exe]**: Animated Pokemon
