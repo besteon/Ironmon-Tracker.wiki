@@ -1,7 +1,7 @@
 ## What are Add-ons?
 Occasionally a new feature will get added to the Tracker that is either quite large in file size or requires additional code that needs to be separate from the main project. These are add-ons and are available as an extension to the main project. Information on how to install the add-on to the Ironmon Tracker and any required files/downloads will be available on this page.
 ## Available Add-ons
-1. [Animated Pokemon Pop-out](#animated-pokemon-pop-out)
+ - [Animated Pokemon Pop-out](#animated-pokemon-pop-out)
 
 ## Animated Pokemon Pop-out
 > ![image](https://user-images.githubusercontent.com/4258818/184241184-77186359-247e-422c-ace3-3cd4bf905bf5.png)
