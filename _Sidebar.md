@@ -10,6 +10,9 @@
    - [Customize Theme](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#customize-theme)
    - [Manage Tracked Data](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#manage-tracked-data)
 
+[Tracker Add-ons](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons)
+   - [Animated Pokemon Pop-out](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#animated-pokemon-pop-out)
+
 ## Additional Information
 
 [Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
