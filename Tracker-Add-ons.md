@@ -11,7 +11,7 @@ Occasionally a new feature will get added to the Tracker that is either quite la
 
 This feature add-on allows the Tracker display the lead Pokémon in your party as a 3D animated mode, opened in a separate transparent window. You can add this window as a source to your stream setup and display it anywhere on your overlay.
 ### Required Files
- - _(download link for animated image files will be added later)_
+ - [AnimatedPokemonModels-Addon.zip](https://github.com/besteon/Ironmon-Tracker/releases/download/v0.6.1/Ironmon-Tracker-0.6.1.zip) (47 MB)
 ### Install and Setup
 1. Download and extract the required files, using a program such as 7-zip or Windows -> Extract All
 2. Open the extracted folder and locate the `pokemonAnimated` folder
