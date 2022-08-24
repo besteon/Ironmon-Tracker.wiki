@@ -11,6 +11,7 @@
    2. To perform the upgrade: 
       1. Close the Lua Console if it's still open
       2. Replace all your old Tracker files with the new ones; it's safe to overwrite
+         > ![image](https://user-images.githubusercontent.com/4258818/186521380-f3306bf3-90dc-4769-914b-be8be44fe6cb.png)
       3. Open the Lua Console back up
    3. Upgrading will preserve all of your Tracker's Settings, Themes, and any tracked data (TDAT) for your current game session
 
