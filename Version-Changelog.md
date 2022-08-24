@@ -1,4 +1,4 @@
-## 0.6.x - Code Optimizations & Information Look up
+## 0.6.x - Numerous Feature Additions
 ### Version 0.6.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v0.6.2)
 
 - The Quick-load feature (`A + B + START`) can now generate a new randomized ROM for you each time you reset
