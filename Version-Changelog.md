@@ -1,18 +1,19 @@
 ## 0.6.x - Code Optimizations & Information Look up
 ### Version 0.6.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v0.6.2)
+
 - The Quick-load feature (`A + B + START`) can now generate a new randomized ROM for you each time you reset
-   - This means you don't have to make a bunch of randomized ROMs ahead of time (you still can if you want)
+   - This means you don't have to batch make a bunch of randomized ROMs ahead of time (you still can if you want)
    - Learn more about using this feature on our wiki documentation page: [Quick-load a new ROM](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM)
-- Added an attempt counter as a text file, incremented when you Quick-load
+- Added an attempt counter as a text file (`.txt`) in the Tracker folder, incremented when you Quick-load
    - Each time you reset, the count will increase; you can still manually edit this in your Tracker folder
    - A separate counter is kept for each different rule set / challenge you play
 - You can now click on a Pokémon's Ability to read information about it
    - You can still manually track abilities by using the Notes section
-- Theme presets are now stored in a `.txt` file in the Tracker folder
+- Theme presets are now stored in a text file (`.txt`) in the Tracker folder
    - You can add in your own custom themes to this file to save them for loading into the Tracker
-   - Four new Tracker theme presets have been added as well
+   - Four new Tracker theme presets: Gamecube, Team Rocket, Item Bag, and Calico Cat v2
 - You can now take notes on any Pokémon at any time simply by looking them up on the Info Screen
-   - Click on any Pokémon icon, then click on the magnifying glass icon to search
+   - Click on any Pokémon icon, then click on the magnifying glass icon to search; notes appear at the bottom
 - When a Pokémon changes type (Color Change), Tracker accurately recalculates which moves are effective
 - Added route data for Safari Zones and Sevii Islands
 - Added an option to disable the carousel's movement at the bottom of the Tracker's main screen
