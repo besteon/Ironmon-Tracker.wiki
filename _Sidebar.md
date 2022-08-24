@@ -10,14 +10,15 @@
    - [Customize Theme](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#customize-theme)
    - [Manage Tracked Data](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#manage-tracked-data)
 
-[Tracker Add-ons](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons)
-   - [Animated Pokemon Pop-out](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#animated-pokemon-pop-out)
-
 ## Additional Information
 
+[Quick-load a new ROM](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM)
+
 [Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
-   - [How-to: Quick-load next seed](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#quick-load-a-new-randomized-seed)
    - [Customizing Tracker Themes](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#themes)
+
+[Tracker Add-ons](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons)
+   - [Animated Pokemon Pop-out](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#animated-pokemon-pop-out)
 
 [FAQ / Troubleshooting](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ---Troubleshooting)
 
