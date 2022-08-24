@@ -4,6 +4,8 @@
 
 [Quickstart User's Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Quickstart-Guide)
 
+[Quick-load a new ROM](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM)
+
 [Tracker Settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings)
    - [Tracker Setup](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#tracker-setup)
    - [Gameplay Options](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#gameplay-options)
@@ -11,8 +13,6 @@
    - [Manage Tracked Data](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#manage-tracked-data)
 
 ## Additional Information
-
-[Quick-load a new ROM](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM)
 
 [Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
    - [Customizing Tracker Themes](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#themes)
