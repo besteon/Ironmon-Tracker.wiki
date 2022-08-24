@@ -24,3 +24,5 @@ To setup this feature, you'll need to:
    1. Click the SET button for "Randomizer JAR". A file prompt will appear asking you to select the `.jar` file used by your randomizer program, usually named: `PokeRandoZX.jar`
    2. Click the SET button for "Source ROM". A file prompt will appear asking you to select the `.gba` file which will be used by the randomizer program. This is usually a vanilla, unmodified Pokémon game ROM; do *not* use an already randomized ROM
    3. Click the SET button for "Settings File". A file prompt will appear asking you to select one of the preloaded IronMon rule sets, or you choose your own Randomizer Settings file ending in `.rnqs`
+
+As each setup requirement is completed (a file has been properly selected) a check mark will appear to indicate that it has been setup properly. The Quick-load feature is ready for use once all required files have check marks. If you encounter any errors when using the Quick-load feature, double-check that each file is the correct file (note the file extension).
