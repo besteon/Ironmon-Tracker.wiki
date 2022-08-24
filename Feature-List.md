@@ -32,13 +32,6 @@
 
    > ![image](https://user-images.githubusercontent.com/4258818/183269070-4ab20627-1364-47c1-ba99-b20115cc5609.png)
 
-## Quick-load a new randomized seed
-
-You can create a bunch of seeds (ROMs) ahead of time, and then use a button combination to instantly restart your game to load the next seed in order. To setup this feature, you'll need to:
-   1. Tell the Tracker where your ROMs folder is, the folder that contains all your randomized seeds. Access the [Tracker Setup](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#tracker-setup) menu by clicking the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184146554-f69c05f1-ace5-4ece-b6ef-96a86a8fe0a0.png) near the top of the Ironmon Tracker, then click on the "ROMs Folder" button and select any of your seeds in the folder you want to set, the tracker will set that folder as the Roms Folder setting.
-   2. Next, make sure all of your seeds are in a numerical order. For example: you can start at 13 with a file name like `kaizo13.gba`. Pressing the button combination would then load `kaizo14.gba`. Press it again and `kaizo15.gba` is loaded, and so on.
-   3. By default, quick-load activates when you press `A + B + SELECT + START` all at once on your controller. You can change this button combination in `Tracker Setup -> Edit Controls`. Be careful about making it too easy to activate, or you may accidentally restart your game.
-
 ## Themes
 
 Customize the way your tracker looks by editing the theme colors for any of it's element. Access this in the [Customize Theme](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#customize-theme) menu by clicking the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184146554-f69c05f1-ace5-4ece-b6ef-96a86a8fe0a0.png) near the top of the tracker screen.
