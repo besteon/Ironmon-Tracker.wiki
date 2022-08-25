@@ -29,8 +29,8 @@
 ## 3. Setup the Ironmon Tracker
    1. The Ironmon Tracker should now be loaded an appear on Bizhawk. If not, make sure your game isn't paused
    2. Click the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184153110-3a7e3e96-454b-4830-b774-c9eb58caac7e.png) near the top of the Ironmon Tracker to edit [tracker settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings) and customize your Tracker's theme
-   3. If you want to use the [quick-load feature](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#quick-load-a-new-randomized-seed) to load up the next seed, then set the `ROMs Folder` to the folder with all of your game ROMs/seeds.
-      - Quick-load activates when you press `A + B + SELECT + START` all at once on your controller
+   3. If you want to use the [quick-load feature](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM) to load up the next seed, then be sure to set this up under Tracker Setup -> Quick-load.
+      - Quick-load activates when you press `A + B + START` all at once on your controller
 
 ## 4. Start Playing!
    1. Now that you've got everything setup, you're ready to start playing and enjoy using the Tracker.
