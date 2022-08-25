@@ -20,6 +20,8 @@ To setup this feature, you'll need to:
 ### Option 2: Quick-load by auto-generating a new ROM each time
 You can setup the Tracker to use the Randomizer ZX program, along with randomization settings and a source game ROM, to generate a new ROM for you when you activate Quick-load reset. This uses the same process that the Randomizer ZX batch randomization feature uses and takes about 2-4 seconds depending on your computer's hardware.
 
+> NOTE: If you notice old save data from a previous game keeps appearing, you can clear it out by holding `SELECT + UP + B` on the opening screen before starting a game.
+
 To setup this feature, you'll need to:
    1. Click the SET button for "Randomizer JAR". A file prompt will appear asking you to select the `.jar` file used by your randomizer program, usually named: `PokeRandoZX.jar`
    2. Click the SET button for "Source ROM". A file prompt will appear asking you to select the `.gba` file which will be used by the randomizer program. This is usually a vanilla, unmodified Pokémon game ROM; do *not* use an already randomized ROM
