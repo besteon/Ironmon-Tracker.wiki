@@ -19,7 +19,9 @@ This feature add-on allows the Tracker display the lead Pokémon in your party a
 3. Move the entire `pokemonAnimated` folder to your Tracker by placing it in the `/ironmon_tracker/images` folder:
    - ![image](https://user-images.githubusercontent.com/4258818/184327263-7bfc2b25-89bb-4228-86a3-221728b9f7f5.png)
 4. Reload the Tracker script in the Lua Console, or simply turn it off and on again
-5. Finally, enable the feature by toggling the "Animated Pokemon Popout" setting in the [Tracker Setup](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#tracker-setup) menu, which you can access by clicking the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184146554-f69c05f1-ace5-4ece-b6ef-96a86a8fe0a0.png) near the top of the Ironmon Tracker.
+5. Now enable the feature by toggling the "Animated Pokemon Popout" setting in the [Tracker Setup](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#tracker-setup) menu, which you can access by clicking the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184146554-f69c05f1-ace5-4ece-b6ef-96a86a8fe0a0.png) near the top of the Ironmon Tracker.
+6. Finally, check out the Usage Notes below for setting up transparency color keys for your stream layout
+
 ### Usage Notes
 - Currently the 3D Pokémon models can only be drawn from the bottom-up on the pop-out window
 - Use `Window Capture` when adding the pop-out window source to your stream setup. Recommended settings for the capture are:
