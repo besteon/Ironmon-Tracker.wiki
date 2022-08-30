@@ -23,7 +23,7 @@ You can setup the Tracker to use the Randomizer ZX program, along with randomiza
 **Requirements:**
 - This feature requires that you have [Java - 64-bit Offline](https://www.java.com/en/download/manual.jsp) version installed.
 
-> NOTE: If you notice old save data from a previous game keeps appearing, you can clear it out by holding `SELECT + UP + B` on the opening screen before starting a game.
+> NOTE: If you notice old save data from a previous game keeps appearing, you can clear it out by pressing the following button combo on the opening screen before starting a game: `SELECT + UP + B` 
 
 To setup this feature, you'll need to:
    1. Click the SET button for "Randomizer JAR". A file prompt will appear asking you to select the `.jar` file used by your randomizer program, usually named: `PokeRandoZX.jar`
