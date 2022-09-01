@@ -10,11 +10,11 @@
 ### Tracker Setup
 
 - Select an icon set for Pokémon from the available options. Click on the pokémon to cycle through random preview pokémon.
-- Click on "ROMs Folder" to open a dialog that allows you to pick the folder where your files are stored. Pick any file in the desired folder, the folder itself will be saved as the setting.
 - Click on "Edit Controls" to edit what buttons are used to toggle the view, or load the next seed. The buttons in this menu are GBA buttons, check your bizhawk controls config in `Config -> Controllers..` for what these are mapped to.
+- Click on "Quick-Load" to setup the [Quick Load a new ROM](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM) feature.
 - If you have downloaded the required add-on files for the [Animated Pokémon popouts feature](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#animated-pokemon-pop-out) then you can find the setting to enable them here.
 
-  > ![image](https://user-images.githubusercontent.com/106463662/185749052-410a982f-3572-4999-9822-0ba1157caf1e.png)
+  > ![image](https://user-images.githubusercontent.com/4258818/187862486-301ff97c-90ba-4c22-94f0-42f965a65c07.png)
 
 ### Gameplay Options
 
