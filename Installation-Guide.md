@@ -12,7 +12,8 @@
       1. Close the Lua Console if it's still open
       2. Replace all your old Tracker files with the new ones; it's safe to overwrite
          > ![image](https://user-images.githubusercontent.com/4258818/186521380-f3306bf3-90dc-4769-914b-be8be44fe6cb.png)
-      3. Open the Lua Console back up
+      3. If you have custom themes, copying over `ThemePresets.txt` is completely optional
+      4. Open the Lua Console back up
    3. Upgrading will preserve all of your Tracker's Settings, Themes, and any tracked data (TDAT) for your current game session
 
 ## 2. Load the Ironmon Tracker script
@@ -27,9 +28,10 @@
       > ![image](https://user-images.githubusercontent.com/4258818/183259095-5a1f0f20-e4b4-4a6c-9031-a6b1684a1980.png)
 
 ## 3. Setup the Ironmon Tracker
-   1. The Ironmon Tracker should now be loaded an appear on Bizhawk. If not, make sure your game isn't paused
-   2. Click the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184153110-3a7e3e96-454b-4830-b774-c9eb58caac7e.png) near the top of the Ironmon Tracker to edit [tracker settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings) and customize your Tracker's theme
-   3. If you want to use the [quick-load feature](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM) to load up the next seed, then be sure to set this up under Tracker Setup -> Quick-load.
+   1. The Ironmon Tracker should now be loaded an appear on Bizhawk.
+   2. At this point, you can load up a game ROM and/or unpause your game.
+   3. Click the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184153110-3a7e3e96-454b-4830-b774-c9eb58caac7e.png) near the top of the Ironmon Tracker to edit [tracker settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings) and customize your Tracker's theme
+   4. If you want to use the [quick-load feature](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM) to load up the next seed, then be sure to set this up under Tracker Setup -> Quick-load.
       - Quick-load activates when you press `A + B + START` all at once on your controller
 
 ## 4. Start Playing!
