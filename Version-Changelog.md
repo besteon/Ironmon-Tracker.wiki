@@ -1,6 +1,21 @@
-## 0.6.x - Numerous Feature Additions
-### Version 0.6.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v0.6.2)
+## 6.x.x / 0.6.x - Numerous Feature Additions
+### Version 6.3.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v6.3.0)
+- Startup Screen added
+- Automatically checks for new version updates
+- New Pokémon icon set: Explorers
+- Theme supports Lower box text color
+- Ghost icon for Marowak in Lavender town
+- Better support for Doubles battles
+- Evo method is now highlighted depending on if evo is soon/possible. Evo stones in bag are now - checked as part of this
+- Next move level highlights when close to learning, color chosen from theme based off contrast
+- Better support for Linux
+- Fixed Future Sight / Doom Desire so they no longer calculate for STAB damage
+- Fixed Auto PC Heals decrementing twice at the start of some battles
+- Fixed empty move data displaying off-color on screen
+- Fixed empty Controls triggering immediately (not allowed)
+- Fixed overflow text for Settings file chosen
 
+### Version 0.6.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v0.6.2)
 - The Quick-load feature (`A + B + START`) can now generate a new randomized ROM for you each time you reset
    - This means you don't have to batch make a bunch of randomized ROMs ahead of time (you still can if you want)
    - Learn more about using this feature on our wiki documentation page: [Quick-load a new ROM](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM)
