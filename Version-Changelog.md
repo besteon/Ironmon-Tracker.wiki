@@ -10,7 +10,6 @@
 - Next move level highlights when close to learning, color chosen from theme based off contrast
 - Better support for Linux
 - Fixed Future Sight / Doom Desire so they no longer calculate for STAB damage
-- Fixed Auto PC Heals decrementing twice at the start of some battles
 - Fixed empty move data displaying off-color on screen
 - Fixed empty Controls triggering immediately (not allowed)
 - Fixed overflow text for Settings file chosen
