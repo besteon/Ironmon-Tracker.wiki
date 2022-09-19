@@ -1,4 +1,10 @@
 ## 6.x.x / 0.6.x - Numerous Feature Additions
+### Version 6.3.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v6.3.1)
+- Added an option to show a repel icon indicating remaining duration of the repel effect
+- More clear and informative messages about tracked data being loaded
+- Fixed an issue where sometimes the attempts counter would get stuck even when using Quick-load
+- Fixed an issue wherein Beat Up damage calculation was not typeless
+
 ### Version 6.3.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v6.3.0)
 - Startup Screen added
 - Automatically checks for new version updates
