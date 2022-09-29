@@ -43,3 +43,25 @@
 **Fix:** Press `Up + B + Select` on the title screen of the game, you should see a menu like below to delete the in-game save.
 
 > ![Testing Maps 2022-09-14 12 17 12](https://user-images.githubusercontent.com/106463662/190140655-bcd2da74-1c35-44cb-8fb2-7b2499d0d414.png)
+
+## Quick-Load randomisation errors
+
+Meanings of common errors shown in the `RandomizerErrorLog.txt` file
+
+---
+
+**Error:** `Invalid maximum heap size: -Xmx4608M`
+
+**Cause:** You don't have 64-bit offline Java installed.
+
+**Fix:** Download and install 64-bit offline Java from the [official website](https://www.java.com/en/download/manual.jsp)
+
+---
+
+**Error:** `java.lang.UnsupportedOperationException: Cannot read settings from a newer version of the randomizer.`
+
+**Cause:** The randomizer .jar file you have provided is an older version of the randomizer than what the chosen settings file is for.
+
+**Fix 1:** Update your randomizer to the [latest version](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/releases/latest)
+
+**Fix 2:** Alternatively, create a .rnqs settings file from your own randomizer with the right settings and specify that settings file instead in your tracker quick-load settings.
