@@ -1,7 +1,9 @@
 ## Quick-load a new ROM
-The Ironmon Tracker offers a feature to allow you to Quick-load (reset) a new ROM. This is especially helpful if you are playing a randomized Pokémon game and want to restart your game to a different randomized ROM with different Pokémon. To setup the Quick-load feature, click on the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184146554-f69c05f1-ace5-4ece-b6ef-96a86a8fe0a0.png) on the Tracker screen to access the settings menu. Then navigate to `Tracker Setup` -> `Quick-load`.
+The Ironmon Tracker offers a feature to allow you to Quick-load (reset) a new ROM. This is especially helpful if you are playing a randomized Pokémon game and want to restart your game to a different randomized ROM with different Pokémon.
 
 > NOTE: To activate the Quick-load reset, press the `A + B + Start` buttons all-at-once on your controller. These use the same buttons you mapped in the Bizhawk emulator under Bizhawk -> Config -> Controllers.
+
+To setup the Quick-load feature, click on the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184146554-f69c05f1-ace5-4ece-b6ef-96a86a8fe0a0.png) on the Tracker screen to access the settings menu. Then navigate to `Tracker Setup` -> `Quick-load`.
 
 **The Quick-load feature offers two different ways use it, each requiring it's own setup:**
 1. From a set of premade ROMs stored in a folder
