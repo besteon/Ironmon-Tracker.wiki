@@ -1,4 +1,17 @@
 ## 6.x.x / 0.6.x - Numerous Feature Additions
+### Version 6.4.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v6.4.0)
+- You can now click on the Pokémon on the Tracker's startup screen to choose which Pokémon is displayed
+- Each Pokémon icon set now displays credits for their respective creators
+- Double battles are now fully supported, including auto ability tracking
+- Return / Frustration will display actual power when friendship is close to max / min respectively
+- When Transform, Skill Swap, or Role Play cause information to be revealed to you, it will now be tracked
+- Fixed a bug where Auto PC Heals would incorrectly trigger at the start of certain trainer battles (for real this time)
+- Fixed a bug where certain ROM patches prevented the Repel icon from working properly
+- Fixed a bug where type effectiveness was shown incorrectly for some Status moves, such as Poison Gas
+- Fixed a bug where type effectiveness was shown incorrectly for certain attack moves, such as Dragon Rage
+- Fixed a bug where keeping the Tracker in OneDrive/Dropbox would cause it to crash
+   - The crash no longer occurs, but **the Tracker will not properly function if kept in OneDrive/Dropbox folders** due to strict permissions from Windows
+
 ### Version 6.3.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v6.3.1)
 - Added an option to show a repel icon indicating remaining duration of the repel effect
 - More clear and informative messages about tracked data being loaded
