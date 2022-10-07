@@ -16,6 +16,24 @@
       4. Open the Lua Console back up
    3. Upgrading will preserve all of your Tracker's Settings, Themes, and any tracked data (TDAT) for your current game session
 
+### Linux Users
+
+   1. You will also want to download and install the Franklin Gothic Medium font located [here](https://fontsgeek.com/fonts/Franklin-Gothic-Medium-Regular) if you don't have it installed already, otherwise the font size / UI scaling will be all messed up.
+
+   2. If the é character in Pokémon doesn't render correctly, you can try the following:
+      1. Disable/Remove the tracker script in the Lua Console if it is currently running.
+      2. Go to the `ironmon_tracker` folder within the tracker folder and open `Constants.lua` in a text editor.
+      3. Locate the following section of code in the file:
+         ```lua
+         Constants.Words = {
+	         POKEMON = "Pok\233mon",
+	         POKE = "Pok\233",
+         }
+         ```
+      4. Try manually replacing `\233` with a direct copy-paste of the é character, save the file and re-load the tracker. See if that renders correctly.
+      5. If the above doesn't work, feel free to try other modifications to `Constants.Words.POKEMON` and `Constants.Words.POKE` and see if anything works for you. If you find something, let us know so we can add it here to potentially help others.
+
+
 ## 2. Load the Ironmon Tracker script
    1. Open [Bizhawk 2.8+](https://github.com/TASEmulators/BizHawk/releases/latest/) (EmuHawk.exe) and open a Pokémon game ROM
    2. On Bizhawk, click `Tools -> Lua Console`
