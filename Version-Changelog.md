@@ -1,4 +1,10 @@
 ## 6.x.x / 0.6.x - Numerous Feature Additions
+### Version 6.4.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v6.4.1)
+- A random ball picker will now appear right before selecting your starter Pokémon ball
+- You can now click on the Attempts number on the Startup Screen to change it
+- Fixed a bug where the encounter data for the Power Plant was sometimes inaccurate (FRLG only)
+- Fixed a bug where enabling/disabling the Repel icon setting interfered with other settings
+
 ### Version 6.4.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v6.4.0)
 - You can now click on the Pokémon on the Tracker's startup screen to choose which Pokémon is displayed
 - Each Pokémon icon set now displays credits for their respective creators
