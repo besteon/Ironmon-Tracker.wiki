@@ -1,4 +1,7 @@
 ## 6.x.x / 0.6.x - Numerous Feature Additions
+### Version 6.4.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v6.4.2)
+- A hotfix to resolve an issue where some double battles would cause the Tracker to error and stop working
+
 ### Version 6.4.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v6.4.1)
 - A random ball picker will now appear right before selecting your starter Pokémon ball
 - You can now click on the Attempts number on the Startup Screen to change it
