@@ -1,26 +1,26 @@
 ## 1. Download the latest release
-### First Time Install
+### Perform a Fresh Install
    1. Download the latest `Ironmon-Tracker-#.#.#.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
    2. Extract the contents of the `.zip` file using a program such as 7-zip, or right-click "Extract All" in Windows
       > ![image](https://user-images.githubusercontent.com/4258818/183278070-f7ff3d40-8254-4aeb-90ca-b7acbeef7a80.png)
    3. _Optional_: Move the entire folder somewhere easy to find, such as "My Documents"
+      - Note: Avoid keeping the Tracker folder and files inside a OneDrive folder. This often causes issues.
 
-### Upgrading from an older version
-   1. Depending on what version you are upgrading from, the timing for *when* you perform the upgrade is important:
-      - From any version **0.5.2 and older**: Wait until after you finish your entire current game playthrough before upgrading
-      - From version **0.5.3 or newer**: You can upgrade at any time, even in the middle of a playthrough, but only outside of battle. End any current battles first and save your game
-   2. To perform the upgrade: 
-      1. Close the Lua Console if it's still open
-      2. Replace all your old Tracker files with the new ones; it's safe to overwrite
-         > ![image](https://user-images.githubusercontent.com/4258818/186521380-f3306bf3-90dc-4769-914b-be8be44fe6cb.png)
-      3. If you have custom themes, copying over `ThemePresets.txt` is completely optional
-      4. Open the Lua Console back up
-   3. Upgrading will preserve all of your Tracker's Settings, Themes, and any tracked data (TDAT) for your current game session
+### Upgrade From a Previous Version
+   1. Close Bizhawk entirely
+   2. Take the **new** Tracker files and move them into your **old** Tracker folder
+      - Note: If you have custom defined themes preset, copying over `ThemePresets.txt` is completely optional
+   3. When prompted to overwrite file(s), choose "Yes"
+   4. Open Bizhawk and [Load the Ironmon Tracker script](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide#2-load-the-ironmon-tracker-script)
+
+#### Notes about Upgrading
+   - Upgrading will preserve all of your Tracker's Settings, Themes, and any tracked data (TDAT) for your current game session
+   - Depending on what version you are upgrading from, the timing for *when* you perform the upgrade is important:
+      - **v0.5.2 or older**: Wait until after you finish your entire current game playthrough before upgrading
+      - **v0.5.3 or newer**: You can upgrade at any time, even in the middle of a playthrough, but only outside of battle. End any current battles first and save your game
 
 ### Linux Users
-
-   1. You will also want to download and install the Franklin Gothic Medium font located [here](https://fontsgeek.com/fonts/Franklin-Gothic-Medium-Regular) if you don't have it installed already, otherwise the font size / UI scaling will be all messed up.
-
+   1. You will also want to download and install the [Franklin Gothic Medium](https://fontsgeek.com/fonts/Franklin-Gothic-Medium-Regular) font if you don't have it installed already, otherwise the font size / UI scaling will be all messed up.
    2. If the é character in Pokémon doesn't render correctly, you can try the following:
       1. Disable/Remove the tracker script in the Lua Console if it is currently running.
       2. Go to the `ironmon_tracker` folder within the tracker folder and open `Constants.lua` in a text editor.
@@ -32,8 +32,8 @@
          }
          ```
       4. Try manually replacing `\233` with a direct copy-paste of the é character, save the file and re-load the tracker. See if that renders correctly.
-      5. If the above doesn't work, feel free to try other modifications to `Constants.Words.POKEMON` and `Constants.Words.POKE` and see if anything works for you. If you find something, let us know so we can add it here to potentially help others.
-
+      5. If the above doesn't work, feel free to try other modifications to `Constants.Words.POKEMON` and `Constants.Words.POKE` and see if anything works for you, or at very least you can simply spell it out as "Pokemon" and "Poke" respectively.
+      6. If you find something that works, let us know so we can add it here to potentially help others.
 
 ## 2. Load the Ironmon Tracker script
    1. Open [Bizhawk 2.8+](https://github.com/TASEmulators/BizHawk/releases/latest/) (EmuHawk.exe) and open a Pokémon game ROM
