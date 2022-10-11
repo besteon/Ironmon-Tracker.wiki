@@ -1,10 +1,11 @@
 ## 1. Download the latest release
+### First Time Install
    1. Download the latest `Ironmon-Tracker-#.#.#.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
    2. Extract the contents of the `.zip` file using a program such as 7-zip, or right-click "Extract All" in Windows
       > ![image](https://user-images.githubusercontent.com/4258818/183278070-f7ff3d40-8254-4aeb-90ca-b7acbeef7a80.png)
    3. _Optional_: Move the entire folder somewhere easy to find, such as "My Documents"
 
-### Upgrading from an older tracker version?
+### Upgrading from an older version
    1. Depending on what version you are upgrading from, the timing for *when* you perform the upgrade is important:
       - From any version **0.5.2 and older**: Wait until after you finish your entire current game playthrough before upgrading
       - From version **0.5.3 or newer**: You can upgrade at any time, even in the middle of a playthrough, but only outside of battle. End any current battles first and save your game
