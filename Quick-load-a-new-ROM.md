@@ -22,8 +22,10 @@ To setup this feature, you'll need to:
 ### Option 2: Quick-load by auto-generating a new ROM each time
 You can setup the Tracker to use the Randomizer ZX program, along with randomization settings and a source game ROM, to generate a new ROM for you when you activate Quick-load reset. This uses the same process that the Randomizer ZX batch randomization feature uses and takes about 2-4 seconds depending on your computer's hardware.
 
-**Requirements:**
-- This feature requires that you have [Java - 64-bit Offline](https://www.java.com/en/download/manual.jsp) version installed.
+**Requirements to use this feature:**
+- You must have [Java - 64-bit Offline](https://www.java.com/en/download/manual.jsp) version installed
+- If you use the Settings files that come preloaded with the Tracker, you must use a matching Randomizer ZX version (`.jar` file)
+   - The preloaded Settings files are created with the [latest Randomizer ZX program](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/releases/latest), currently v4.5.1
 
 > NOTE: If you notice old save data from a previous game keeps appearing, you can clear it out by pressing the following button combo on the opening screen before starting a game: `SELECT + UP + B` 
 
