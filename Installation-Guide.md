@@ -39,10 +39,9 @@
    1. Open [Bizhawk 2.8+](https://github.com/TASEmulators/BizHawk/releases/latest/) (EmuHawk.exe) and open a Pokémon game ROM
    2. On Bizhawk, click `Tools -> Lua Console`
       > ![image](https://user-images.githubusercontent.com/4258818/183259257-36493551-bfa0-46df-92c9-d19903bfd68f.png)
-
    3. If there are any existing Ironmon Tracker scripts, highlight them one at a time and remove them: click the `X` icon button or press the `Delete` key
-   4. Click the folder icon or click `Script -> Open Script...`
-      > ![image](https://user-images.githubusercontent.com/4258818/183259130-f312bb3b-2454-44e6-85fc-d6e425308367.png)
+   4. Click `Script -> Open Script...` or press `Ctrl+O`
+      > ![image](https://user-images.githubusercontent.com/4258818/195912340-c5082d0c-74d8-4285-9273-f3a245f79b27.png)
    5. Locate and select the `Ironmon-Tracker.lua` script file from the new Ironmon-Tracker release folder you downloaded, and open it
       > ![image](https://user-images.githubusercontent.com/4258818/183259095-5a1f0f20-e4b4-4a6c-9031-a6b1684a1980.png)
 
