@@ -3,6 +3,7 @@ The Ironmon Tracker offers a feature to allow you to Quick-load (reset) a new RO
 
 > NOTE: To activate the Quick-load reset, press the `A + B + Start` buttons all-at-once on your controller. These use the same buttons you mapped in the Bizhawk emulator under Bizhawk -> Config -> Controllers.
 
+### Setup
 To setup the Quick-load feature, click on the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184146554-f69c05f1-ace5-4ece-b6ef-96a86a8fe0a0.png) on the Tracker screen to access the settings menu. Then navigate to `Tracker Setup` -> `Quick-load`.
 
 **The Quick-load feature offers two different ways use it, each requiring it's own setup:**
