@@ -9,7 +9,6 @@
 ### Upgrade From a Previous Version
    1. Close Bizhawk entirely
    2. Take the **new** Tracker files and move them into your **old** Tracker folder
-      - Optional: copying over the `ThemePresets.txt` file is not necessary if you already have one with custom theme presets
    3. When prompted to overwrite file(s), choose "Yes"
    4. Open Bizhawk and [Load the Ironmon Tracker script](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide#2-load-the-ironmon-tracker-script)
 
