@@ -1,4 +1,14 @@
 ## 6.x.x / 0.6.x - Numerous Feature Additions
+### Version 6.5.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v6.5.0)
+- The enemy Pokémon screen now displays a "last seen level" which tracks the level of that Pokémon species the last time you encountered it
+- A built-in Theme Library to help better manage your collection of custom themes
+- A Theme option for removing drop shadows from text on the Tracker, allowing for more crisp looking Themes
+- The ability Inner Focus is now automatically tracked if it's triggered
+- The move Snatch is now properly tracked when it successfully "snatches" a move
+- The room names for the E4 locations in Ruby/Sapphire/Emerald now display properly
+- When opening Tracker pop-up windows, Bizhawk sound no longer stutters loudly
+- When clicking the Pokémon icon on the Startup Screen to change it to something, it's now clear what option was previously selected
+
 ### Version 6.4.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v6.4.2)
 - A hotfix to resolve an issue where some double battles would cause the Tracker to error and stop working
 
