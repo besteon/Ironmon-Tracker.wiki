@@ -1,3 +1,11 @@
+## Contents:
+1. [Download the latest release](#1-download-the-latest-release)
+   - [Upgrade From a Previous Version](#upgrade-from-a-previous-version)
+   - [Linux Users](#linux-users)
+2. [Load the Ironmon Tracker script](#2-load-the-ironmon-tracker-script)
+3. [Setup the Ironmon Tracker](#3-setup-the-ironmon-tracker)
+4. [Start Playing!](#4-start-playing)
+
 ## 1. Download the latest release
 ### Perform a Fresh Install
    1. Download the latest `Ironmon-Tracker-#.#.#.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
@@ -32,8 +40,8 @@
          }
          ```
       4. Try manually replacing `\233` with a direct copy-paste of the é character, save the file and re-load the tracker. See if that renders correctly.
-      5. If the above doesn't work, feel free to try other modifications to `Constants.Words.POKEMON` and `Constants.Words.POKE` and see if anything works for you, or at very least you can simply spell it out as "Pokemon" and "Poke" respectively.
-      6. If you find something that works, let us know so we can add it here to potentially help others.
+         - If the above doesn't work, feel free to try other variations and see if anything works for you. If nothing works then at the very least you can simply spell it out as "Pokemon" and "Poke", respectively.
+         - If you find something that works, let us know so we can add it here to potentially help others!
 
 ## 2. Load the Ironmon Tracker script
    1. Open [Bizhawk 2.8+](https://github.com/TASEmulators/BizHawk/releases/latest/) (EmuHawk.exe) and open a Pokémon game ROM
@@ -44,14 +52,19 @@
       > ![image](https://user-images.githubusercontent.com/4258818/195912340-c5082d0c-74d8-4285-9273-f3a245f79b27.png)
    5. Locate and select the `Ironmon-Tracker.lua` script file from the new Ironmon-Tracker release folder you downloaded, and open it
       > ![image](https://user-images.githubusercontent.com/4258818/183259095-5a1f0f20-e4b4-4a6c-9031-a6b1684a1980.png)
+   6. The Ironmon Tracker should now be loaded and appear on Bizhawk
+      - If you haven't loaded a ROM yet, the Lua Console should look something like this:
+         > ![image](https://user-images.githubusercontent.com/106463662/199049049-b5f87ce5-9a0b-4c58-9f0f-9d6a8c39941f.png)
+      - Once you load a ROM, then it should look something like this:
+         > ![image](https://user-images.githubusercontent.com/106463662/199057775-1d38211b-2684-4ff9-8198-54f516efffa6.png)
+      - If you see no output at all, see [here](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting#nothing-happens-and-no-error-messages-or-output-is-shown-in-the-lua-console) as you may have accidentally clicked on `New Script` instead of `Open Script`
 
 ## 3. Setup the Ironmon Tracker
-   1. The Ironmon Tracker should now be loaded an appear on Bizhawk.
-   2. At this point, you can load up a game ROM and/or unpause your game.
-   3. Click the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184153110-3a7e3e96-454b-4830-b774-c9eb58caac7e.png) near the top of the Ironmon Tracker to edit [tracker settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings) and customize your Tracker's theme
-   4. If you want to use the [quick-load feature](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM) to load up the next seed, then be sure to set this up under Tracker Setup -> Quick-load.
+   1. At this point, you can load up a game ROM and/or unpause your game if you haven't already
+   2. Click the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184153110-3a7e3e96-454b-4830-b774-c9eb58caac7e.png) near the top of the Ironmon Tracker to edit [tracker settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings) and customize your Tracker's theme
+   3. If you want to use the [quick-load feature](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM) to load up the next seed, then be sure to set this up under Tracker Setup -> Quick-load
       - Quick-load activates when you press `A + B + START` all at once on your controller
 
 ## 4. Start Playing!
-   1. Now that you've got everything setup, you're ready to start playing and enjoy using the Tracker.
+   1. Now that you've got everything setup, you're ready to start playing and enjoy using the Tracker
    2. If this is your first time using it, check out the [Quickstart Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Quickstart-Guide) to learn more about the type of information that it shows as well as all of it's features
