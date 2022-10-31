@@ -4,7 +4,7 @@
 - A built-in Theme Library to help better manage your collection of custom themes
 - A Theme option for removing drop shadows from text on the Tracker, allowing for more crisp looking Themes
 - The ability Inner Focus is now automatically tracked if it's triggered
-- The move Snatch is now properly tracked when it successfully "snatches" a move
+- When the move Snatch successfully "snatches" a move, that move is now properly tracked
 - The room names for the E4 locations in Ruby/Sapphire/Emerald now display properly
 - When opening Tracker pop-up windows, Bizhawk sound no longer stutters loudly
 - When clicking the Pokémon icon on the Startup Screen to change it to something, it's now clear what option was previously selected
