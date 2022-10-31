@@ -47,9 +47,7 @@
 
 **Fix:**
 - Press `Up + B + Select` on the title screen of the game, you should see a menu like below to delete the in-game save.
-
    > ![Testing Maps 2022-09-14 12 17 12](https://user-images.githubusercontent.com/106463662/190140655-bcd2da74-1c35-44cb-8fb2-7b2499d0d414.png)
-
 - If you don't want to have to keep doing this, you could use savestates to save progress mid-run instead, which would still carry between seeds but not show on the main menu / be as intrusive.
 
 ---
