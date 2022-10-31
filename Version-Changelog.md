@@ -28,6 +28,7 @@
 - Fixed an issue wherein Beat Up damage calculation was not typeless
 
 ### Version 6.3.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v6.3.0)
+- Changed version numbering scheme from `0.6.3` -> `6.3.X`, where `X` now represents a patch/hotfix
 - Startup Screen added
 - Automatically checks for new version updates
 - New Pokémon icon set: Explorers
