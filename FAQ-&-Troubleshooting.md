@@ -18,9 +18,12 @@
 
 ### "Nothing happens and no error messages or output is shown in the Lua Console"
 
+> ![image](https://user-images.githubusercontent.com/106463662/199059153-73b2e0b8-5f32-470b-8775-a98d38213e1c.png)
+
 **Cause:**
 - The `Ironmon-Tracker.lua` script was erased or overwritten, this often occurs when clicking the NEW button instead of OPEN.
-- Bizhawk does not warn you of overwriting the file so it's an easy mistake to make.
+- You can confirm this is the case by checking the filesize of the `Ironmon-Tracker.lua` file. If it is 0KB or 1KB then it's been overwritten.
+   > ![image](https://user-images.githubusercontent.com/106463662/199059381-e72a5b2e-a155-496c-baa5-34674d709122.png)
 
 **Fix:**
 - Download the Tracker again from the release and replace your existing files.
