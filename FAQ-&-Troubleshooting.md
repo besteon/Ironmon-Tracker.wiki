@@ -1,3 +1,17 @@
+## Contents
+- [Common questions and responses](#common-questions-and-responses)
+   - ["Will the tracker show my pokémon's EVs/IVs"](#will-the-tracker-show-my-pok%C3%A9mons-evsivs)
+   - ["How do I separate the tracker and game on my stream layout?"](#how-do-i-separate-the-tracker-and-game-on-my-stream-layout)
+- [Common errors and solutions](#common-errors-and-solutions)
+   - ["Nothing happens and no error messages or output is shown in the Lua Console"](#nothing-happens-and-no-error-messages-or-output-is-shown-in-the-lua-console)
+   - ["Can't have lua running in two host threads at a time!"](#cant-have-lua-running-in-two-host-threads-at-a-time)
+   - ["I saved in-game and used the tracker to generate a new seed, now my old in-game save is showing on new seeds"](#i-saved-in-game-and-used-the-tracker-to-generate-a-new-seed-now-my-old-in-game-save-is-showing-on-new-seeds)
+- [Quick-Load randomization errors](#quick-load-randomisation-errors)
+   - ["Invalid maximum heap size: -Xmx4608M"](#invalid-maximum-heap-size--xmx4608m)
+   - ["java.lang.UnsupportedOperationException: Cannot read settings from a newer version of the randomizer."](#javalangunsupportedoperationexception-cannot-read-settings-from-a-newer-version-of-the-randomizer)
+
+---
+
 ## Common questions and responses
 
 ### "Will the tracker show my pokémon's EVs/IVs"
@@ -55,7 +69,7 @@
 
 ---
 
-## Quick-Load randomisation errors
+## Quick-Load randomization errors
 > Meanings of common errors shown in the `RandomizerErrorLog.txt` file
 
 ### "Invalid maximum heap size: -Xmx4608M"
