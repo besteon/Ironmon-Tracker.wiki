@@ -6,7 +6,7 @@
    - ["Nothing happens and no error messages or output is shown in the Lua Console"](#nothing-happens-and-no-error-messages-or-output-is-shown-in-the-lua-console)
    - ["Can't have lua running in two host threads at a time!"](#cant-have-lua-running-in-two-host-threads-at-a-time)
    - ["I saved in-game and used the tracker to generate a new seed, now my old in-game save is showing on new seeds"](#i-saved-in-game-and-used-the-tracker-to-generate-a-new-seed-now-my-old-in-game-save-is-showing-on-new-seeds)
-- [Quick-Load randomization errors](#quick-load-randomisation-errors)
+- [Quick-Load randomization errors](#quick-load-randomization-errors)
    - ["Invalid maximum heap size: -Xmx4608M"](#invalid-maximum-heap-size--xmx4608m)
    - ["java.lang.UnsupportedOperationException: Cannot read settings from a newer version of the randomizer."](#javalangunsupportedoperationexception-cannot-read-settings-from-a-newer-version-of-the-randomizer)
 
