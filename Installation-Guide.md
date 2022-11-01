@@ -18,7 +18,7 @@
 ### Upgrade From a Previous Version
    1. If you haven't already, [download and extract](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide/_edit#1-download-the-latest-release) the latest Tracker release
    2. If Bizhawk is currently open, close it completely
-   3. Take the **new** Tracker files and move them into your **old** Tracker folder with the goal of replacing the old files with the new ones
+   3. Take the **new Tracker files** and move them into your **old Tracker folder** with the goal of replacing the old files with the new ones
    4. When prompted to overwrite file(s), choose "Yes"
    5. Open Bizhawk and [Load the Ironmon Tracker script](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide#2-load-the-ironmon-tracker-script)
 
