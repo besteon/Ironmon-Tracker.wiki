@@ -7,19 +7,20 @@
 4. [Start Playing!](#4-start-playing)
 
 ## 1. Download the latest release
-### Perform a Fresh Install
    1. Download the latest `Ironmon-Tracker-#.#.#.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
    2. Extract the contents of the `.zip` file using a program such as 7-zip, or right-click "Extract All" in Windows
+   3. If you were using an older Tracker version, then you'll want to follow the steps for [Upgrading](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide#upgrade-from-a-previous-version) below.
       > ![image](https://user-images.githubusercontent.com/4258818/183278070-f7ff3d40-8254-4aeb-90ca-b7acbeef7a80.png)
-   3. _Optional_: Move the entire folder somewhere easy to find, such as "My Documents"
+   4. _Optional_: Move the entire folder somewhere easy to find, such as "My Documents"
 
    > **Note**: Avoid keeping the Tracker folder and files inside of a **OneDrive** folder. This often causes issues and may prevent the Tracker from working.
 
 ### Upgrade From a Previous Version
-   1. Close Bizhawk entirely
-   2. Take the **new** Tracker files and move them into your **old** Tracker folder
-   3. When prompted to overwrite file(s), choose "Yes"
-   4. Open Bizhawk and [Load the Ironmon Tracker script](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide#2-load-the-ironmon-tracker-script)
+   1. If you haven't already, [download and extract](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide/_edit#1-download-the-latest-release) the latest Tracker release
+   2. If Bizhawk is currently open, close it completely
+   3. Take the **new** Tracker files and move them into your **old** Tracker folder with the goal of replacing the old files with the new ones
+   4. When prompted to overwrite file(s), choose "Yes"
+   5. Open Bizhawk and [Load the Ironmon Tracker script](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide#2-load-the-ironmon-tracker-script)
 
 #### Notes about Upgrading
    - Upgrading will preserve all of your Tracker's Settings, Themes, and any tracked data (TDAT) for your current game session
