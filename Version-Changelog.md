@@ -1,7 +1,7 @@
 ## 7.x.x - Self-Updating Tracker
 ### Version 7.0.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.0.0)
-- The Tracker can now [update itself automatically](https://user-images.githubusercontent.com/4258818/200697878-3b6a2cdd-1d6a-400b-b18c-f927c32f1c6f.png), no longer requiring you to download and install via Github releases (hurray!)
-- A new Pokémon icon set: [Virtual Pet](https://user-images.githubusercontent.com/4258818/200044699-5f30af18-0be3-494c-b939-41bc5cf1dc0a.png) by Ryastoise
+- The Tracker can now update itself automatically, no longer requiring you to download and install via Github releases (hurray!)
+- A new Pokémon icon set: Virtual Pet by Ryastoise
 - Accuracy and Evasion stat changes are now displayed when they are changed during battle
 - A backup copy of the previous auto-randomized ROM created by the Tracker is now saved
    - This is helpful when Quickloading too fast and forgot to check the log of your last seed
