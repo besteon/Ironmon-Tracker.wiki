@@ -1,3 +1,15 @@
+## 7.x.x - Self-Updating Tracker
+### Version 7.0.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.0.0)
+- The Tracker can now [update itself automatically](https://user-images.githubusercontent.com/4258818/200697878-3b6a2cdd-1d6a-400b-b18c-f927c32f1c6f.png), no longer requiring you to download and install via Github releases (hurray!)
+- A new Pokémon icon set: [Virtual Pet](https://user-images.githubusercontent.com/4258818/200044699-5f30af18-0be3-494c-b939-41bc5cf1dc0a.png) by Ryastoise
+- Accuracy and Evasion stat changes are now displayed when they are changed during battle
+- A backup copy of the previous auto-randomized ROM created by the Tracker is now saved
+   - This is helpful when Quickloading too fast and forgot to check the log of your last seed
+- Fixed bug where Synchronize wouldn't get tracked if it failed to apply status
+- Fixed bug with using item on first turn of battle prevents enemy move from being tracked
+- Fixed bug with Damp ability loop where its value could get out-of-bounds
+- Prevent auto-saving tracked data before a game official begins: user hasn't picked their starter yet
+
 ## 6.x.x / 0.6.x - Numerous Feature Additions
 ### Version 6.5.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v6.5.0)
 - The enemy Pokémon screen now displays a "last seen level" which tracks the level of that Pokémon species the last time you encountered it
