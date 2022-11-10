@@ -4,11 +4,10 @@
 - A new Pokémon icon set: Virtual Pet by Ryastoise
 - Accuracy and Evasion stat changes are now displayed when they are changed during battle
 - A backup copy of the previous auto-randomized ROM created by the Tracker is now saved
-   - This is helpful when Quickloading too fast and forgot to check the log of your last seed
+   - This is helpful when Quickloading too fast and forgetting to check the log of your last seed
 - Fixed bug where Synchronize wouldn't get tracked if it failed to apply status
 - Fixed bug with using item on first turn of battle prevents enemy move from being tracked
 - Fixed bug with Damp ability loop where its value could get out-of-bounds
-- Prevent auto-saving tracked data before a game official begins: user hasn't picked their starter yet
 
 ## 6.x.x / 0.6.x - Numerous Feature Additions
 ### Version 6.5.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v6.5.0)
