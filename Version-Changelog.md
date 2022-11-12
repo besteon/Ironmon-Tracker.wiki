@@ -1,4 +1,9 @@
 ## 7.x.x - Self-Updating Tracker
+### Version 7.0.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.0.1)
+- Fixed a **critical** missing safety check when Quickloading "Generate a new ROM" for the very first time would fail
+- Fixed a missing nil check when using ROM Folder Quickload without first restarting Bizhawk
+- When performing an auto-update, the Tracked Data is now first saved to the TDAT file, then the update occurs (mostly non-impactful change)
+- Added two extra routes names for trainer battles in RSE: "Weather Institute 1F" and "Weather Institute 2F"
 ### Version 7.0.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.0.0)
 - The Tracker can now update itself automatically, no longer requiring you to download and install via Github releases (hurray!)
 - A new Pokémon icon set: Virtual Pet by Ryastoise
