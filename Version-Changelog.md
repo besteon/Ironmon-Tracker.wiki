@@ -1,4 +1,9 @@
 ## 7.x.x - Self-Updating Tracker
+### Version 7.0.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.0.2)
+- Tracker Settings menu has new buttons: Extras, Stats, and Help (links to the [wiki](https://github.com/besteon/Ironmon-Tracker/wiki) here on Github)
+   - A pedometer for counting steps has been included in "Extras"
+- Fixed a bug where Low Kick would crash the tracker if the player encountered an unidentified ghost in Pokémon Tower
+- Fixed a bug where the attempt counter would increment even if it failed to load a new ROM
 ### Version 7.0.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.0.1)
 - Fixed a **critical** missing safety check when Quickloading "Generate a new ROM" for the very first time would fail
 - Fixed a missing nil check when using ROM Folder Quickload without first restarting Bizhawk
