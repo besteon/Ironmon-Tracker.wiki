@@ -1,7 +1,6 @@
 ## Contents:
 1. [Download the latest release](#1-download-the-latest-release)
-   - [Upgrade From a Previous Version](#upgrade-from-a-previous-version)
-   - [Linux Users](#linux-users)
+   - [Notes for Linux Users](#notes-for-linux-users)
 2. [Load the Ironmon Tracker script](#2-load-the-ironmon-tracker-script)
 3. [Setup the Ironmon Tracker](#3-setup-the-ironmon-tracker)
 4. [Start Playing!](#4-start-playing)
@@ -15,21 +14,7 @@
 
       > **Note**: Avoid keeping the Tracker folder and files inside of a **OneDrive** folder. This often causes issues and may prevent the Tracker from working.
 
-### Upgrade From a Previous Version
-   1. If you haven't already, [download and extract](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide/_edit#1-download-the-latest-release) the latest Tracker release
-   2. If Bizhawk is currently open, close it completely
-   3. Take the **new Tracker files** and move them into your **old Tracker folder** with the goal of replacing the old files with the new ones
-      > ![image](https://user-images.githubusercontent.com/4258818/199601511-3de1ed71-695e-4310-a03e-a5fdeceebc15.png)
-   4. When prompted to overwrite file(s), choose "Yes"
-   5. Open Bizhawk and [Load the Ironmon Tracker script](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide#2-load-the-ironmon-tracker-script)
-
-#### Notes about Upgrading
-   - Upgrading will preserve all of your Tracker's Settings, Themes, and any tracked data (TDAT) for your current game session
-   - Depending on what version you are upgrading from, the timing for *when* you perform the upgrade is important:
-      - **v0.5.2 or older**: Wait until after you finish your entire current game playthrough before upgrading
-      - **v0.5.3 or newer**: You can upgrade at any time, even in the middle of a playthrough, but only outside of battle. End any current battles first and save your game
-
-### Linux Users
+### Notes for Linux Users
    1. You will also want to download and install the [Franklin Gothic Medium](https://fontsgeek.com/fonts/Franklin-Gothic-Medium-Regular) font if you don't have it installed already, otherwise the font size / UI scaling will be all messed up.
    2. If the é character in Pokémon doesn't render correctly, you can try the following:
       1. Disable/Remove the tracker script in the Lua Console if it is currently running.
