@@ -4,6 +4,8 @@
 
 [Quickstart User's Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Quickstart-Guide)
 
+[Streamer Setup Tips](https://github.com/besteon/Ironmon-Tracker/wiki/Streamer-Setup-Tips)
+
 [Quick-load a new ROM](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM)
 
 [Tracker Settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings)
