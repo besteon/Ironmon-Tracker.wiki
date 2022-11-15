@@ -1,4 +1,9 @@
 ## 7.x.x - Self-Updating Tracker
+### Version 7.0.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.0.3)
+- Fixed a bug where the move "Struggle" was tracked in some cases
+- Fixed a bug where tracker would freeze on some story-related double battles (Ruby/Sapphire/Emerald)
+- Updated some Route Data locations and names (Ruby/Sapphire/Emerald)
+- Updated Startup Screen to show an edit-icon for the attempts counter
 ### Version 7.0.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.0.2)
 - Tracker Settings menu has new buttons: Extras, Stats, and Help (links to the [wiki](https://github.com/besteon/Ironmon-Tracker/wiki) here on Github)
    - A pedometer for counting steps has been included in "Extras"
