@@ -1,9 +1,9 @@
 ## Contents:
-1. [Download the latest release](#1-download-the-latest-release)
+1. [Download the latest release](#step-1-download-the-latest-release)
    - [Notes for Linux Users](#notes-for-linux-users)
-2. [Load the Ironmon Tracker script](#2-load-the-ironmon-tracker-script)
-3. [Setup the Ironmon Tracker](#3-setup-the-ironmon-tracker)
-4. [Start Playing!](#4-start-playing)
+2. [Load the Ironmon Tracker script](#step-2-load-the-ironmon-tracker-script)
+3. [Setup the Ironmon Tracker](#step-3-setup-the-ironmon-tracker)
+4. [Start Playing!](#step-4-start-playing)
 
 ## Step 1: Download the latest release
    1. Download the latest `Ironmon-Tracker-#.#.#.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
