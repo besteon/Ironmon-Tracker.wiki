@@ -1,6 +1,6 @@
 ## Contents:
-1. [Attempts Counter](#1-attempts-counter)
-2. [Animated Pokémon Pop-out](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#animated-pokemon-pop-out)
+1. [Attempts Counter](#attempts-counter)
+2. [Animated Pokemon Pop-out](#animated-pokemon-pop-out)
 
 ## Attempts Counter
 The Tracker includes an "attempts counter" that is incremented automatically when you [Quickload](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM) a new game ROM. The counter is a simple way to track how many games, or attempts, you go through.
@@ -18,3 +18,8 @@ The Tracker includes an "attempts counter" that is incremented automatically whe
 
 ### Usage Tips
 You can change the attempts number if it ever gets out of sync or looks wrong for any reason. You can do so when a new game begins and the attempts number is shown on the Startup Screen. Simply click on the number. The Tracker will then open a dialog prompt asking for a new attempts number.
+
+## Animated Pokemon Pop-out
+This feature add-on allows the Tracker display the lead Pokémon in your party as a 3D animated mode, opened in a separate transparent window. You can add this window as a source to your stream setup and display it anywhere on your overlay. For setup and usage, visit the [wiki page](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#animated-pokemon-pop-out) for this add-on.
+
+   > ![image](https://user-images.githubusercontent.com/4258818/184241184-77186359-247e-422c-ace3-3cd4bf905bf5.png)
