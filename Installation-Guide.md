@@ -8,9 +8,8 @@
 ## Step 1: Download the latest release
    1. Download the latest `Ironmon-Tracker-#.#.#.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
    2. Extract the contents of the `.zip` file using a program such as 7-zip, or right-click "Extract All" in Windows
-   3. If you were using an older Tracker version, then you'll want to follow the steps for [Upgrading](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide#upgrade-from-a-previous-version) below.
       > ![image](https://user-images.githubusercontent.com/4258818/183278070-f7ff3d40-8254-4aeb-90ca-b7acbeef7a80.png)
-   4. _Optional_: Move the entire folder somewhere easy to find, such as "My Documents"
+   3. _Optional_: Move the entire folder somewhere easy to find, such as "My Documents"
 
       > **Note**: Avoid keeping the Tracker folder and files inside of a **OneDrive** folder. This often causes issues and may prevent the Tracker from working.
 
