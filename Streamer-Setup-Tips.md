@@ -1,8 +1,8 @@
 ## Contents:
-1. [Attempts Counter](#attempts-counter)
+1. [Automatic Attempts Counter](#automatic-attempts-counter)
 2. [Animated Pokemon Pop-out](#animated-pokemon-pop-out)
 
-## Attempts Counter
+## Automatic Attempts Counter
 The Tracker includes an "attempts counter" that is incremented automatically when you [Quickload](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM) a new game ROM. The counter is a simple way to track how many games, or attempts, you go through.
 
    > ![image](https://user-images.githubusercontent.com/4258818/201850592-1d508174-4221-4449-a540-aeff03da91a9.png)
