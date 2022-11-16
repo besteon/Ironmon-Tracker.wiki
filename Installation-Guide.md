@@ -10,8 +10,7 @@
    2. Extract the contents of the `.zip` file using a program such as 7-zip, or right-click "Extract All" in Windows
       > ![image](https://user-images.githubusercontent.com/4258818/183278070-f7ff3d40-8254-4aeb-90ca-b7acbeef7a80.png)
    3. _Optional_: Move the entire folder somewhere easy to find, such as "My Documents"
-
-      > **Note**: Avoid keeping the Tracker folder and files inside of a **OneDrive** folder. This often causes issues and may prevent the Tracker from working.
+      - **Note**: Avoid keeping the Tracker folder and files inside of a **OneDrive** folder. This often causes issues and may prevent the Tracker from working.
 
 ### Notes for Linux Users
    1. You will also want to download and install the [Franklin Gothic Medium](https://fontsgeek.com/fonts/Franklin-Gothic-Medium-Regular) font if you don't have it installed already, otherwise the font size / UI scaling will be all messed up.
