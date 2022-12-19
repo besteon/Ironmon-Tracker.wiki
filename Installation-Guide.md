@@ -1,48 +1,49 @@
 ## Contents:
 1. [Download the latest release](#step-1-download-the-latest-release)
-   - [Notes for Linux Users](#notes-for-linux-users)
-2. [Load the Ironmon Tracker script](#step-2-load-the-ironmon-tracker-script)
+2. [Load the Tracker script into your emulator](#step-2-load-the-tracker-script-into-your-emulator)
+   1. [Install for Bizhawk](#install-for-bizhawk)
+      - [Notes for Linux Users](#notes-for-linux-users)
+   2. [Install for mGBA](#install-for-mgba)
 3. [Setup the Ironmon Tracker](#step-3-setup-the-ironmon-tracker)
 4. [Start Playing!](#step-4-start-playing)
 
 ## Step 1: Download the latest release
    1. Download the latest `Ironmon-Tracker-#.#.#.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
-   2. Extract the contents of the `.zip` file using a program such as 7-zip, or right-click "Extract All" in Windows
+   2. Extract the contents of the `.zip` file with right-click -> "Extract All" in Windows, or by using a program such as 7-zip
       > ![image](https://user-images.githubusercontent.com/4258818/183278070-f7ff3d40-8254-4aeb-90ca-b7acbeef7a80.png)
    3. _Optional_: Move the entire folder somewhere easy to find, such as "My Documents"
-      - **Note**: Avoid keeping the Tracker folder and files inside of a **OneDrive** folder. This often causes issues and may prevent the Tracker from working.
 
-### Notes for Linux Users
-   1. You will also want to download and install the [Franklin Gothic Medium](https://fontsgeek.com/fonts/Franklin-Gothic-Medium-Regular) font if you don't have it installed already, otherwise the font size / UI scaling will be all messed up.
-   2. If the é character in Pokémon doesn't render correctly, you can try the following:
-      1. Disable/Remove the tracker script in the Lua Console if it is currently running.
-      2. Go to the `ironmon_tracker` folder within the tracker folder and open `Constants.lua` in a text editor.
-      3. Locate the following section of code in the file:
-         ```lua
-         Constants.Words = {
-	         POKEMON = "Pok\233mon",
-	         POKE = "Pok\233",
-         }
-         ```
-      4. Try manually replacing `\233` with a direct copy-paste of the é character, save the file and re-load the tracker. See if that renders correctly.
-         - If the above doesn't work, feel free to try other variations and see if anything works for you. If nothing works then at the very least you can simply spell it out as "Pokemon" and "Poke", respectively.
-         - If you find something that works, let us know so we can add it here to potentially help others!
+   > **Note**: Avoid keeping the Tracker folder and files inside of a **OneDrive** folder. This will prevent several of the Tracker's features from working properly, including the auto-updater.
 
-## Step 2: Load the Ironmon Tracker script
-   1. Open [Bizhawk 2.8+](https://github.com/TASEmulators/BizHawk/releases/latest/) (EmuHawk.exe) and open a Pokémon game ROM
-   2. On Bizhawk, click `Tools -> Lua Console`
+## Step 2: Load the Tracker script into your emulator
+
+### Install for Bizhawk
+   1. If you haven't already, download the [latest Bizhawk version](https://github.com/TASEmulators/BizHawk/releases/latest/) (2.8 or higher is required) and [install necessary prereqs](https://github.com/TASEmulators/BizHawk-Prereqs/releases/latest/)
+   2. Open the Bizhawk emulator _(EmuHawk.exe)_ and load a Pokémon game ROM (See supported games [here](https://github.com/besteon/Ironmon-Tracker#supported-games).)
+   3. In the Bizhawk menus at the top, click `Tools -> Lua Console`
       > ![image](https://user-images.githubusercontent.com/4258818/183259257-36493551-bfa0-46df-92c9-d19903bfd68f.png)
-   3. If there are any existing Ironmon Tracker scripts, highlight them one at a time and remove them: click the `X` icon button or press the `Delete` key
-   4. Click `Script -> Open Script...` or press `Ctrl+O`
+   4. If there are any existing Ironmon Tracker scripts, highlight them one at a time and remove them: click the `X` icon button or press the `Delete` key
+   5. Click `Script -> Open Script...` or press `Ctrl+O`
       > ![image](https://user-images.githubusercontent.com/4258818/195912340-c5082d0c-74d8-4285-9273-f3a245f79b27.png)
-   5. Locate and select the `Ironmon-Tracker.lua` script file from the new Ironmon-Tracker release folder you downloaded, and open it
+   6. Locate and select the `Ironmon-Tracker.lua` script file from the new Ironmon-Tracker release folder you downloaded, and open it
       > ![image](https://user-images.githubusercontent.com/4258818/183259095-5a1f0f20-e4b4-4a6c-9031-a6b1684a1980.png)
-   6. The Ironmon Tracker should now be loaded and appear on Bizhawk
+   7. The Ironmon Tracker should now be loaded and appear on Bizhawk
       - If you haven't loaded a ROM yet, the Lua Console should look something like this:
          > ![image](https://user-images.githubusercontent.com/106463662/199049049-b5f87ce5-9a0b-4c58-9f0f-9d6a8c39941f.png)
       - Once you load a ROM, then it should look something like this:
          > ![image](https://user-images.githubusercontent.com/106463662/199057775-1d38211b-2684-4ff9-8198-54f516efffa6.png)
       - If you see no output at all, see [here](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting#nothing-happens-and-no-error-messages-or-output-is-shown-in-the-lua-console) as you may have accidentally clicked on `New Script` instead of `Open Script`
+
+### Notes for Linux Users
+   1. We recommend using Bizhawk version 2.9 or higher. This version of Bizhawk contains quite a few compatibility updates to allow many Tracker features to work. Using version 2.8 may cause unexpected issues.
+   2. You will also want to download and install the [Franklin Gothic Medium](https://fontsgeek.com/fonts/Franklin-Gothic-Medium-Regular) font if you don't have it installed already, otherwise the font size / UI scaling will be all messed up.
+
+### Install for mGBA
+   1. If you haven't already, download the [latest mGBA version](https://mgba.io/downloads.html) (0.10.0 or higher is required)
+   2. Open the mGBA emulator and load a Pokémon game ROM (See supported games [here](https://github.com/besteon/Ironmon-Tracker#supported-games).)
+   3. From the emulator menus at the top, click `Tools -> Scripting`
+   4. In the console window, click `File -> Load Script`
+   5. Then locate the `Ironmon-Tracker.lua` file in the Tracker folder, and open it
 
 ## Step 3: Setup the Ironmon Tracker
    1. At this point, you can load up a game ROM and/or unpause your game if you haven't already
