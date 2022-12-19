@@ -1,38 +1,90 @@
-## Quick-load a new ROM
-The Ironmon Tracker offers a feature to allow you to Quick-load (reset) a new ROM. This is especially helpful if you are playing a randomized Pokémon game and want to restart your game to a different randomized ROM with different Pokémon.
+## Contents
+- [Introduction to Quickload](#introduction-to-quickload)
+- [Requirements](#requirements)
+- [Choose a Quickload mode](#choose-a-quickload-mode)
+- [Setup for Bizhawk](#setup-for-bizhawk)
+   1. [Mode 1: Use premade ROMs](#bizhawk-mode-1-use-premade-roms)
+   2. [Mode 2: Generate ROM each time](#bizhawk-mode-2-generate-rom-each-time)
+- [Setup for mGBA](#setup-for-mgba)
+   1. [Mode 1: Use premade ROMs](#mgba-mode-1-use-premade-roms)
+   2. [Mode 2: Generate ROM each time](#mgba-mode-2-generate-rom-each-time)
 
-> NOTE: To activate the Quick-load reset, press the `A + B + Start` buttons all-at-once on your controller. These use the same buttons you mapped in the Bizhawk emulator under Bizhawk -> Config -> Controllers.
+## Introduction to Quickload
+The Ironmon Tracker offers a feature to allow you to Quickload a new game ROM to play. While this looks like you are "resetting" your game, this process is actually loading up a completely different randomized game ROM. This is especially helpful if you are playing a randomized Pokémon game and want to restart your game to a different randomized ROM with different Pokémon.
 
-### Setup
-To setup the Quick-load feature, click on the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184146554-f69c05f1-ace5-4ece-b6ef-96a86a8fe0a0.png) on the Tracker screen to access the settings menu. Then navigate to `Tracker Setup` -> `Quick-load`.
+NOTE: To activate Quickload, press the `A + B + Start` buttons all-at-once on your controller. These use the same buttons you mapped in the Bizhawk emulator under Bizhawk -> Config -> Controllers or in mGBA under the Tracker Setup screen on the left sidebar.
 
-**The Quick-load feature offers two different ways use it, each requiring it's own setup:**
-1. From a set of premade ROMs stored in a folder
-2. By automatically generating a new randomized ROM each time
+## Requirements
+
+You will need:
+- Java 64-bit Offline - [Download](https://www.java.com/en/download/manual.jsp)
+- Randomizer ZX Program (v4.5.1) - [Download](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/releases/latest)
+
+## Choose a Quickload mode
+To setup the Quickload feature, you'll first want to decide what Quickload mode or method you'd like to use. There are two different ways use it, each requiring it's own setup. You can only have one of these two modes active at any given time, but you can always swap to using the other mode later if you want.
+
+- Mode #1: **Use premade ROMs**
+- Mode #2: **Generate a ROM each time**
+
+The first mode "**Use premade ROMs**" requires that you create multiple ROMs beforehand, while the second mode "**Generate a ROM each time**" requires you provide the Tracker with three files in order to create the ROMs for you.
+
+***
+
+## Setup for Bizhawk
+Click on the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184146554-f69c05f1-ace5-4ece-b6ef-96a86a8fe0a0.png) on the Tracker screen to access the settings navigation menu. Click the `Quickload` menu option to be taken to the Quickload Setup screen.
 
 ![image](https://user-images.githubusercontent.com/4258818/186506615-bfa9da6a-deaf-46b1-83e5-0667995b610e.png)
 
-### Option 1: Quick-load from a set of premade ROMs
-You can create a bunch of seeds (ROMs) ahead of time, and then use a button combination to instantly restart your game to load the next seed in order. For example, if you are currently playing the seed "Fire Red 103" then a quick-load reset will attempt to load up the ROM `Fire Red 104.gba`
+### Bizhawk Mode 1: Use premade ROMs
 
-To setup this feature, you'll need to:
-   1. Tell the Tracker where your ROMs folder is, the folder that contains all your randomized seeds. Click the SET button and select any of your seeds in the folder you want to set, the Tracker will use this folder when looking for the next seed to load up.
-   2. Next, make sure all of your seeds are in a numerical order. For example: you can start at 13 with a file name like `kaizo13.gba`. Pressing the button combination would then load `kaizo14.gba`. Press it again and `kaizo15.gba` is loaded, and so on.
-   3. Finally, make sure the ROM you currently have loaded is a ROM in this folder. If you're unsure, simply close your current ROM through Bizhawk, then open a ROM from this folder.
+**Setup:**
+   1. If you haven't already, first create a batch of randomized ROMs using the Randomizer program's batch feature in its Settings menu
+   2. Ensure that the ROMs are numbered in sequential order, such as EmeraldKaizo1.gba, EmeraldKaizo2.gba, etc.
+   3. Set the "ROMs Folder" on the Quickload Setup screen of the Tracker.
+      - Select the folder that contains the ROMs you created in step 1 by selecting any of the ROMs in that folder
+   4. Finally, make sure the ROM you currently have loaded in the emulator is a ROM in this folder. If you're unsure, simply close your current ROM through Bizhawk, then open a ROM from this folder.
 
-### Option 2: Quick-load by auto-generating a new ROM each time
-You can setup the Tracker to use the Randomizer ZX program, along with randomization settings and a source game ROM, to generate a new ROM for you when you activate Quick-load reset. This uses the same process that the Randomizer ZX batch randomization feature uses and takes about 2-4 seconds depending on your computer's hardware.
+### Bizhawk Mode 2: Generate ROM each time
 
-**Requirements to use this feature:**
-- You must have [Java - 64-bit Offline](https://www.java.com/en/download/manual.jsp) version installed
-- If you use the Settings files that come preloaded with the Tracker, you must use a matching Randomizer ZX version (`.jar` file)
-   - The preloaded Settings files are created with the [latest Randomizer ZX program](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/releases/latest), currently v4.5.1
+With this mode you can have the Tracker generate a new randomized ROM for you each time you activate Quickload. This ROM creation uses the same process that the Randomizer ZX batch randomization uses. It takes approximately 2-4 seconds to create a ROM, depending on your computer's hardware.
 
-> NOTE: If you notice old save data from a previous game keeps appearing, you can clear it out by pressing the following button combo on the opening screen before starting a game: `SELECT + UP + B` 
+**Setup:**
+   1. First select the checkbox for "Generate ROM each time". Next you'll supply each of the three required files
+   2. Choose the "**Randomizer JAR**" file by clicking the SET button. A file prompt will appear asking you to select the `.jar` file used by your Randomizer program. This file can be found in your Randomizer folder usually named: `PokeRandoZX.jar`
+   3. Choose the "**Source ROM**" file by clicking the SET button. A file prompt will appear asking you to select the `.gba` file which will be used by the Randomizer program. This is usually a vanilla, unmodified Pokémon game ROM.
+      - Note: Do *not* use an already randomized ROM
+   4. Choose the "**Settings File**" file by clicking the SET button. A file prompt will appear asking you to select one of the preloaded IronMon rule sets ending in `.rnqs`
+      - Alternatively, you can make your own Randomizer Settings file and choose that
 
-To setup this feature, you'll need to:
-   1. Click the SET button for "Randomizer JAR". A file prompt will appear asking you to select the `.jar` file used by your randomizer program, usually named: `PokeRandoZX.jar`
-   2. Click the SET button for "Source ROM". A file prompt will appear asking you to select the `.gba` file which will be used by the randomizer program. This is usually a vanilla, unmodified Pokémon game ROM; do *not* use an already randomized ROM
-   3. Click the SET button for "Settings File". A file prompt will appear asking you to select one of the preloaded IronMon rule sets, or you choose your own Randomizer Settings file ending in `.rnqs`
+**Usage Notes:**
+- If you use the preloaded Settings files (`.rnqs`) that come with the Tracker, then you must use a matching Randomizer ZX version (`.jar` file)
+   - The preloaded Settings files were created with version 4.5.1 of the Randomizer ZX program
+- If you notice **old save data** from a previous game keeps appearing, you can clear it out by pressing the following button combo on the opening screen before starting a game: `SELECT + UP + B`
 
-As each setup requirement is completed (a file has been properly selected) a check mark will appear to indicate that it has been setup properly. The Quick-load feature is ready for use once all required files have check marks. If you encounter any errors when using the Quick-load feature, double-check that each file is the correct file (note the file extension).
+***
+
+## Setup for mGBA
+The Quickload feature is a feature of the Ironmon Tracker that allows you to easily load a new game ROM to play, without having to go through any menus or do it manually. To use the Quickload feature of the Tracker, you'll need to provide it with all of the required files it needs. The Tracker will use these files to load up a new game ROM each time you activate Quickload by pressing the button combination (`A + B + START` by default).
+
+Regardless of which Quickload mode you choose, you'll be putting the required files in the `quickload` folder found inside your main Tracker folder
+
+### mGBA Mode 1: Use premade ROMs
+You will need to provide the Tracker with all of the randomized game ROM files that you made.
+
+**Setup:**
+  1. If you haven't already, first create a batch of randomized ROMs using the Randomizer program.
+  2. Ensure that the ROMs are numbered in sequential order, such as FireRed1.gba, FireRed2.gba, etc
+  3. Place all of the ROMs into the `quickload` folder, found in your main Tracker folder
+  4. Finally, load up the first ROM (smallest number) from among them into your emulator
+
+### mGBA Mode 2: Generate ROM each time
+You will need to provide the Tracker with **three** files in order for it to create a randomized ROM for you. Place each file in the `quickload` folder found inside your main Tracker folderfolder.
+
+**Setup:**
+  1. Copy & paste the **JAR file** (typically named "PokeRandoZX.jar") from the Randomizer folder into the `quickload` folder
+  2. Copy & paste the **GBA ROM file** you want to use for creating a randomized game, and place it into the `quickload` folder
+      - Note: Do *not* use an already randomized game ROM
+  3. Copy & paste an **RNQS settings file** into the `quickload` folder
+      - This file is the Randomizer settings/options that determine how you want your game to be randomized
+      - You can either use one of the preloaded IronMon settings files found in the Tracker folder: `/ironmon_tracker/RandomizerSettings`
+      - Or you can make your own settings file using the Randomizer program, loading the settings you want, then clicking Save Settings
