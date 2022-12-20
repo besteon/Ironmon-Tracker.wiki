@@ -10,9 +10,10 @@ The Tracker includes an "attempts counter" that is incremented automatically whe
 1. In OBS or similar streaming software, locate the scene you wish to add the attempts counter to
 2. Click the [+], or add a new source to the scene
 3. Select "**Text Source**" or "Text (GDI+)", enter a name for it, then continue
+   > ![image](https://user-images.githubusercontent.com/4258818/201852472-490e3007-db36-41fe-92d4-6c0c2953513c.png)
 4. With the Text Source properties shown, check the box to "**Read from File**"
 5. Then in the file path below, open up the attempts counter file from your Tracker folder
-   > ![image](https://user-images.githubusercontent.com/4258818/201852472-490e3007-db36-41fe-92d4-6c0c2953513c.png)
+   > ![image](https://user-images.githubusercontent.com/4258818/208775266-c0b6e9ac-4c7e-4c39-b8cc-ee71359c320f.png)
 
 ### Usage Tips
 You can change the attempts number if it ever gets out of sync or looks wrong for any reason. You can do so when a new game begins and the attempts number is shown on the Startup Screen. Simply click on the number. The Tracker will then open a dialog prompt asking for a new attempts number.
