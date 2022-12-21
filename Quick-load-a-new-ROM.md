@@ -2,10 +2,10 @@
 - [Introduction to Quickload](#introduction-to-quickload)
 - [Requirements](#requirements)
 - [Choose a Quickload mode](#choose-a-quickload-mode)
-- [Setup for Bizhawk](#setup-for-bizhawk)
+- [Setup for Bizhawk only](#setup-for-bizhawk)
    1. [Mode 1: Use premade ROMs](#bizhawk-mode-1-use-premade-roms)
    2. [Mode 2: Generate ROM each time](#bizhawk-mode-2-generate-rom-each-time)
-- [Setup for mGBA](#setup-for-mgba)
+- [Simple Alternative Setup (mGBA/Bizhawk)](#simple-alternative-setup-for-mgba-or-bizhawk)
    1. [Mode 1: Use premade ROMs](#mgba-mode-1-use-premade-roms)
    2. [Mode 2: Generate ROM each time](#mgba-mode-2-generate-rom-each-time)
 
@@ -63,7 +63,7 @@ With this mode you can have the Tracker generate a new randomized ROM for you ea
 
 ***
 
-## Setup for mGBA
+## Simple Alternative Setup for mGBA or Bizhawk
 The Quickload feature is a feature of the Ironmon Tracker that allows you to easily load a new game ROM to play, without having to go through any menus or do it manually. To use the Quickload feature of the Tracker, you'll need to provide it with all of the required files it needs. The Tracker will use these files to load up a new game ROM each time you activate Quickload by pressing the button combination (`A + B + START` by default).
 
 Regardless of which Quickload mode you choose, you'll be putting the required files in the `quickload` folder found inside your main Tracker folder
