@@ -1,39 +1,41 @@
-### Navigation Menu
+## Navigation Menu
+**Click the Gear icon at the top of the Tracker screen to access the Tracker Settings menu**
+- Changes you make are stored in the `Settings.ini` file which can be found in your main Tracker folder
 
-**Click the Gear icon open the Navigation menu, where you can access pages for individual tracker settings.**
-- Click on a setting in any menu to turn it on or off! 
-- The Settings.ini file will update with your changes when you close the settings menu. You can still modify this file if you really need to..
-- If you want to keep settings between tracker upgrades, copy over your Settings.ini file to the new version.
+   > ![image](https://user-images.githubusercontent.com/4258818/209023225-cbc15ae0-538f-4c42-ac39-df89c355ff0e.png)
 
-   > ![image](https://user-images.githubusercontent.com/106463662/184130132-5d2458da-5ade-4da4-99b0-3ccbdc62797a.png)
-
-### Tracker Setup
-
+## Tracker Setup
 - Select an icon set for Pokémon from the available options. Click on the pokémon to cycle through random preview pokémon.
 - Click on "Edit Controls" to edit what buttons are used to toggle the view, or load the next seed. The buttons in this menu are GBA buttons, check your bizhawk controls config in `Config -> Controllers..` for what these are mapped to.
-- Click on "Quick-Load" to setup the [Quick Load a new ROM](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM) feature.
+
+  > ![image](https://user-images.githubusercontent.com/4258818/209023425-38985be3-069d-440b-b541-60945d051023.png)
+
+## Tracker Extras
 - If you have downloaded the required add-on files for the [Animated Pokémon popouts feature](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#animated-pokemon-pop-out) then you can find the setting to enable them here.
-
-  > ![image](https://user-images.githubusercontent.com/4258818/187862486-301ff97c-90ba-4c22-94f0-42f965a65c07.png)
-
-### Gameplay Options
-
-- Access Settings relating to gameplay.
-- The "Reveal info if randomized" setting toggles whether to show randomized move pp, power, accuracy, and/or randomized pokémon types if you are playing with either of those randomization settings. If the setting is disabled they will appear as unknown values.
 - Click on "Estimate Pokémon's Potential" to judge a pokémon similarly to the in-game [stats judge](https://bulbapedia.bulbagarden.net/wiki/Stats_judge).
 
-  > ![image](https://user-images.githubusercontent.com/106463662/184140366-7e2646f3-b1d8-4399-a683-8858adfac48c.png)
+  > ![image](https://user-images.githubusercontent.com/4258818/209023459-fac63620-f9b0-470d-ac50-64550be6fc1d.png)
 
-### Customize Theme
+## Gameplay Options
+- Access Settings relating to gameplay.
+- The "Reveal info if randomized" setting toggles whether to show randomized move pp, power, accuracy, and/or randomized pokémon types if you are playing with either of those randomization settings. If the setting is disabled they will appear as unknown values.
 
-- Choose from the pre-made themes using the "Presets" button.
-- Use the "Import" button to load in a theme from elsewhere.
+  > ![image](https://user-images.githubusercontent.com/4258818/209023513-416a9a58-7c82-4961-a79b-5482d8cac421.png)
+
+## Quickload Setup
+- Learn more about setting up the Tracker's QuickLoad feature on this wiki page: [Quick Load a new ROM](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM)
+
+  > ![image](https://user-images.githubusercontent.com/4258818/209023554-b4af6dc0-5d28-4c4d-82fb-9163d3d886e1.png)
+
+## Theme Library
+- Choose from any of the premade themes in the Theme Library to change your Tracker's appearance.
+- Use the "Import" button to load in a theme from a friend.
 - Use the "Export button to get a string to copy and share with others!
-- Click on a color to edit it individually, a preview will be shown of the tracker screen as you edit the color.
+- Click "Edit Theme Colors" to edit individual colors for any theme, a preview will be shown of the tracker screen as you edit the color.
 
-  > ![image](https://user-images.githubusercontent.com/4258818/184212848-31510ace-3f49-4862-afc9-435660c1b5af.png)
+  > ![image](https://user-images.githubusercontent.com/4258818/209023777-1c2d6cad-ec3c-47cb-bba9-16faa34579e2.png)
 
-### Manage Tracked Data
+## Manage Tracked Data
 
 - Contains information on how tracker data is saved and stored.
 - Use the "Save Data" button to manually save the tracker. This is useful if you wish to start a new game on the same Pokémon version but keep the tracker data from a previous game (for example, switching from kaizo runs to survival runs while a kaizo run is still on-going)
