@@ -1,4 +1,17 @@
-## 7.x.x - Self-Updating Tracker
+## 7.x.x - Support for MGBA, Bizhawk 2.9, Mac, and Linux
+### Version 7.1.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.0)
+- The Tracker is now compatible with mGBA and Linux! Supported OS's and emulators:
+   - **Windows**: mGBA, Bizhawk 2.9, Bizhawk 2.8 | **Mac**: mGBA | **Linux**: mGBA, Bizhawk 2.9, and partially Bizhawk 2.8
+- An alternative, and much simpler, [Quickload setup process](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM#simple-alternative-setup-for-mgba-or-bizhawk)
+- Better and more complete [tracked move history](https://user-images.githubusercontent.com/4258818/208857705-f4414043-7f19-40da-bbaa-2a75cc759d5a.png)
+- Can now [mark a enemy Pokémon's stat as neutral](https://user-images.githubusercontent.com/4258818/208824310-296e398e-ed4d-4bc3-804f-fe99e6f02b1c.png)
+- When Pokémon on your team learn new moves by level-up, these are now automatically tracked
+- Improved Auto-Updater and Installer script
+- Tracker now attempts to autoflush saveRAM _(we still recommend manually flushing to be safe)_
+- Fixed a bug where enemy moves wouldn't track if player used an item/heal as their first action during a battle
+- Fixed a bug where poison-type status moves incorrectly showed they could affect poison-type Pokémon
+- [mGBA only] Added info about a Pokémon's resistances, immunities, and weaknesses 
+- [mGBA only] Route Data in most places shows min/max encounter levels for Pokémon
 ### Version 7.0.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.0.3)
 - Fixed a bug where the move "Struggle" was tracked in some cases
 - Fixed a bug where tracker would freeze on some story-related double battles (Ruby/Sapphire/Emerald)
