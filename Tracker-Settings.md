@@ -41,7 +41,7 @@
 - Use the "Save Data" button to manually save the tracker. This is useful if you wish to start a new game on the same Pokémon version but keep the tracker data from a previous game (for example, switching from kaizo runs to survival runs while a kaizo run is still on-going)
 - Use the "Load Data" button to manually load in a saved `.tdat` file.
 
-  > ![image](https://user-images.githubusercontent.com/106463662/184142144-e89f0839-7eb0-4f52-a3bc-7ae825a59525.png)
+  > ![image](https://user-images.githubusercontent.com/4258818/209024193-75e39df8-8f4c-4bf3-9167-b315dbc03188.png)
 
 ---
 
