@@ -6,8 +6,8 @@
    1. [Mode 1: Use premade ROMs](#bizhawk-mode-1-use-premade-roms)
    2. [Mode 2: Generate ROM each time](#bizhawk-mode-2-generate-rom-each-time)
 - [Simple Alternative Setup (mGBA/Bizhawk)](#simple-alternative-setup-for-mgba-or-bizhawk)
-   1. [Mode 1: Use premade ROMs](#mgba-mode-1-use-premade-roms)
-   2. [Mode 2: Generate ROM each time](#mgba-mode-2-generate-rom-each-time)
+   1. [Mode 1: Use premade ROMs](#simple-mode-1-use-premade-roms)
+   2. [Mode 2: Generate ROM each time](#simple-mode-2-generate-rom-each-time)
 
 ## Introduction to Quickload
 The Ironmon Tracker offers a feature to allow you to Quickload a new game ROM to play. While this looks like you are "resetting" your game, this process is actually loading up a completely different randomized game ROM. This is especially helpful if you are playing a randomized Pokémon game and want to restart your game to a different randomized ROM with different Pokémon.
@@ -68,8 +68,10 @@ The Quickload feature is a feature of the Ironmon Tracker that allows you to eas
 
 Regardless of which Quickload mode you choose, you'll be putting the required files in the `quickload` folder found inside your main Tracker folder
 
-### mGBA Mode 1: Use premade ROMs
+### Simple Mode 1: Use premade ROMs
 You will need to provide the Tracker with all of the randomized game ROM files that you made.
+
+   > ![image](https://user-images.githubusercontent.com/4258818/209045427-00526a12-23bf-4261-93d8-f0cee747a766.png)
 
 **Setup:**
   1. If you haven't already, first create a batch of randomized ROMs using the Randomizer program.
@@ -77,8 +79,10 @@ You will need to provide the Tracker with all of the randomized game ROM files t
   3. Place all of the ROMs into the `quickload` folder, found in your main Tracker folder
   4. Finally, load up the first ROM (smallest number) from among them into your emulator
 
-### mGBA Mode 2: Generate ROM each time
-You will need to provide the Tracker with **three** files in order for it to create a randomized ROM for you. Place each file in the `quickload` folder found inside your main Tracker folderfolder.
+### Simple Mode 2: Generate ROM each time
+You will need to provide the Tracker with **three** files in order for it to create a randomized ROM for you. Place each file in the `quickload` folder found inside your main Tracker folder.
+
+   > ![image](https://user-images.githubusercontent.com/4258818/209045164-9f542bdd-2cb8-4a45-b42e-0c77840d924b.png)
 
 **Setup:**
   1. Copy & paste the **JAR file** (typically named "PokeRandoZX.jar") from the Randomizer folder into the `quickload` folder
