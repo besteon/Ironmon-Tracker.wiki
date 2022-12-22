@@ -1,7 +1,8 @@
 ## Contents
 1. [Download the latest release](#step-1-download-the-latest-release)
-   1. [Express Install Method (v7.1.0+)](#express-install-method-v710)
-   2. [Original Install Method](#original-install-method)
+   1. [Already have the Tracker?](#already-have-the-tracker-v700)
+   2. [Express Install Method (v7.1.0+)](#express-install-method-v710)
+   3. [Original Install Method](#original-install-method)
 2. [Load the Tracker script into your emulator](#step-2-load-the-tracker-script-into-your-emulator)
    1. [Install for Bizhawk](#install-for-bizhawk)
       - [Notes for Linux Users](#notes-for-linux-users)
@@ -10,6 +11,13 @@
 4. [Start Playing!](#step-4-start-playing)
 
 ## Step 1: Download the latest release
+
+### Already have the Tracker? (v7.0.0+)
+   1. If you already have the Ironmon Tracker and are on version 7.0.0 or higher, you can automatically update to the latest Tracker version using the Tracker itself
+   2. To do so, open your emulator with a game ROM and the Ironmon Tracker loaded
+   3. Click the Gear icon at the top of the Tracker screen, then click Update. You may have to click "Check for Updates"
+   4. Click "Update automatically", wait for the update to download and install, then click "Restart Tracker"
+      > ![image](https://user-images.githubusercontent.com/4258818/209233666-9ec3ae38-fc94-4567-9d76-eb4849e7c611.png)
 
 ### Express Install Method (v7.1.0+)
    1. Download the `UpdateOrInstall.lua` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
