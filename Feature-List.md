@@ -35,7 +35,7 @@
 
 ## Themes
 
-Customize the way your tracker looks by editing the theme colors for any of it's element. Access this in the [Customize Theme](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#customize-theme) menu by clicking the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184146554-f69c05f1-ace5-4ece-b6ef-96a86a8fe0a0.png) near the top of the tracker screen.
+Customize the way your tracker looks by editing the theme colors for any of it's element. Access this in the [Theme Library](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#theme-library) menu by clicking the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184146554-f69c05f1-ace5-4ece-b6ef-96a86a8fe0a0.png) near the top of the tracker screen.
 
   - Choose from a handful of preloaded themes.
   - Want to make a small change, or change everything? Go for it! Changes will save in your Settings.ini file so they persist between play sessions.
