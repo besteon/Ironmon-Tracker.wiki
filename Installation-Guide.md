@@ -1,5 +1,7 @@
 ## Contents
 1. [Download the latest release](#step-1-download-the-latest-release)
+   1. [Express Install Method (v7.1.0+)](#express-install-method-v710)
+   2. [Original Install Method](#original-install-method)
 2. [Load the Tracker script into your emulator](#step-2-load-the-tracker-script-into-your-emulator)
    1. [Install for Bizhawk](#install-for-bizhawk)
       - [Notes for Linux Users](#notes-for-linux-users)
@@ -8,6 +10,16 @@
 4. [Start Playing!](#step-4-start-playing)
 
 ## Step 1: Download the latest release
+
+### Express Install Method (v7.1.0+)
+   1. Download the `UpdateOrInstall.lua` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
+   2. Move the downloaded file to the folder in which you want the tracker to be installed
+      > **Note**: Do not place inside a **OneDrive** (or similar cloud storage) folder
+   3. Open up your emulator and follow the steps in the "[Load the Tracker script into your emulator](#step-2-load-the-tracker-script-into-your-emulator)" section
+      - Load up the `UpdateOrInstall.lua` file instead of the `Ironmon-Tracker.lua` file
+   4. Follow the prompts to complete installation
+
+### Original Install Method
    1. Download the latest `Ironmon-Tracker-#.#.#.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
    2. Extract the contents of the `.zip` file with right-click -> "Extract All" in Windows, or by using a program such as 7-zip
       > ![image](https://user-images.githubusercontent.com/4258818/183278070-f7ff3d40-8254-4aeb-90ca-b7acbeef7a80.png)
