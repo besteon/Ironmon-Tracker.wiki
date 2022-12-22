@@ -36,6 +36,6 @@ This feature add-on allows the Tracker display the lead Pokémon in your party a
 
 - Info on downloading and setting up the add-on can be found here:
    - [Download and Setup](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#animated-pokemon-pop-out)
-> Note: the transparent window only works on Bizhawk, the mGBA implementation instead makes a GIF file in the tracker folder that you can set as a source
+> Note: the transparent window only works on Bizhawk, the mGBA implementation instead makes a GIF file in the tracker folder that you can set as an image source
 >
 > ![image](https://user-images.githubusercontent.com/4258818/184241184-77186359-247e-422c-ace3-3cd4bf905bf5.png)
