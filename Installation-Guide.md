@@ -69,3 +69,4 @@
 ## Step 4: Start Playing!
    1. Now that you've got everything setup, you're ready to start playing and enjoy using the Tracker
    2. If this is your first time using it, check out the [Quickstart Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Quickstart-Guide) to learn more about the type of information that it shows as well as all of it's features
+   3. If you are a streamer, check out our [Streamer Setup Tips](https://github.com/besteon/Ironmon-Tracker/wiki/Streamer-Setup-Tips)!
