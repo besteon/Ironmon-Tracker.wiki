@@ -1,6 +1,19 @@
 ## Contents:
-1. [Automatic Attempts Counter](#automatic-attempts-counter)
-2. [Animated Pokemon Pop-out](#animated-pokemon-pop-out)
+1. [Separating the Screens](#separating-the-screens)
+2. [Automatic Attempts Counter](#automatic-attempts-counter)
+3. [Animated Pokemon Pop-out](#animated-pokemon-pop-out)
+
+## Separating the Screens
+If you've been watching other Ironmon streamers, you've most likely seen that they have the tracker screen separated from the game in their stream layout. It isn't possible to separate these natively on the Bizhawk window, however you can separate them in OBS or similar for your layout.
+
+> Note: the mGBA tracker runs text-based in the mGBA scripting window, so is already separate from the game screen.
+
+To separate the screens:
+1. Make **two** separate window captures of the Bizhawk window.
+   - We'd recommend naming them something like "Game" and "Tracker" to clearly tell which source is intended for which screen.
+2. Crop the "Game" source down to just the portion of the window showing the game, and the "Tracker" source to just the tracker screen.
+   - To crop in OBS, hold down the Alt key and drag from the edges (as though you're resizing the source).
+3. Now you have two separate sources that you can resize and move around to suit your layout!
 
 ## Automatic Attempts Counter
 The Tracker includes an "attempts counter" that is incremented automatically when you [Quickload](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM) a new game ROM. The counter is a simple way to track how many games, or attempts, you go through.
