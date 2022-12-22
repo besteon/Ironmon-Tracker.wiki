@@ -1,4 +1,14 @@
 ## 7.x.x - Support for MGBA, Bizhawk 2.9, Mac, and Linux
+### Version 7.1.4 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.4)
+- [MGBA] Added a RANDOMBALL() command for picking a random starter Pokéball
+- Setting your Pokémon's Hidden Power type can now be cycled forwards or backwards
+- Autoflush SaveRAM is now more accurate
+- Fixed an issue where legacy Tracker versions (7.0.3 and lower) weren't being notified of new update
+   - This is why this patch version ends in 4 instead of anything else. (x.x.4 is greater than x.x.3)
+- Fixed an issue where the asterisk on "Moves *" wasn't highlighting properly
+- Fixed an issue where a player wasn't able to set their own Hidden Power
+- Fixed an issue where some moves were spoiled if a player caught and released Pokémon too frequently
+
 ### Version 7.1.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.0)
 - The Tracker is now compatible with mGBA and Linux! Supported OS's and emulators:
    - **Windows**: mGBA, Bizhawk 2.9, Bizhawk 2.8 
