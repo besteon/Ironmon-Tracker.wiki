@@ -1,7 +1,9 @@
 ## 7.x.x - Support for MGBA, Bizhawk 2.9, Mac, and Linux
 ### Version 7.1.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.0)
 - The Tracker is now compatible with mGBA and Linux! Supported OS's and emulators:
-   - **Windows**: mGBA, Bizhawk 2.9, Bizhawk 2.8 | **Mac**: mGBA | **Linux**: mGBA, Bizhawk 2.9, and partially Bizhawk 2.8
+   - **Windows**: mGBA, Bizhawk 2.9, Bizhawk 2.8 
+   - **Mac**: mGBA 
+   - **Linux**: mGBA, Bizhawk 2.9, and partially Bizhawk 2.8
 - An alternative, and much simpler, [Quickload setup process](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM#simple-alternative-setup-for-mgba-or-bizhawk)
 - Better and more complete [tracked move history](https://user-images.githubusercontent.com/4258818/209043481-ad71a433-92ca-47f1-9e24-94790dab70dc.png)
 - Can now [mark a enemy Pokémon's stat as neutral](https://user-images.githubusercontent.com/4258818/208824310-296e398e-ed4d-4bc3-804f-fe99e6f02b1c.png)
