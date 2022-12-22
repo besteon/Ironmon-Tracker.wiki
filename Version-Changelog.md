@@ -1,4 +1,4 @@
-## 7.x.x - Support for MGBA, Bizhawk 2.9, Mac, and Linux
+## 7.x.x - Auto-Updates & Support for MGBA, Bizhawk 2.9, Mac, and Linux
 ### Version 7.1.4 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.4)
 - [MGBA] Added a RANDOMBALL() command for picking a random starter Pokéball
 - Setting your Pokémon's Hidden Power type can now be cycled forwards or backwards
