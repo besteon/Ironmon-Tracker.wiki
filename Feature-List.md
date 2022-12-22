@@ -5,9 +5,10 @@
 
 **Stat Modifying Moves**: If your opponent or you use a stat modifying move, like `Growl`, up and down chevrons are displayed next to the affected stat on the target. Up to three chevrons are displayed, and change color when the fourth, fifth, and sixth stack are applied.
 
-**Stat Prediction**: Enemy Pokémon stats are unknown, but you can mark a prediction on which stats may be high or low by adding a + or - icon to the appropriate stat. This is accomplished on the enemy Pokémon by cycling through the stats with the L button and toggling the prediction with the R button.
+**Stat Prediction**: Enemy Pokémon stats are unknown, but you can mark a prediction on which stats may be high or low by adding a + or - icon to the appropriate stat (as of v7.1.0, you can also mark = for a neutral option). This is accomplished on the enemy Pokémon by cycling through the stats with the L button and toggling the prediction with the R button, or by clicking on the box on the tracker screen.
 
   - Note: If you want to use your controller to toggle stat prediction markers on opponent Pokémon, set "Button Mode" in the in-game options to "LR" to prevent the help menu from displaying.
+  - You may also want to go to Config -> Display -> Window tab -> disable "Allow Double-Click Fullscreen" if clicking the tracker screen for stat marking.
 
 **Healing items**: The tracker displays the number of healing items on hand in the bag and what percentage of max HP of the currently displayed Pokémon those items will heal by.
 
