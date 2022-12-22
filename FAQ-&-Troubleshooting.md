@@ -1,11 +1,11 @@
 ## Contents
 - **Common questions and responses**
    - ["Will the tracker show my Pokémon's EVs/IVs"](#will-the-tracker-show-my-Pok%C3%A9mons-evsivs)
-   - ["How do I separate the tracker and game on my stream layout?"](#how-do-i-separate-the-tracker-and-game-on-my-stream-layout)
+   - ["How do I separate the tracker and game screens?"](#how-do-i-separate-the-tracker-and-game-screens)
 - **Common errors and solutions**
    - ["Nothing happens and no error messages or output is shown in the Lua Console"](#nothing-happens-and-no-error-messages-or-output-is-shown-in-the-lua-console)
    - ["Can't have lua running in two host threads at a time!"](#cant-have-lua-running-in-two-host-threads-at-a-time)
-   - ["I saved in-game and used the tracker to generate a new seed, now my old in-game save is showing on new seeds"](#i-saved-in-game-and-used-the-tracker-to-generate-a-new-seed-now-my-old-in-game-save-is-showing-on-new-seeds)
+   - ["My old in-game save is showing on newly generated seeds"](#my-old-in-game-save-is-showing-on-newly-generated-seeds)
 - **Quick-Load randomization errors**
    - ["Invalid maximum heap size: -Xmx4608M"](#invalid-maximum-heap-size--xmx4608m)
    - ["java.lang.UnsupportedOperationException: Cannot read settings from a newer version of the randomizer."](#javalangunsupportedoperationexception-cannot-read-settings-from-a-newer-version-of-the-randomizer)
@@ -18,13 +18,11 @@
 
 - No, that data is not available to the player in-game so the tracker will not reveal it.
 
----
+### "How do I separate the tracker and game screens?"
 
-### "How do I separate the tracker and game on my stream layout?"
-
-- Make multiple window captures of Bizhawk in OBS/alternative.
-- Crop one capture to just the game screen (hold Alt and drag from the edges to crop) and the other capture to just the tracker.
-- This will result in separate sources that you can move around and resize however you like for your layout.
+- It is **not** possible to separate the tracker from the Bizhawk window.
+- If you have seen separated screens on Ironmon streams, they will have separated them via multiple sources in OBS/similar.
+- To set this up, see the "[Separating the Screens](https://github.com/besteon/Ironmon-Tracker/wiki/Streamer-Setup-Tips#separating-the-screens)" section in our Streamer Setup Tips page
 
 ---
 
@@ -41,9 +39,8 @@
 
 **Fix:**
 - Download the Tracker again from the release and replace your existing files.
+   - Alternatively, if you have a release that came with the `UpdateOrInstall.lua` file, run this file in the lua console and follow the prompts to re-install the tracker.
 - Be sure to carefully click on `Script -> Open Script` in the Lua Console to load the tracker.
-
----
 
 ### "Can't have lua running in two host threads at a time!"
 
@@ -54,13 +51,11 @@
 - Disable the "Autoload Last Slot" toggle.
 - You can instead bind a hotkey to load savestates in `Config -> Hotkeys -> Save States`, and press this hotkey after loading the next seed to load the savestate.
 
----
-
-### "I saved in-game and used the tracker to generate a new seed, now my old in-game save is showing on new seeds"
+### "My old in-game save is showing on newly generated seeds"
 
 **Cause:**
 - Emulators usually match saves (in-game and savestates) to ROMs by filename.
-- Since the tracker re-uses the same filename for its auto-generated seeds, in-game saves and savestates will carry over since Bizhawk "thinks" it's the same ROM.
+- Since the tracker re-uses the same filename for its auto-generated seeds, in-game saves and savestates will carry over since the emulator "thinks" it's the same ROM.
 
 **Fix:**
 - Press `Up + B + Select` on the title screen of the game, you should see a menu like below to delete the in-game save.
@@ -80,8 +75,6 @@
 **Fix:**
 - Download and install 64-bit offline Java from the [official website](https://www.java.com/en/download/manual.jsp).
 - If you currently have another version of Java installed you may want to uninstall it completely before installing 64-bit offline Java, in case they interfere with each other.
-
----
 
 ### "java.lang.UnsupportedOperationException: Cannot read settings from a newer version of the randomizer."
 
