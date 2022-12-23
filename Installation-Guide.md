@@ -18,6 +18,10 @@
    3. Click the Gear icon at the top of the Tracker screen, then click Update. You may have to click "Check for Updates"
    4. Click "Update automatically", wait for the update to download and install, then click "Restart Tracker"
       > ![image](https://user-images.githubusercontent.com/4258818/209233666-9ec3ae38-fc94-4567-9d76-eb4849e7c611.png)
+   5. If something doesn't work quite right, you can try the alternative method.
+      1. Restart the emulator and Lua scripting window, and remove any active Tracker scripts
+      2. Load the `UpdateOrInstall.lua` file from the Tracker folder or [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
+      3. Follow the prompts to complete installation
 
 ### Express Install Method (v7.1.0+)
    1. Download the `UpdateOrInstall.lua` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
