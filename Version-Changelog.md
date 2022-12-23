@@ -1,11 +1,10 @@
 ## 7.x.x - Auto-Updates & Support for MGBA, Bizhawk 2.9, Mac, and Linux
 ### Version 7.1.6 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.6)
+- [Mac] This patch resolves a critical issue where the Tracker wasn't able to startup at all on Mac
 - Fixed a critical issue that prevents some Tracker versions from updating while the Tracker is active
 - [MGBA] Fixed an issue that prevented Quickload from working
 - Fixed a bug where Sketch-d and Mimic-d moves would be tracked as if they were the pokemon's own moves.
 - Fixed a bug with focus punch tracking
-### Version 7.1.5 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.5)
-- [Mac] This patch resolves a critical issue where the Tracker wasn't able to startup at all on Mac
 ### Version 7.1.4 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.4)
 - [MGBA] Added a RANDOMBALL() command for picking a random starter Pokéball
 - Setting your Pokémon's Hidden Power type can now be cycled forwards or backwards
