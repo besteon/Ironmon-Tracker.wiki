@@ -27,8 +27,8 @@
 - Tracker now attempts to autoflush saveRAM _(we still recommend manually flushing to be safe)_
 - Fixed a bug where enemy moves wouldn't track if player used an item/heal as their first action during a battle
 - Fixed a bug where poison-type status moves incorrectly showed they could affect poison-type Pokémon
-- [mGBA only] Added info about a Pokémon's resistances, immunities, and weaknesses 
-- [mGBA only] Route Data in most places shows min/max encounter levels for Pokémon
+- [MGBA] Added info about a Pokémon's resistances, immunities, and weaknesses 
+- [MGBA] Route Data in most places shows min/max encounter levels for Pokémon
 ### Version 7.0.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.0.3)
 - Fixed a bug where the move "Struggle" was tracked in some cases
 - Fixed a bug where tracker would freeze on some story-related double battles (Ruby/Sapphire/Emerald)
