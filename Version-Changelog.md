@@ -1,4 +1,8 @@
 ## 7.x.x - Auto-Updates & Support for MGBA, Bizhawk 2.9, Mac, and Linux
+### Version 7.2.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.2.0)
+- [Full Randomizer Log Viewer](https://user-images.githubusercontent.com/4258818/210026570-860a32a1-a5f8-4b08-8b39-90fe350ba114.png) is now available after you white out from a battle
+- Added the ability to opt-in to dev branch updates to beta test new Tracker builds
+- Fixed bugs with tracking certain moves, such as Sketch, Mimic, and Focus Punch
 ### Version 7.1.7 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.7)
 - Fixed a critical issue that prevents tracking some enemy Pokémon moves
 ### Version 7.1.6 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.6)
