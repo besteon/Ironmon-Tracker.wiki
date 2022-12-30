@@ -5,7 +5,7 @@
 - Fixed bugs with tracking certain moves, such as Sketch, Mimic, and Focus Punch
 ### Version 7.1.7 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.7)
 - Fixed a critical issue that prevents tracking some enemy Pokémon moves
-### Version 7.1.6 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.6)
+### Version 7.1.6 and 7.1.5 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.6)
 - [Mac] This patch resolves a critical issue where the Tracker wasn't able to startup at all on Mac
 - Fixed a critical issue that prevents some Tracker versions from updating while the Tracker is active
 - [MGBA] Fixed an issue that prevented Quickload from working
