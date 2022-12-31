@@ -1,7 +1,8 @@
 ## Contents:
 1. [Separating the Screens](#separating-the-screens)
 2. [Automatic Attempts Counter](#automatic-attempts-counter)
-3. [Animated Pokemon Pop-out](#animated-pokemon-pop-out)
+3. [Customize the New Game screen](#customize-the-new-game-screen)
+4. [Animated Pokemon Pop-out](#animated-pokemon-pop-out)
 
 ## Separating the Screens
 If you've been watching other Ironmon streamers, you've most likely seen that they have the tracker screen separated from the game in their stream layout. It isn't possible to separate these natively on the Bizhawk window, however you can separate them in OBS or similar for your layout.
@@ -21,7 +22,6 @@ The Tracker includes an "attempts counter" that is incremented automatically whe
 If this number is ever out of sync or looks wrong for any reason, you can edit it by clicking on the number. A dialog prompt will open asking for a new attempts number.
    > ![image](https://user-images.githubusercontent.com/4258818/201850592-1d508174-4221-4449-a540-aeff03da91a9.png)
 
-
 ### Setup
 1. In OBS or similar streaming software, locate the scene you wish to add the attempts counter to
 2. Click the [+], or add a new source to the scene
@@ -39,3 +39,13 @@ This feature add-on allows the Tracker display the lead Pokémon in your party a
 > Note: the transparent window only works on Bizhawk, the mGBA implementation instead makes a GIF file in the tracker folder that you can set as an image source
 >
 > ![image](https://user-images.githubusercontent.com/4258818/184241184-77186359-247e-422c-ace3-3cd4bf905bf5.png)
+
+## Customize the New Game screen
+Each time you begin a new game, a new game screen is shown on the Tracker with information about what Attempt number you're on, as well as useful GBA Controls. If you'd like, you can change the bottom part of the screen to show either your favorite Pokémon or a welcome message, or both.
+
+1. To edit the new game screen, first click the Gear icon on the upper-right of the Tracker to access the settings page
+2. Then click the "Streaming" button to access the Streamer Tools page
+3. From here, you can Edit the "Attempts Count" or the "Welcome Message"
+4. Click on the Pokémon icons to change your favorites
+
+![image](https://user-images.githubusercontent.com/4258818/210155996-928e7407-1dd3-4663-8cb1-55c63187796a.png) ![image](https://user-images.githubusercontent.com/4258818/210155843-3938eb21-e350-458a-bc5a-a98ba06ba4ac.png)
