@@ -2,8 +2,10 @@
 ### Version 7.2.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.2.2)
 - New options for customizing the [New Game screen](https://user-images.githubusercontent.com/4258818/210137850-167f4943-d8d8-41d0-a099-91cf01a3a2b5.png)
 - Log Viewer: Added additional evolution information (especially you Eevee)
-- Fixed an issue with some randomizer logs would break due to file encoding conflicts
 - Added some additional Route information to Ruby/Sapphire/Emerald
+- Fixed an issue with some randomizer logs would break due to file encoding conflicts
+- Fixed an issue where an asterisk would incorrectly appear for your own Pokémon Move's box
+   - Note: The asterisk means the Tracker has seen 5 or more moves for the Pokémon, but only has room to display 4 of them
 ### Version 7.2.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.2.1)
 - Added some precautionary checks to help prevent updates corrupting tracker files
 - Added a fix for icon colours
