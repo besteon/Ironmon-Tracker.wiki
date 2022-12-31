@@ -31,6 +31,15 @@ If this number is ever out of sync or looks wrong for any reason, you can edit i
 5. Then in the file path below, open up the attempts counter file from your Tracker folder
    > ![image](https://user-images.githubusercontent.com/4258818/208775266-c0b6e9ac-4c7e-4c39-b8cc-ee71359c320f.png)
 
+## Customize the New Game screen
+Each time you begin a new game, a new game screen is shown on the Tracker with information about what Attempt number you're on, as well as useful GBA Controls. If you'd like, you can change the bottom part of the screen to show either your favorite Pokémon or a welcome message, or both.
+
+1. To edit the new game screen, first click the Gear icon on the upper-right of the Tracker to access the settings page
+2. Then click the "Streaming" button to access the Streamer Tools page
+3. From here, you can Edit the "Attempts Count" or the "Welcome Message"
+4. Click on the Pokémon icons to change your favorites
+   > ![image](https://user-images.githubusercontent.com/4258818/210155843-3938eb21-e350-458a-bc5a-a98ba06ba4ac.png)
+
 ## Animated Pokemon Pop-out
 This feature add-on allows the Tracker display the lead Pokémon in your party as a 3D animated mode, opened in a separate transparent window. You can add this window as a source to your stream setup and display it anywhere on your overlay.
 
@@ -39,13 +48,3 @@ This feature add-on allows the Tracker display the lead Pokémon in your party a
 > Note: the transparent window only works on Bizhawk, the mGBA implementation instead makes a GIF file in the tracker folder that you can set as an image source
 >
 > ![image](https://user-images.githubusercontent.com/4258818/184241184-77186359-247e-422c-ace3-3cd4bf905bf5.png)
-
-## Customize the New Game screen
-Each time you begin a new game, a new game screen is shown on the Tracker with information about what Attempt number you're on, as well as useful GBA Controls. If you'd like, you can change the bottom part of the screen to show either your favorite Pokémon or a welcome message, or both.
-
-1. To edit the new game screen, first click the Gear icon on the upper-right of the Tracker to access the settings page
-2. Then click the "Streaming" button to access the Streamer Tools page
-3. From here, you can Edit the "Attempts Count" or the "Welcome Message"
-4. Click on the Pokémon icons to change your favorites
-
-![image](https://user-images.githubusercontent.com/4258818/210155996-928e7407-1dd3-4663-8cb1-55c63187796a.png) ![image](https://user-images.githubusercontent.com/4258818/210155843-3938eb21-e350-458a-bc5a-a98ba06ba4ac.png)
