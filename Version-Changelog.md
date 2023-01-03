@@ -1,4 +1,9 @@
 ## 7.x.x - Auto-Updates & Support for MGBA, Bizhawk 2.9, Mac, and Linux
+### Version 7.2.4 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.2.4)
+- [Bizhawk] New [Time Machine](https://user-images.githubusercontent.com/4258818/210341387-6afd9458-b965-452f-95c2-c9493aee0863.png) feature!
+- During doubles battles, when targeting a Pokémon with a move, the Tracker now reflects move effectiveness based on which Pokémon is being targeted
+- Added in Maxie and Archie boss battles to Log Viewer [RSE]
+- Added an option to remove the top Pokémon icon shown on the new game Tracker screen
 ### Version 7.2.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.2.2)
 - New options for customizing the [New Game screen](https://user-images.githubusercontent.com/4258818/210137850-167f4943-d8d8-41d0-a099-91cf01a3a2b5.png)
 - Log Viewer: Added additional evolution information (especially you Eevee)
