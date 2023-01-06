@@ -48,6 +48,8 @@ Click on the Gear icon ![image](https://user-images.githubusercontent.com/106463
 
 With this mode you can have the Tracker generate a new randomized ROM for you each time you activate Quickload. This ROM creation uses the same process that the Randomizer ZX batch randomization uses. It takes approximately 2-4 seconds to create a ROM, depending on your computer's hardware.
 
+> Note: This method re-uses the same filename each time when generating a seed. When used, it will overwrite the current existing generated seed (if it exists) with the new one, backing up the previous seed in the tracker folder. Do **NOT** press quick-load in this mode when you intend to **continue** a run, otherwise you may get [this issue](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting#i-loaded-a-save-to-continue-my-run-and-my-pok%C3%A9mons-statsability-are-different).
+
 **Setup:**
    1. First select the checkbox for "Generate ROM each time". Next you'll supply each of the three required files
    2. Choose the "**Randomizer JAR**" file by clicking the SET button. A file prompt will appear asking you to select the `.jar` file used by your Randomizer program. This file can be found in your Randomizer folder usually named: `PokeRandoZX.jar`
@@ -59,7 +61,8 @@ With this mode you can have the Tracker generate a new randomized ROM for you ea
 **Usage Notes:**
 - If you use the preloaded Settings files (`.rnqs`) that come with the Tracker, then you must use a matching Randomizer ZX version (`.jar` file)
    - The preloaded Settings files were created with version 4.5.1 of the Randomizer ZX program
-- If you notice **old save data** from a previous game keeps appearing, you can clear it out by pressing the following button combo on the opening screen before starting a game: `SELECT + UP + B`
+- If you notice [old save data](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting#my-old-in-game-save-is-showing-on-newly-generated-seeds) from a previous game keeps appearing, you can clear it out by pressing the following button combo on the opening screen before starting a game: `SELECT + UP + B`
+- If you get randomization errors when trying to use this quick-load mode, refer to our [FAQs](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting#quick-load-randomization-errors) to see if your error is listed with a solution.
 
 ***
 
