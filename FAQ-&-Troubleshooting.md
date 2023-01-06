@@ -6,6 +6,7 @@
    - ["Nothing happens and no error messages or output is shown in the Lua Console"](#nothing-happens-and-no-error-messages-or-output-is-shown-in-the-lua-console)
    - ["Can't have lua running in two host threads at a time!"](#cant-have-lua-running-in-two-host-threads-at-a-time)
    - ["My old in-game save is showing on newly generated seeds"](#my-old-in-game-save-is-showing-on-newly-generated-seeds)
+   - ["I loaded a save to continue my run and my Pokémon's stats/ability are different"](#i-loaded-a-save-to-continue-my-run-and-my-pokémons-statsability-are-different)
 - **Quick-Load randomization errors**
    - ["Invalid maximum heap size: -Xmx4608M"](#invalid-maximum-heap-size--xmx4608m)
    - ["java.lang.UnsupportedOperationException: Cannot read settings from a newer version of the randomizer."](#javalangunsupportedoperationexception-cannot-read-settings-from-a-newer-version-of-the-randomizer)
@@ -61,6 +62,19 @@
 - Press `Up + B + Select` on the title screen of the game, you should see a menu like below to delete the in-game save.
    > ![Testing Maps 2022-09-14 12 17 12](https://user-images.githubusercontent.com/106463662/190140655-bcd2da74-1c35-44cb-8fb2-7b2499d0d414.png)
 - If you don't want to have to keep doing this, you could use savestates to save progress mid-run instead, which would still carry between seeds but not show on the main menu / be as intrusive.
+
+### "I loaded a save to continue my run and my Pokémon's stats/ability are different"
+
+**Cause:**
+- This usually happens when you load a save/savestate on a different ROM (or different random seed) than the save/savestate was initially made on. The pokémon carries through in the save/savestate, but the pokémon's data in the ROM is now different than before.
+   - This often happens if you mistakenly use the tracker's quick-load to try and "reload" a run to continue.
+
+**Fix:**
+- The only proper fix is to load the original ROM that the save/savestate was made on, if it still exists.
+- You can see the last ROMs you had open in `File -> Recent ROM`(Bizhawk) / `File -> Recent` (mGBA). This list is ordered from most recent at the top.
+- If you're using the tracker to [generate new seeds](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM#bizhawk-mode-2-generate-rom-each-time):
+   - **Don't** press the quick-load combo unless you mean to start a **new** run. The tracker overwrites the current seed with the newly generated one.
+   - A backup of the old seed *does* get made in the tracker folder. Usually named something like `Kaizo_PreviousAttempt.gba`. Try loading this ROM and your save and see if it's your original run.
 
 ---
 
