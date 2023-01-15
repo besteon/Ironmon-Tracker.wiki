@@ -3,6 +3,7 @@
    - ["Will the tracker show my Pokémon's EVs/IVs"](#will-the-tracker-show-my-Pok%C3%A9mons-evsivs)
    - ["How do I separate the tracker and game screens?"](#how-do-i-separate-the-tracker-and-game-screens)
 - **Common errors and solutions**
+   - [Folder/Permission Issues](#folderpermission-issues)
    - ["Nothing happens and no error messages or output is shown in the Lua Console"](#nothing-happens-and-no-error-messages-or-output-is-shown-in-the-lua-console)
    - ["Can't have lua running in two host threads at a time!"](#cant-have-lua-running-in-two-host-threads-at-a-time)
    - ["My old in-game save is showing on newly generated seeds"](#my-old-in-game-save-is-showing-on-newly-generated-seeds)
@@ -28,6 +29,20 @@
 ---
 
 ## Common errors and solutions
+
+### Folder/Permission Issues
+
+Sometimes people have issues where the tracker fails to load files correctly (either failing to load entirely or causing huge lag on the emulator) or is unable to write files such as the `RandomizerErrorLog.txt`
+
+This is often caused by one of two things:
+- Permission issues with the folder the tracker is in, notably:
+   - OneDrive (or similar cloud storage)
+   - Desktop
+   - Directly on the system drive (the C drive)
+   - Program Files
+- Special/non-english characters being present in any of the folders the tracker is in, e.g. `C:\Users\user\Pokémon\...`
+
+If you have any issues like this, move the tracker folder to another folder if yours is currently in one of the mentioned troublesome locations and/or remove any special characters in any folders containing the tracker folder
 
 ### "Nothing happens and no error messages or output is shown in the Lua Console"
 
