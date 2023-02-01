@@ -71,6 +71,7 @@
    4. In the console window, click `File -> Load Script`
       > ![image](https://user-images.githubusercontent.com/106463662/216153577-a4e13ea7-cf4f-429c-a6e4-66df7dec3623.png)
    5. Then locate the `Ironmon-Tracker.lua` file in the Tracker folder, and open it
+      > ![image](https://user-images.githubusercontent.com/4258818/183259095-5a1f0f20-e4b4-4a6c-9031-a6b1684a1980.png)
 
 ## Step 3: Setup the Ironmon Tracker
    1. At this point, you can load up a game ROM and/or unpause your game if you haven't already
