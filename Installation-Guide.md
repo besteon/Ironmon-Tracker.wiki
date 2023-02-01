@@ -67,7 +67,9 @@
    1. If you haven't already, download the [latest mGBA version](https://mgba.io/downloads.html) (0.10.0 or higher is required)
    2. Open the mGBA emulator and load a Pokémon game ROM (See supported games [here](https://github.com/besteon/Ironmon-Tracker#supported-games).)
    3. From the emulator menus at the top, click `Tools -> Scripting`
+      > ![image](https://user-images.githubusercontent.com/106463662/216153538-206a8c25-f761-4ece-81ec-149e7c91c5fd.png)
    4. In the console window, click `File -> Load Script`
+      > ![image](https://user-images.githubusercontent.com/106463662/216153577-a4e13ea7-cf4f-429c-a6e4-66df7dec3623.png)
    5. Then locate the `Ironmon-Tracker.lua` file in the Tracker folder, and open it
 
 ## Step 3: Setup the Ironmon Tracker
