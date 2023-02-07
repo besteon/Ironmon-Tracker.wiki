@@ -19,6 +19,7 @@
 
 [Tracker Add-ons](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons)
    - [Animated Pokemon Pop-out](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#animated-pokemon-pop-out)
+   - [Custom Code Extensions](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#custom-code-extensions)
 
 [FAQ & Troubleshooting](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting)
 
