@@ -76,4 +76,6 @@ This feature add-on allows the Tracker to load and execute custom code extension
 6. Reload the Tracker script in the Lua Console, or simply turn it off and on again
 
 ### Usage Notes
+- Custom code extensions in general are upgrade safe. This means that upgrading the Tracker version will not remove your extensions. They stick around just like your Tracker settings and themes.
+   - While it's unlikely that a Tracker update breaks existing extensions, it is still a possibility given custom code is not maintained by the Ironmon Tracker project
 - To enable or disable individual custom code extensions, you'll need to remove each one from the `settings.filenames` list in the `CustomCodeSettings.lua` file or simply comment them out.
