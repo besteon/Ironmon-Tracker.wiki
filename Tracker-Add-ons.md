@@ -70,7 +70,7 @@ This feature add-on allows the Tracker to load and execute custom code extension
    > ![image](https://user-images.githubusercontent.com/4258818/217381139-15631c79-8d5a-46e6-ac7e-ac065526722b.png)
 4. Add your custom code extensions that you want to use to the `Custom` folder
 5. Inside this folder, edit the `CustomCodeSettings.lua` file by opening it an editor program, such as Notepad
-   1. Enable or disable **all** custom code extensions by changing `settings.enabled` to `true` or `false` respectively
+   1. Enable or disable **all** custom code extensions by changing `settings.enabled` to **true** or **false** respectively
    2. Add the LUA file name for each custom code extension to the list defined by `settings.filenames`
       > ![image](https://user-images.githubusercontent.com/4258818/217382001-e7b41e85-0887-4314-8094-a5483ea76d65.png)
 6. Reload the Tracker script in the Lua Console, or simply turn it off and on again
