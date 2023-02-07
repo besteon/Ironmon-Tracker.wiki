@@ -1,7 +1,9 @@
 ## What are Add-ons?
 Occasionally a new feature will get added to the Tracker that is either quite large in file size or requires additional code that needs to be separate from the main project. These are add-ons and are available as an extension to the main project. Information on how to install the add-on to the Ironmon Tracker and any required files/downloads will be available on this page.
+
 ## Available Add-ons
  - [Animated Pokemon Pop-out](#animated-pokemon-pop-out)
+ - [Custom Code Extensions](#custom-code-extensions)
 
 ## Animated Pokemon Pop-out
 > ![image](https://user-images.githubusercontent.com/4258818/184241184-77186359-247e-422c-ace3-3cd4bf905bf5.png)
@@ -10,9 +12,11 @@ Occasionally a new feature will get added to the Tracker that is either quite la
 **Version Compatibility**: v0.6.1+
 
 This feature add-on allows the Tracker display the lead Pokémon in your party as a 3D animated mode, opened in a separate transparent window (Bizhawk) or by creating a GIF in the tracker folder (mGBA). You can add this window/GIF as a source to your stream setup and display it anywhere on your overlay.
+
 ### Required Files
  - [AnimatedPokemonModels-Addon.zip](https://github.com/besteon/Ironmon-Tracker/releases/download/v0.6.1/AnimatedPokemonModels-Addon.zip) (47 MB)
    - Last updated Aug 19th, 2022 - Fixed: Farfetch'd, Scizor, Scyther, Typhlosion
+
 ### Install and Setup
 1. Download and extract the required files, using a program such as 7-zip or Windows -> Extract All
 2. Open the extracted folder and locate the `pokemonAnimated` folder
@@ -29,8 +33,7 @@ This feature add-on allows the Tracker display the lead Pokémon in your party a
 6. Finally, check out the Usage Notes below for adding the animated pokemon to your stream layout.
 
 ### Usage Notes
-
-**BIzhawk**
+**Bizhawk**
 - Currently the 3D Pokémon models can only be drawn from the bottom-up on the pop-out window
 - Use `Window Capture` when adding the pop-out window source to your stream setup. Recommended settings for the capture are:
    - **[Emuhawk.exe]**: Animated Pokemon
@@ -48,3 +51,29 @@ This feature add-on allows the Tracker display the lead Pokémon in your party a
 - You can add this GIF to your stream layout as an `Image Source` in OBS/similar.
 - This GIF will already have a transparent background, so you don't need to worry about Chroma Key filters.
    > ![image](https://user-images.githubusercontent.com/106463662/209175678-fe5393ef-96fd-4bee-bc3d-ddea69ea9a18.png)
+
+## Custom Code Extensions
+
+### About
+**Version Compatibility**: v7.3.0+
+
+This feature add-on allows the Tracker to load and execute custom code extensions. These extensions (code file packages) integrate with the Tracker script to allow for any number of customizations, whether they be new features or improvements to existing features. Developers can create and share their own extensions with ease. The possibility of what these scripts can do are limitless! Have fun coding!
+
+### Required Files
+ - **CustomCodeExtensions-Addon.zip** _(Currently unavailable; will be added in 7.3.0)_ (2 KB)
+   - Last updated Feb 7th, 2023
+
+### Install and Setup
+1. Download and extract the required files, using a program such as 7-zip or Windows -> Extract All
+2. Open the extracted folder and locate the `Custom` folder
+3. Move the entire `Custom` folder to your Tracker by placing it in the `/ironmon_tracker` folder:
+   > ![image](https://user-images.githubusercontent.com/4258818/217381139-15631c79-8d5a-46e6-ac7e-ac065526722b.png)
+4. Add your custom code extensions that you want to use to the `Custom` folder
+5. Inside this folder, edit the `CustomCodeSettings.lua` file by opening it an editor program, such as Notepad
+   1. Enable or disable **all** custom code extensions by changing `settings.enabled` to `true` or `false` respectively
+   2. Add the LUA file name for each custom code extension to the list defined by `settings.filenames`
+      > ![image](https://user-images.githubusercontent.com/4258818/217382001-e7b41e85-0887-4314-8094-a5483ea76d65.png)
+6. Reload the Tracker script in the Lua Console, or simply turn it off and on again
+
+### Usage Notes
+- To enable or disable individual custom code extensions, you'll need to remove each one from the `settings.filenames` list in the `CustomCodeSettings.lua` file or simply comment them out.
