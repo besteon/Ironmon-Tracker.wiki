@@ -63,9 +63,9 @@ While custom extensions are not part of the main Tracker project code, they are 
 
 ### User-created Extensions
 
-| Extension | Version | Author | Verified |
+| Extension | Version | Author | Verified Safe |
 | :------: | :----------: | :--------------: | :-------------: |
-| [Auto Pokémon Themes](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/releases/latest) | 1.0 | [Fellshadow](https://github.com/Fellshadow) | ✔️ |
+| [Auto Pokémon Themes](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/releases/latest) | 1.0a | [Fellshadow](https://github.com/Fellshadow) | ✔️ |
 | [Pokémon Brows](https://github.com/jtigues/BrowsTrackerAddOn/releases/latest) | 0.1 | [ninjafriend](https://github.com/jtigues) | ✔️ |
 
 ### Install and Setup
