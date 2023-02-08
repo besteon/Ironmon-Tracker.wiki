@@ -57,25 +57,26 @@ This feature add-on allows the Tracker display the lead Pokémon in your party a
 ### About
 **Version Compatibility**: v7.3.0+
 
-This feature add-on allows the Tracker to load and execute custom code extensions. These extensions (code file packages) integrate with the Tracker script to allow for any number of customizations, whether they be new features or improvements to existing features. Developers can create and share their own extensions with ease. The possibility of what these scripts can do are limitless! Have fun coding!
+Extensions allow the Tracker to load and execute custom code that other users have written. These extensions (code file packages) integrate with the Tracker script to allow for any number of customizations, whether they are new features or improvements to existing features. Developers can create and share their own extensions with ease. The possibility of what these scripts can do are limitless, have fun coding!
 
-### Required Files
- - **CustomCodeExtensions-Addon.zip** _(Currently unavailable; will be added in 7.3.0)_ (2 KB)
-   - Last updated Feb 7th, 2023
+While custom extensions are not part of the main Tracker project code, they are upgrade-safe! This means that future Tracker updates won't remove these extensions or customziations.
+
+### User-created Extensions
+
+| Extension | Version | Author | Verified |
+| :------: | :----------: | :--------------: | :-------------: |
+| [Auto Pokémon Themes](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/releases/latest) | 1.0 | [Fellshadow](https://github.com/Fellshadow) | ✔️ |
+| [Pokémon Brows](https://github.com/jtigues/BrowsTrackerAddOn/releases/latest) | 0.1 | [ninjafriend](https://github.com/jtigues) | ✔️ |
 
 ### Install and Setup
-1. Download and extract the required files, using a program such as 7-zip or Windows -> Extract All
-2. Open the extracted folder and locate the `Custom` folder
-3. Move the entire `Custom` folder to your Tracker by placing it in the `/ironmon_tracker` folder:
-   > ![image](https://user-images.githubusercontent.com/4258818/217381139-15631c79-8d5a-46e6-ac7e-ac065526722b.png)
-4. Add your custom code extensions that you want to use to the `Custom` folder
-5. Inside this folder, edit the `CustomCodeSettings.lua` file by opening it an editor program, such as Notepad
-   1. Enable or disable **all** custom code extensions by changing `settings.enabled` to **true** or **false** respectively
-   2. Add the LUA file name for each custom code extension to the list defined by `settings.filenames`
-      > ![image](https://user-images.githubusercontent.com/4258818/217382001-e7b41e85-0887-4314-8094-a5483ea76d65.png)
-6. Reload the Tracker script in the Lua Console, or simply turn it off and on again
+1. Download any of the [user-created extensions](#user-created-extensions) above or create your own using the `CodeExtensionTemplate.lua.txt` example
+2. Extract the downloaded zip file, using a program such as 7-zip or Windows -> Extract All
+3. Move the contents of the extracted folder to the `extensions` folder found in your main Tracker folder
+   > ![image](https://user-images.githubusercontent.com/4258818/217638749-918254cf-3871-471b-bc52-4b514a5e049c.png)
+4. To enable the extension on the Tracker, click the `Gear icon` -> `Setup` -> `Extensions`
+5. Click the "**Refresh**" button to have the Tracker check for new extensions that have been added
+6. Click on each individual extension to enable or disable it
+7. If you haven't already, ensure the "**Allow custom code to run**" is enabled so that custom extensions will work
 
 ### Usage Notes
-- Custom code extensions in general are upgrade safe. This means that upgrading the Tracker version will not remove your extensions. They stick around just like your Tracker settings and themes.
-   - While it's unlikely that a Tracker update breaks existing extensions, it is still a possibility given custom code is not maintained by the Ironmon Tracker project
-- To enable or disable individual custom code extensions, you'll need to remove each one from the `settings.filenames` list in the `CustomCodeSettings.lua` file or simply comment them out.
+- While it's unlikely that a Tracker update breaks a custom extensions, it is still a possibility given custom code is not maintained by the Tracker project team
