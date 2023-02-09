@@ -61,7 +61,7 @@ Extensions allow the Tracker to load and execute custom code that other users ha
 
 While custom extensions are not part of the main Tracker project code, they are upgrade-safe! This means that future Tracker updates won't remove these extensions or customziations.
 
-### User-created Extensions
+### User-Created Extensions
 
 | Extension | Version | Author | Verified Safe |
 | :------: | :----------: | :--------------: | :-------------: |
