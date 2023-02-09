@@ -63,13 +63,15 @@ While custom extensions are not part of the main Tracker project code, they are 
 
 ### User-Created Extensions
 
-| Extension | Version | Author | Verified Safe | Usage Instructions |
-| :------: | :----------: | :--------------: | :-------------: | :-------------: |
-| [Auto Pokémon Themes](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/releases/latest) | 1.0a | [Fellshadow](https://github.com/Fellshadow) | ✔️ | [README](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/blob/main/README.md) |
-| [Pokémon Stadium Brows](https://github.com/jtigues/BrowsTrackerAddOn/releases/latest) | 0.1 | [ninjafriend](https://github.com/jtigues) | ✔️ | [README](https://github.com/jtigues/BrowsTrackerAddOn) |
+| Extension | Author | Version | Description | Verified Safe | Usage Instructions |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Auto Pokémon Themes](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/releases/latest) | [Fellshadow](https://github.com/Fellshadow) | 1.0a | Automatically load unique custom themes for each of your lead Pokémon. | ✔️ | [README](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/blob/main/README.md) |
+| [Pokémon Stadium Brows](https://github.com/jtigues/BrowsTrackerAddOn/releases/latest) | [ninjafriend](https://github.com/jtigues) | 0.1 | Puts eyebrows on all the Pokémon while on the Tracker Screen. | ✔️ | [README](https://github.com/jtigues/BrowsTrackerAddOn) |
+
+Want to create and share your own custom extension? Open a [GitHub Issue](https://github.com/besteon/Ironmon-Tracker/issues) and post your extension idea and/or code. The Tracker project team will verify your extension and add it to the list above.
 
 ### Install and Setup
-1. Download any of the [user-created extensions](#user-created-extensions) above or create your own using the `CodeExtensionTemplate.lua.txt` example
+1. Download any of the [User-Created Extensions](#user-created-extensions) above or create your own using the `CodeExtensionTemplate.lua.txt` example
 2. Extract the downloaded zip file, using a program such as 7-zip or Windows -> Extract All
 3. Move the contents of the extracted folder to the `extensions` folder found in your main Tracker folder
    > ![image](https://user-images.githubusercontent.com/4258818/217638749-918254cf-3871-471b-bc52-4b514a5e049c.png)
@@ -80,3 +82,4 @@ While custom extensions are not part of the main Tracker project code, they are 
 
 ### Usage Notes
 - While it's unlikely that a Tracker update breaks a custom extensions, it is still a possibility given custom code is not maintained by the Tracker project team
+- When creating a new custom extension, avoid using spaces and non-English characters/symbols in the filename of your extension; stick with alphanumeric characters only
