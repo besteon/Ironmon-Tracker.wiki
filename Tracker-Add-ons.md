@@ -65,8 +65,8 @@ While custom extensions are not part of the main Tracker project code, they are 
 
 | Extension | Author | Version | Description | Verified Safe | Usage Instructions |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Auto Pokémon Themes](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/releases/latest) | [Fellshadow](https://github.com/Fellshadow) | 1.0a | Automatically load unique custom themes for each of your lead Pokémon. | ✔️ | [README](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/blob/main/README.md) |
-| [Pokémon Stadium Brows](https://github.com/jtigues/BrowsTrackerAddOn/releases/latest) | [ninjafriend](https://github.com/jtigues) | 0.1 | Puts eyebrows on all the Pokémon while on the Tracker Screen. | ✔️ | [README](https://github.com/jtigues/BrowsTrackerAddOn) |
+| [Auto Pokémon Themes](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/releases/latest) | Fellshadow | 1.0a | Automatically load unique custom themes for each of your lead Pokémon. | ✔️ | [README](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/blob/main/README.md) |
+| [Pokémon Stadium Brows](https://github.com/jtigues/BrowsTrackerAddOn/releases/latest) | ninjafriend | 0.1 | Puts eyebrows on all the Pokémon while on the Tracker Screen. | ✔️ | [README](https://github.com/jtigues/BrowsTrackerAddOn) |
 
 Want to create and share your own custom extension? Open a [GitHub Issue](https://github.com/besteon/Ironmon-Tracker/issues) and post your extension idea and/or code. The Tracker project team will verify your extension and add it to the list above.
 
