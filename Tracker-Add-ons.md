@@ -63,10 +63,10 @@ While custom extensions are not part of the main Tracker project code, they are 
 
 ### User-Created Extensions
 
-| Extension | Version | Author | Verified Safe |
-| :------: | :----------: | :--------------: | :-------------: |
-| [Auto Pokémon Themes](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/releases/latest) | 1.0a | [Fellshadow](https://github.com/Fellshadow) | ✔️ |
-| [Pokémon Brows](https://github.com/jtigues/BrowsTrackerAddOn/releases/latest) | 0.1 | [ninjafriend](https://github.com/jtigues) | ✔️ |
+| Extension | Version | Author | Verified Safe | Usage Instructions |
+| :------: | :----------: | :--------------: | :-------------: | :-------------: |
+| [Auto Pokémon Themes](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/releases/latest) | 1.0a | [Fellshadow](https://github.com/Fellshadow) | ✔️ | [README](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/blob/main/README.md) |
+| [Pokémon Stadium Brows](https://github.com/jtigues/BrowsTrackerAddOn/releases/latest) | 0.1 | [ninjafriend](https://github.com/jtigues) | ✔️ | [README](https://github.com/jtigues/BrowsTrackerAddOn) |
 
 ### Install and Setup
 1. Download any of the [user-created extensions](#user-created-extensions) above or create your own using the `CodeExtensionTemplate.lua.txt` example
