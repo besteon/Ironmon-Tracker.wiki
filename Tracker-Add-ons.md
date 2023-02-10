@@ -59,7 +59,7 @@ This feature add-on allows the Tracker display the lead Pokémon in your party a
 
 Extensions allow the Tracker to load and execute custom code that other users have written. These extensions (code file packages) integrate with the Tracker script to allow for any number of customizations, whether they are new features or improvements to existing features. Developers can create and share their own extensions with ease. The possibility of what these scripts can do are limitless, have fun coding!
 
-While custom extensions are not part of the main Tracker project code, they are upgrade-safe! This means that future Tracker updates won't remove these extensions or customziations.
+While custom extensions are not part of the main Tracker project code, they are upgrade-safe! This means that future Tracker updates won't remove these extensions or customizations.
 
 ### User-Created Extensions
 
