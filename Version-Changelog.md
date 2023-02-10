@@ -1,4 +1,17 @@
 ## 7.x.x - Auto-Updates & Support for MGBA, Bizhawk 2.9, Mac, and Linux
+### Version 7.3.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.3.0)
+- [Custom Code Extensions](https://user-images.githubusercontent.com/4258818/218183892-744fab56-6ed0-4797-bf7e-3c313cc017ef.png) are now supported!
+   - Anyone can create and share custom extensions that integrate with the Tracker code
+   - Try out some user-created extensions by visiting our [Extensions wiki page](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#custom-code-extensions).
+- [Type Defenses](https://user-images.githubusercontent.com/4258818/211697610-55d5462c-a5ad-4231-9e0f-e495d18d2b75.png) for each Pokémon can now by seen by clicking the "Types" under the Pokémon's icon
+- Officially added a [LICENSE](https://github.com/besteon/Ironmon-Tracker/blob/main/LICENSE.txt) file to the project
+- Can now manually create restore points using the Time Machine (Note: restore points only exist for the current play session)
+- Fixed some Log Viewer bugs for Emerald Rival 2 inaccuracies and Mr. Mime not appearing on trainers
+- Fixed a bug where Future Sight, Doom Desire, and Beat Up incorrectly calculated move type effectiveness (now always 1.0x)
+- Fixed a bug where Super Potion was incorrectly calculated as a 60 HP healing item
+- Fixed a bug where certain item names wouldn't render correctly due to non-English characters
+- [Bizhawk 2.9] Fixed a bug where the ColorPicker window would stop working when editing Theme colors
+- [MGBA] Fixed a bug where Quickloading using premade seeds would sometimes fail
 ### Version 7.2.6 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.2.6)
 - [7.2.5] & [7.2.6] Fixes a critical issue that showed incorrect Pokémon-type move effectiveness during some Trainer battles
 - [Bizhawk] New [Time Machine](https://user-images.githubusercontent.com/4258818/210423115-a5582c6a-faeb-4da1-a2a6-ff1dbf962bef.png) feature!
