@@ -76,11 +76,11 @@ Want to create and share your own custom extension? Open a [GitHub Issue](https:
 2. Extract the downloaded zip file, using a program such as 7-zip or Windows -> Extract All
 3. Move the contents of the extracted folder to the `extensions` folder found in your main Tracker folder
    > ![image](https://user-images.githubusercontent.com/4258818/217638749-918254cf-3871-471b-bc52-4b514a5e049c.png)
-4. To enable the extension on the Tracker, click the `Gear icon` -> `Setup` -> `Extensions`
-5. Click the "**Refresh**" button to have the Tracker check for new extensions that have been added
-6. Click on each individual extension to enable or disable it
-7. If you haven't already, ensure the "**Allow custom code to run**" is enabled so that custom extensions will work
+4. Click the Gear icon on the Tracker screen to access the settings, then click the "Extensions" button
+5. On the Extensions menu, enable "Allow custom code to run" (if it is currently disabled)
+6. Click the "Refresh" button to have the Tracker check for newly installed extensions
+7. Click on each individual extension to **enable** or **disable** it
 
 ### Usage Notes
-- While it's unlikely that a Tracker update breaks a custom extensions, it is still a possibility given custom code is not maintained by the Tracker project team
-- When creating a new custom extension, avoid using spaces and non-English characters/symbols in the filename of your extension; stick with alphanumeric characters only
+- While it's unlikely that a Tracker update breaks any custom extensions, it is still a possibility given custom code is not maintained by the Tracker project team
+- When creating a new custom extension, avoid using spaces or non-English characters/symbols in the filename of your extension; stick with alphanumeric characters only
