@@ -53,11 +53,11 @@ If you have any issues like this, move the tracker folder to another folder if y
 - One way to confirm this is the case by checking the filesize of the `Ironmon-Tracker.lua` file. If it is 0KB or 1KB then it's been overwritten.
    > ![image](https://user-images.githubusercontent.com/106463662/199059381-e72a5b2e-a155-496c-baa5-34674d709122.png)
 - Another way to confirm is if you open the `Ironmon-Tracker.lua` file in a text editor (e.g. notepad), if it only contains the following code block then it's been overwritten by a NEW script.
-```lua
+   ```lua
    while true do
 	   emu.frameadvance();
    end
-```
+   ```
 
 **Fix:**
 - Download the Tracker again from the release and replace your existing files.
