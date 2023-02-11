@@ -67,7 +67,7 @@ While custom extensions are not part of the main Tracker project code, they are 
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Auto Pokémon Themes](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/releases/latest) | Fellshadow | 1.0a | Automatically load unique custom themes for each of your lead Pokémon. | ✔️ | [README](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/blob/main/README.md) |
 | [Pokémon Stadium Brows](https://github.com/jtigues/BrowsTrackerAddOn/releases/latest) | ninjafriend | 0.2 | Puts eyebrows on all the Pokémon while on the Tracker Screen. | ✔️ | [README](https://github.com/jtigues/BrowsTrackerAddOn) |
-| [Walking Pixel Pokémon](https://github.com/UTDZac/IronmonTracker-WalkingPixelPokemon/releases/latest) | eiphzor | 1.2 | Replaces the [Animated Pokémon Pop-out](#animated-pokemon-pop-out) sprites with walking pixel variants from HGSS. | ✔️ | [README](https://github.com/UTDZac/IronmonTracker-WalkingPixelPokemon/blob/main/README.md) |
+| [Walking Pixel Pokémon](https://github.com/UTDZac/IronmonTracker-WalkingPixelPokemon/releases/latest) | eiphzor | 1.3 | Replaces the [Animated Pokémon Pop-out](#animated-pokemon-pop-out) sprites with walking pixel variants from HGSS. | ✔️ | [README](https://github.com/UTDZac/IronmonTracker-WalkingPixelPokemon/blob/main/README.md) |
 
 Want to create and share your own custom extension? Open a [GitHub Issue](https://github.com/besteon/Ironmon-Tracker/issues) and post your extension idea and/or code. The Tracker project team will verify your extension and add it to the list above.
 
