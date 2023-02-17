@@ -1,4 +1,12 @@
-## 7.x.x - Auto-Updates & Support for MGBA, Bizhawk 2.9, Mac, and Linux
+## 7.x.x - Auto-Updates, Extensions, & Support for MGBA, Bizhawk 2.9, Mac, and Linux
+### Version 7.3.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.3.1)
+- The Tracker's Extensions menu now includes a link for [getting more extensions online](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#custom-code-extensions)
+- Custom Extensions now support a URL, a version update check, and a way to configure options. If you're an extension developer, refer to the `CodeExtensionTemplate` to learn more.
+- When a friendship evolution is ready, the Tracker now says "READY" instead of "SOON" to clarify it's ready to evolve on next level-up
+- Cool new icons for some Navigation menu buttons
+- Fixed an issue where cycling through Pokémon in a doubles battle would sometimes skip a Pokémon, preventing you from viewing it entirely
+- Fixed an issue where the wrong theme colors were used for the text/shadows on some Tracker screens
+- Several fixes related to custom extensions to allow for better support, code execution, and development
 ### Version 7.3.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.3.0)
 - [Custom Code Extensions](https://user-images.githubusercontent.com/4258818/218183892-744fab56-6ed0-4797-bf7e-3c313cc017ef.png) are now supported!
    - Anyone can create and share custom extensions that integrate with the Tracker code
