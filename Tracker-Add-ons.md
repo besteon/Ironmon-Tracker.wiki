@@ -66,7 +66,7 @@ While custom extensions are not part of the main Tracker project code, they are 
 | Extension | Author | Version | Description | Verified Safe | Usage Instructions |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Auto Pokémon Themes](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/releases/latest) | Fellshadow | 1.0a | Automatically load unique custom themes for each of your lead Pokémon. | ✔️ | [README](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/blob/main/README.md) |
-| [Pokémon Stadium Brows](https://github.com/jtigues/BrowsTrackerAddOn/releases/latest) | ninjafriend | 0.2 | Puts eyebrows on all the Pokémon while on the Tracker Screen. | ✔️ | [README](https://github.com/jtigues/BrowsTrackerAddOn) |
+| [Pokémon Stadium Brows](https://github.com/jtigues/BrowsTrackerAddOn/releases/latest) | ninjafriend | 1.0 | Puts eyebrows on all the Pokémon while on the Tracker Screen. | ✔️ | [README](https://github.com/jtigues/BrowsTrackerAddOn) |
 | [Walking Pixel Pokémon](https://github.com/UTDZac/IronmonTracker-WalkingPixelPokemon/releases/latest) | eiphzor | 1.5 | Replaces the [Animated Pokémon Pop-out](#animated-pokemon-pop-out) sprites with walking pixel variants from HGSS. | ✔️ | [README](https://github.com/UTDZac/IronmonTracker-WalkingPixelPokemon/blob/main/README.md) |
 | [I'm Attached](https://github.com/UTDZac/ImAttached-IronmonExtension/releases/latest) | UTDZac | 1.1 | This simple extension adds a heart button to the Tracker screen, to let you and your viewers know that you're "attached" to your Pokémon. | ✔️ | [README](https://github.com/UTDZac/ImAttached-IronmonExtension/blob/main/README.md) |
 
