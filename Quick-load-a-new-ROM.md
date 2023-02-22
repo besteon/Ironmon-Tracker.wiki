@@ -47,7 +47,7 @@ Click on the Gear icon ![image](https://user-images.githubusercontent.com/106463
 
 ### Bizhawk Mode 2: Generate ROM each time
 
-With this mode you can have the Tracker generate a new randomized ROM for you each time you activate Quickload. This ROM creation uses the same process that the Randomizer ZX batch randomization uses. It takes approximately 2-4 seconds to create a ROM, depending on your computer's hardware.
+With this mode you can have the Tracker generate a new randomized ROM for you each time you activate Quickload. This mode uses your Randomizer ZX program through the command line to generate a randomized ROM, so you don't need to keep the program open on the side. It takes approximately 2-4 seconds to create a ROM, depending on your computer's hardware (for example, having your tracker folder on a HDD instead of an SSD).
 
 > Note: This method re-uses the same filename each time when generating a seed.
 >
