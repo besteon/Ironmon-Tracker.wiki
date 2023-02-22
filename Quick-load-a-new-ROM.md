@@ -12,7 +12,7 @@
 ## Introduction to Quickload
 The Ironmon Tracker offers a feature to allow you to Quickload a new game ROM to play. While this looks like you are "resetting" your game, this process is actually loading up a completely different randomized game ROM. This is especially helpful if you are playing a randomized Pokémon game and want to restart your game to a different randomized ROM with different Pokémon.
 
-NOTE: To activate Quickload, press the `A + B + Start` buttons all-at-once on your controller. These use the same buttons you mapped in the Bizhawk emulator under Bizhawk -> Config -> Controllers or in mGBA under the Tracker Setup screen on the left sidebar.
+To activate Quickload, press the `A + B + Start` buttons all-at-once on your controller. These use the same buttons you mapped in the Bizhawk emulator under Bizhawk -> Config -> Controllers or in mGBA under the Tracker Setup screen on the left sidebar.
 
 ## Requirements
 
@@ -47,13 +47,10 @@ Click on the Gear icon ![image](https://user-images.githubusercontent.com/106463
 
 ### Bizhawk Mode 2: Generate ROM each time
 
-With this mode you can have the Tracker generate a new randomized ROM for you each time you activate Quickload. This mode uses your Randomizer ZX program through the command line to generate a randomized ROM, so you don't need to keep the program open on the side. It takes approximately 2-4 seconds to create a ROM, depending on your computer's hardware (for example, having your tracker folder on a HDD instead of an SSD).
+With this mode you can have the Tracker generate a new randomized ROM for you each time you activate Quickload. This mode uses your Randomizer ZX program through the command line to generate a randomized ROM, so you don't need to keep the program open on the side. It takes approximately 2-4 seconds to create a ROM, depending on your computer's hardware.
 
-> Note: This method re-uses the same filename each time when generating a seed.
->
-> When used, it will overwrite the current existing generated seed (if it exists) with the new one, backing up the previous seed in the tracker folder.
->
-> Do **NOT** press quick-load in this mode when you intend to **continue** a run, otherwise you may get [this issue](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting#i-loaded-a-save-to-continue-my-run-and-my-pok%C3%A9mons-statsability-are-different).
+When used, it will overwrite the current existing generated seed (if it exists) with the new one, backing up the previous seed in the tracker folder.
+> Note: Do **NOT** press quick-load in this mode when you intend to **continue** a run, otherwise you may get [this issue](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting#i-loaded-a-save-to-continue-my-run-and-my-pok%C3%A9mons-statsability-are-different).
 
 **Setup:**
    1. First select the checkbox for "Generate ROM each time". Next you'll supply each of the three required files
