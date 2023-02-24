@@ -18,7 +18,7 @@ To activate Quickload, press the `A + B + Start` buttons all-at-once on your con
 
 You will need:
 - Java 64-bit Offline - [Download](https://www.java.com/en/download/manual.jsp)
-- Randomizer ZX Program (v4.5.1) - [Download](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/releases/latest)
+- Randomizer ZX Program - [Download](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/releases/latest)
 
 ## Choose a Quickload mode
 To setup the Quickload feature, you'll first want to decide what Quickload mode or method you'd like to use. There are two different ways use it, each requiring it's own setup. You can only have one of these two modes active at any given time, but you can always swap to using the other mode later if you want.
