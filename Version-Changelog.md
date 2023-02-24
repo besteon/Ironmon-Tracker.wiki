@@ -1,4 +1,9 @@
 ## 7.x.x - Auto-Updates, Extensions, & Support for MGBA, Bizhawk 2.9, Mac, and Linux
+### Version 7.3.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.3.2)
+- Added an [EXP bar](https://user-images.githubusercontent.com/4258818/221065010-77261f6d-53e2-449e-ae6e-e6f878ebc32a.png) to show how many experience points your Pokémon needs to level up.
+- When battling trainers, the number of [Pokémon on their team](https://user-images.githubusercontent.com/4258818/221167414-74ad6de1-8e64-46dc-9341-8583786ad391.png) and which have been KO'd is now shown
+- Add a Tracker option to turn off revealing information about Pokémon friendship. When turned off, friendship evolutions will no longer show "READY" and Return/Frustration values will not be calculated for you.
+- The Tracker's self-updater now requires you to restart Bizhawk to update, which should fix many issues encountered while updating.
 ### Version 7.3.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.3.1)
 - The Tracker's Extensions menu now includes a link for [getting more extensions online](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#custom-code-extensions)
 - Custom Extensions now support a URL, a version update check, and a way to configure options. If you're an extension developer, refer to the `CodeExtensionTemplate` to learn more.
