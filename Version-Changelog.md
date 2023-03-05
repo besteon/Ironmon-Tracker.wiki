@@ -1,4 +1,11 @@
 ## 7.x.x - Auto-Updates, Extensions, & Support for MGBA, Bizhawk 2.9, Mac, and Linux
+### Version 7.4.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.4.0)
+- New feature for showing your [entire Pokémon team](https://user-images.githubusercontent.com/4258818/222870062-098a7a63-a134-4513-bd55-dce8b8de430d.png), helpful for anyone playing Standard or Ultimate Ironmon, or Nuzlockes
+- When viewing a Pokémon in the Log Viewer, it will now show which of its learnable moves are STAB and which are physical/special
+- You can now inspect the randomizer log from the Extras menu, instead of having to whiteout
+   - Please note that in Ironmon you shouldn't look at the log until your game is over
+- Fixed an issue where the order of the Trainer's Pokémon Team (the little pokéballs) was reversed
+- Added a very lightweight `TrackerAPI` class for developers to use for extensions, useful for saving config options
 ### Version 7.3.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.3.2)
 - Added an [EXP bar](https://user-images.githubusercontent.com/4258818/221065010-77261f6d-53e2-449e-ae6e-e6f878ebc32a.png) to show how many experience points your Pokémon needs to level up.
 - When battling trainers, the number of [Pokémon on their team](https://user-images.githubusercontent.com/4258818/221167414-74ad6de1-8e64-46dc-9341-8583786ad391.png) and which have been KO'd is now shown
