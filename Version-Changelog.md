@@ -1,4 +1,9 @@
 ## 7.x.x - Auto-Updates, Extensions, & Support for MGBA, Bizhawk 2.9, Mac, and Linux
+### Version 7.4.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.4.1)
+- Fixed an issue where during double battles the stat changes on enemy Pokémon would sometimes be incorrect
+- Fixed an issue where during double battles the move effectiveness would be calculated against an already KO'd Pokémon
+- Fixed an issue where, in rare cases, wild encounters would incorrectly be displayed as a trainer battle
+- [MGBA] Cleaned up some battle tracker display information
 ### Version 7.4.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.4.0)
 - New feature for showing your [entire Pokémon team](https://user-images.githubusercontent.com/4258818/222870062-098a7a63-a134-4513-bd55-dce8b8de430d.png), helpful for anyone playing Standard or Ultimate Ironmon, or Nuzlockes
 - When viewing a Pokémon in the Log Viewer, it will now show which of its learnable moves are STAB and which are physical/special
