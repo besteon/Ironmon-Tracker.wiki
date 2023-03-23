@@ -1,4 +1,8 @@
 ## 7.x.x - Auto-Updates, Extensions, & Support for MGBA, Bizhawk 2.9, Mac, and Linux
+### Version 7.5.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.5.2)
+- Fixed bug where log viewer would not update to the current log for generated roms
+- While using Bizhawk 2.9-rc2, form popups like taking notes no longer crash the Tracker
+- The Last Damage taken label during doubles battle is now a bit more clear
 ### Version 7.5.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.5.1)
 - Fixed an issue where clicking View Log would open a file prompt if using the "Premade ROMs" Quickload setting.
 - Fixed inaccurate encounter rate percentages for Route 103 in Emerald
