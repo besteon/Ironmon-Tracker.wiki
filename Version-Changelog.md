@@ -1,4 +1,7 @@
 ## 7.x.x - Auto-Updates, Extensions, & Support for MGBA, Bizhawk 2.9, Mac, and Linux
+### Version 7.5.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.5.1)
+- Fixed an issue with clicking View Log would open a file prompt if using the Premade ROMs Quickload setting.
+- Fixed inaccurate encounter rate percentages for Route 103 in Emerald
 ### Version 7.5.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.5.0)
 - Added an option in Log Viewer -> Misc to [show pre-evolutions for Pokémon](https://user-images.githubusercontent.com/4258818/226833469-c24fea04-e0fd-4d40-b3d2-8588c8ceeb6c.png). Try it out!
 - Log Viewer now supports lowercase Pokémon names as well as custom names for Pokémon and moves.
