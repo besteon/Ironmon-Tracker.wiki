@@ -1,4 +1,16 @@
 ## 7.x.x - Auto-Updates, Extensions, & Support for MGBA, Bizhawk 2.9, Mac, and Linux
+### Version 7.5.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.5.0)
+- Added an option in Log Viewer -> Misc to [show pre-evolutions for Pokémon](https://user-images.githubusercontent.com/4258818/226833469-c24fea04-e0fd-4d40-b3d2-8588c8ceeb6c.png). Try it out!
+- Log Viewer now supports lowercase Pokémon names as well as custom names for Pokémon and moves.
+   - Note: If you have two or more Pokémon/Moves with the same name, there is no way for the log viewer to know which is which. Make sure to use unique names.
+- Added a way to view the log of the Previous Attempt.
+- Added the ability to see levels of wild Pokémon for most areas. Just click Route Info.
+- Fixed an issue where defeating the elite four in Emerald would cause the Tracker to eventually crash
+- Fixed Hidden Power on enemy Pokémon calculating effectiveness as Normal type
+- Fixed a rare bug where Reversal/Flail incorrectly calculated power from current HP
+- Fixed a bug where some wild encounters incorrectly showed as trainer battles
+- Fixed the text color of the pedometer steps for some custom themes
+- Added more support for upcoming Bizhawk 2.9 release
 ### Version 7.4.1 & 7.4.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.4.1)
 - [7.4.2] Fixed yet another doubles battle related issue where move effectiveness was inaccurate if trainer team had 3 or more Pokémon
 - [7.4.1] Fixed an issue where during double battles the stat changes on enemy Pokémon would sometimes be incorrect
