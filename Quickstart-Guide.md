@@ -5,9 +5,10 @@ Most of the time the Tracker will show the primary screen, which has quite a bit
 
 ## Other Screens
 You can also click on different parts of the Tracker screen for more information.
-- Click the Tracker Settings button at the top ![image](https://user-images.githubusercontent.com/106463662/184152736-7a522555-0d3c-4e18-8811-db2e088b9cd3.png) for setup and options, including customizing the Tracker's theme
-- Click on any Pokémon icon to see detailed information about the Pokémon
-- Click on any Pokémon's move to see detailed information about the move
-- While encountering a wild Pokémon, click on the map pin drop icon to see detailed information about the route
+- Click the Tracker Settings button at the top for setup and options, including customizing the Tracker's theme.
+    > ![SettingsGear](https://user-images.githubusercontent.com/106463662/227987437-ce38a562-9372-4bd0-83cf-cc73cfcb0736.png)
+- Click on any Pokémon icon to see detailed information about the Pokémon.
+- Click on any Pokémon's move to see detailed information about the move.
+- While encountering a wild Pokémon, click on the map pin drop icon to see detailed information about the route.
 
 ![InfoLookup](https://user-images.githubusercontent.com/106463662/227982335-548386b5-b9a2-4d46-a466-e3236609aa72.png)
