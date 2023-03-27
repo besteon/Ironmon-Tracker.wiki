@@ -31,7 +31,8 @@ The first mode "**Use premade ROMs**" requires that you create multiple ROMs bef
 ***
 
 ## Setup for Bizhawk
-Click on the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184146554-f69c05f1-ace5-4ece-b6ef-96a86a8fe0a0.png) on the Tracker screen to access the settings navigation menu. Click the `Quickload` menu option to be taken to the Quickload Setup screen.
+Click on the Gear icon on the Tracker screen to access the settings navigation menu. Click the `Quickload` menu option to be taken to the Quickload Setup screen.
+   > ![SettingsGear](https://user-images.githubusercontent.com/106463662/227988315-89447994-38cb-41e7-bf9d-f58220555371.png)
 
 ![image](https://user-images.githubusercontent.com/4258818/186506615-bfa9da6a-deaf-46b1-83e5-0667995b610e.png)
 
