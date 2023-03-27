@@ -11,6 +11,8 @@ This wiki documents various features and options available with the Ironmon-Trac
 
 ## Additional Information
 - [Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
+   - [Tracker Information](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#tracker-information)
+   - [Pokémon, Move, and Route Info Look ups](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#pok%C3%A9mon-move-and-route-info-look-ups)
    - [Customizing Tracker Themes](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#themes)
 - [Tracker Add-ons](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons)
    - [Animated Pokemon Pop-out](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#animated-pokemon-pop-out)
