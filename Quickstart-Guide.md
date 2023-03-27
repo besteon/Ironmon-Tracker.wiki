@@ -10,4 +10,4 @@ You can also click on different parts of the Tracker screen for more information
 - Click on any Pokémon's move to see detailed information about the move
 - While encountering a wild Pokémon, click on the map pin drop icon to see detailed information about the route
 
-![image](https://user-images.githubusercontent.com/4258818/181117644-8e37257e-6645-4bdb-97bb-9f4359097095.png)
+![InfoLookup](https://user-images.githubusercontent.com/106463662/227982335-548386b5-b9a2-4d46-a466-e3236609aa72.png)
