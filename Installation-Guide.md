@@ -79,7 +79,8 @@
 ## Step 3: Setup the Ironmon Tracker
    1. At this point, you can load up a game ROM and/or unpause your game if you haven't already
    2. Select your Tracker settings and theme:
-      - If you are using **Bizhawk**, click the Gear icon ![image](https://user-images.githubusercontent.com/106463662/184153110-3a7e3e96-454b-4830-b774-c9eb58caac7e.png) near the top of the Ironmon Tracker screen to edit [tracker settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings) and customize your Tracker's theme
+      - If you are using **Bizhawk**, click the Gear icon near the top of the Ironmon Tracker screen to edit [tracker settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings) and customize your Tracker's theme
+         > ![SettingsGear](https://user-images.githubusercontent.com/106463662/227987938-c9e42a52-f33d-436a-a989-ce36536d136f.png)
       - If you are using **mGBA**, click on the different screens that appear on the left sidebar to see available options. You can turn an option ON or OFF by typing a command into the bottom of the script window. For example: `OPTION "2"` will toggle the option labeled with #2 to ON/OFF.
    3. If you want to use the [quickload feature](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM) to load up the next seed, then be sure to set this up under Tracker Setup -> Quick-load
       - When you ask the Tracker to Quickload, it loads up a new game ROM based on your chosen Quickload mode
