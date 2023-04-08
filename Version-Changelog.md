@@ -1,4 +1,9 @@
 ## 7.x.x - Auto-Updates, Extensions, & Support for MGBA, Bizhawk 2.9, Mac, and Linux
+### Version 7.5.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.5.3)
+- Better error handling to prevent rare Tracker crashes, logs are located in `/ironmon_tracker/errorlog.txt`
+- Cleaner UI for screens that use headers
+- Fixed a rare extension startup bug
+
 ### Version 7.5.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.5.2)
 - Fixed bug where log viewer would not update to the current log for generated roms
 - While using Bizhawk 2.9-rc2, form popups like taking notes no longer crash the Tracker
