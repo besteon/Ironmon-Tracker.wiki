@@ -80,10 +80,12 @@ You will need to provide the Tracker with all of the randomized game ROM files t
    > ![image](https://user-images.githubusercontent.com/4258818/209045427-00526a12-23bf-4261-93d8-f0cee747a766.png)
 
 **Setup:**
-  1. If you haven't already, first create a batch of randomized ROMs using the Randomizer program.
-  2. Ensure that the ROMs are numbered in sequential order, such as FireRed1.gba, FireRed2.gba, etc
-  3. Place all of the ROMs into the `quickload` folder, found in your main Tracker folder
-  4. Finally, load up the first ROM (smallest number) from among them into your emulator
+  1. First, change the Quickload setting on the tracker to "Use premade ROMs". Do this by typing `OPTION "30"` in the command box, or if 30 is no longer correct, use the correct option number surrounded by quotes
+      > ![image](https://user-images.githubusercontent.com/4258818/233691874-383b8687-5d2a-4784-9534-e254ac75406d.png)
+  2. If you haven't already, create a batch of randomized ROMs using the Randomizer program.
+  3. Ensure that the ROMs are numbered in sequential order, such as FireRed1.gba, FireRed2.gba, etc
+  4. Place all of the ROMs into the `quickload` folder, found in your main Tracker folder
+  5. Finally, load up the first ROM (smallest number) from among them into your emulator
 
 ### Simple Mode 2: Generate ROM each time
 You will need to provide the Tracker with **three** files in order for it to create a randomized ROM for you. Place each file in the `quickload` folder found inside your main Tracker folder.
@@ -91,10 +93,12 @@ You will need to provide the Tracker with **three** files in order for it to cre
    > ![image](https://user-images.githubusercontent.com/4258818/209045164-9f542bdd-2cb8-4a45-b42e-0c77840d924b.png)
 
 **Setup:**
-  1. Copy & paste the **JAR file** (typically named "PokeRandoZX.jar") from the Randomizer folder into the `quickload` folder
-  2. Copy & paste the **GBA ROM file** you want to use for creating a randomized game, and place it into the `quickload` folder
+  1. First, change the Quickload setting on the tracker to "Generate a ROM each time". Do this by typing `OPTION "31"` in the command box, or if 31 is no longer correct, use the correct option number surrounded by quotes
+      > ![image](https://user-images.githubusercontent.com/4258818/233691655-80cac42f-84a4-4c90-9d4f-4c69dcb2fdc7.png)
+  2. Copy & paste the **JAR file** (typically named "PokeRandoZX.jar") from the Randomizer folder into the `quickload` folder
+  3. Copy & paste the **GBA ROM file** you want to use for creating a randomized game, and place it into the `quickload` folder
       - Note: Do *not* use an already randomized game ROM
-  3. Copy & paste an **RNQS settings file** into the `quickload` folder
+  4. Copy & paste an **RNQS settings file** into the `quickload` folder
       - This file is the Randomizer settings/options that determine how you want your game to be randomized
       - You can either use one of the preloaded IronMon settings files found in the Tracker folder: `/ironmon_tracker/RandomizerSettings`
       - Or you can make your own settings file using the Randomizer program, loading the settings you want, then clicking Save Settings
