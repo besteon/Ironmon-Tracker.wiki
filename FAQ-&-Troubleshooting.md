@@ -50,9 +50,9 @@ If you have any issues like this, move the tracker folder to another folder if y
 
 **Cause:**
 - The `Ironmon-Tracker.lua` script was erased or overwritten, this often occurs when clicking the NEW button instead of OPEN.
-- One way to confirm this is the case by checking the filesize of the `Ironmon-Tracker.lua` file. If it is 0KB or 1KB then it's been overwritten.
+- One way to confirm this is the case by checking the filesize of the `Ironmon-Tracker.lua` file. If it is 0KB or 1KB then it's possibly been overwritten.
    > ![image](https://user-images.githubusercontent.com/106463662/199059381-e72a5b2e-a155-496c-baa5-34674d709122.png)
-- Another way to confirm is if you open the `Ironmon-Tracker.lua` file in a text editor (e.g. notepad), if it only contains the following code block then it's been overwritten by a NEW script.
+- Another way to confirm is if you open the `Ironmon-Tracker.lua` file in a text editor (e.g. notepad), if it only contains the following code block then it has been overwritten by a NEW script.
    ```lua
    while true do
 	   emu.frameadvance();
