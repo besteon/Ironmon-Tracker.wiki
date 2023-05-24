@@ -3,7 +3,7 @@
 - Fixed an issue with Double Battles where Trace incorrectly revealed and tracked the wrong Pokémon's ability
 - Fixed an issue with the Team Viewer where some Pokémon names were shown incorrectly
 - Fixed an issue with the Log Viewer where evos involving Mr. Mime would break
-- Introduce preliminary support for additional non-English languages
+- Introduced preliminary support for additional non-English languages
 
 ### Version 7.5.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.5.3)
 - Better error handling to prevent rare Tracker crashes, logs are located in `/ironmon_tracker/errorlog.txt`
