@@ -1,4 +1,10 @@
 ## 7.x.x - Auto-Updates, Extensions, & Support for MGBA, Bizhawk 2.9, Mac, and Linux
+### Version 7.5.4 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.5.4)
+- Fixed an issue with Double Battles where Trace incorrectly revealed and tracked the wrong Pokémon's ability
+- Fixed an issue with the Team Viewer where some nicknames were shown incorrectly
+- Fixed an issue with the Log Viewer where evos involving Mr. Mime would break
+- Introduce preliminary support for additional non-English languages
+
 ### Version 7.5.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.5.3)
 - Better error handling to prevent rare Tracker crashes, logs are located in `/ironmon_tracker/errorlog.txt`
 - Cleaner UI for screens that use headers
@@ -8,9 +14,11 @@
 - Fixed bug where log viewer would not update to the current log for generated roms
 - While using Bizhawk 2.9-rc2, form popups like taking notes no longer crash the Tracker
 - The Last Damage taken label during doubles battle is now a bit more clear
+
 ### Version 7.5.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.5.1)
 - Fixed an issue where clicking View Log would open a file prompt if using the "Premade ROMs" Quickload setting.
 - Fixed inaccurate encounter rate percentages for Route 103 in Emerald
+
 ### Version 7.5.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.5.0)
 - Added an option in Log Viewer -> Misc to [show pre-evolutions for Pokémon](https://user-images.githubusercontent.com/4258818/226833469-c24fea04-e0fd-4d40-b3d2-8588c8ceeb6c.png). Try it out!
 - Log Viewer now supports lowercase Pokémon names as well as custom names for Pokémon and moves.
@@ -23,12 +31,14 @@
 - Fixed a bug where some wild encounters incorrectly showed as trainer battles
 - Fixed the text color of the pedometer steps for some custom themes
 - Added more support for upcoming Bizhawk 2.9 release
+
 ### Version 7.4.1 & 7.4.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.4.1)
 - [7.4.2] Fixed yet another doubles battle related issue where move effectiveness was inaccurate if trainer team had 3 or more Pokémon
 - [7.4.1] Fixed an issue where during double battles the stat changes on enemy Pokémon would sometimes be incorrect
 - [7.4.1] Fixed an issue where during double battles the move effectiveness would be calculated against an already KO'd Pokémon
 - [7.4.1] Fixed an issue where, in rare cases, wild encounters would incorrectly be displayed as a trainer battle
 - [7.4.1] [MGBA] Cleaned up some battle tracker display information
+
 ### Version 7.4.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.4.0)
 - New feature for showing your [entire Pokémon team](https://user-images.githubusercontent.com/4258818/222870062-098a7a63-a134-4513-bd55-dce8b8de430d.png), helpful for anyone playing Standard or Ultimate Ironmon, or Nuzlockes
 - When viewing a Pokémon in the Log Viewer, it will now show which of its learnable moves are STAB and which are physical/special
@@ -36,11 +46,13 @@
    - Please note that in Ironmon you shouldn't look at the log until your game is over
 - Fixed an issue where the order of the Trainer's Pokémon Team (the little pokéballs) was reversed
 - Added a very lightweight `TrackerAPI` class for developers to use for extensions, useful for saving config options
+
 ### Version 7.3.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.3.2)
 - Added an [EXP bar](https://user-images.githubusercontent.com/4258818/221065010-77261f6d-53e2-449e-ae6e-e6f878ebc32a.png) to show how many experience points your Pokémon needs to level up.
 - When battling trainers, the number of [Pokémon on their team](https://user-images.githubusercontent.com/4258818/221167414-74ad6de1-8e64-46dc-9341-8583786ad391.png) and which have been KO'd is now shown
 - Add a Tracker option to turn off revealing information about Pokémon friendship. When turned off, friendship evolutions will no longer show "READY" and Return/Frustration values will not be calculated for you.
 - The Tracker's self-updater now requires you to restart Bizhawk to update, which should fix many issues encountered while updating.
+
 ### Version 7.3.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.3.1)
 - The Tracker's Extensions menu now includes a link for [getting more extensions online](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#custom-code-extensions)
 - Custom Extensions now support a URL, a version update check, and a way to configure options. If you're an extension developer, refer to the `CodeExtensionTemplate` to learn more.
@@ -49,6 +61,7 @@
 - Fixed an issue where cycling through Pokémon in a doubles battle would sometimes skip a Pokémon, preventing you from viewing it entirely
 - Fixed an issue where the wrong theme colors were used for the text/shadows on some Tracker screens
 - Several fixes related to custom extensions to allow for better support, code execution, and development
+
 ### Version 7.3.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.3.0)
 - [Custom Code Extensions](https://user-images.githubusercontent.com/4258818/218183892-744fab56-6ed0-4797-bf7e-3c313cc017ef.png) are now supported!
    - Anyone can create and share custom extensions that integrate with the Tracker code
@@ -62,12 +75,14 @@
 - Fixed a bug where certain item names wouldn't render correctly due to non-English characters
 - [Bizhawk 2.9] Fixed a bug where the ColorPicker window would stop working when editing Theme colors
 - [MGBA] Fixed a bug where Quickloading using premade seeds would sometimes fail
+
 ### Version 7.2.6 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.2.6)
 - [7.2.5] & [7.2.6] Fixes a critical issue that showed incorrect Pokémon-type move effectiveness during some Trainer battles
 - [Bizhawk] New [Time Machine](https://user-images.githubusercontent.com/4258818/210423115-a5582c6a-faeb-4da1-a2a6-ff1dbf962bef.png) feature!
 - During doubles battles, when targeting a Pokémon with a move, the Tracker now reflects move effectiveness based on which Pokémon is being targeted
 - Added in Maxie and Archie boss battles to Log Viewer [RSE]
 - Added an option to remove the top Pokémon icon shown on the new game Tracker screen
+
 ### Version 7.2.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.2.2)
 - New options for customizing the [New Game screen](https://user-images.githubusercontent.com/4258818/210137850-167f4943-d8d8-41d0-a099-91cf01a3a2b5.png)
 - Log Viewer: Added additional evolution information (especially you Eevee)
@@ -75,25 +90,30 @@
 - Fixed an issue with some randomizer logs would break due to file encoding conflicts
 - Fixed an issue where an asterisk would incorrectly appear for your own Pokémon Move's box
    - Note: The asterisk means the Tracker has seen 5 or more moves for the Pokémon, but only has room to display 4 of them
+
 ### Version 7.2.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.2.1)
 - Added some precautionary checks to help prevent updates corrupting tracker files
 - Added a fix for icon colours
 - Fixed compatibility issues in the Randomizer Log Parser for v4.4.0 of the Randomizer
 - Fixed a bug where changing the "Toggle View" option stopped the tracker from loading
+
 ### Version 7.2.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.2.0)
 - [Bizhawk Only] Full [Randomizer Log Viewer](https://user-images.githubusercontent.com/4258818/210026570-860a32a1-a5f8-4b08-8b39-90fe350ba114.png) is now available after you white out from a battle
 - [Bizhawk Only] When you lose a battle, you can now retry the entire fight from the beginning
    - You can also save a copy of your game rom, log, tracked data, and a save state
 - An option added to the Update screen to allow beta testing new Tracker builds
 - Fixed bugs with tracking certain moves, such as Sketch, Mimic, and Focus Punch
+
 ### Version 7.1.7 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.7)
 - Fixed a critical issue that prevents tracking some enemy Pokémon moves
+
 ### Version 7.1.5 & 7.1.6 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.6)
 - [Mac] This patch resolves a critical issue where the Tracker wasn't able to startup at all on Mac
 - Fixed a critical issue that prevents some Tracker versions from updating while the Tracker is active
 - [MGBA] Fixed an issue that prevented Quickload from working
 - Fixed a bug where Sketch-d and Mimic-d moves would be tracked as if they were the pokemon's own moves.
 - Fixed a bug with focus punch tracking
+
 ### Version 7.1.4 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.1.4)
 - [MGBA] Added a RANDOMBALL() command for picking a random starter Pokéball
 - Setting your Pokémon's Hidden Power type can now be cycled forwards or backwards
@@ -119,21 +139,25 @@
 - Fixed a bug where poison-type status moves incorrectly showed they could affect poison-type Pokémon
 - [MGBA] Added info about a Pokémon's resistances, immunities, and weaknesses 
 - [MGBA] Route Data in most places shows min/max encounter levels for Pokémon
+
 ### Version 7.0.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.0.3)
 - Fixed a bug where the move "Struggle" was tracked in some cases
 - Fixed a bug where tracker would freeze on some story-related double battles (Ruby/Sapphire/Emerald)
 - Updated some Route Data locations and names (Ruby/Sapphire/Emerald)
 - Updated Startup Screen to show an edit-icon for the attempts counter
+
 ### Version 7.0.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.0.2)
 - Tracker Settings menu has new buttons: Extras, Stats, and Help (links to the [wiki](https://github.com/besteon/Ironmon-Tracker/wiki) here on Github)
    - A pedometer for counting steps has been included in "Extras"
 - Fixed a bug where Low Kick would crash the tracker if the player encountered an unidentified ghost in Pokémon Tower
 - Fixed a bug where the attempt counter would increment even if it failed to load a new ROM
+
 ### Version 7.0.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.0.1)
 - Fixed a **critical** missing safety check when Quickloading "Generate a new ROM" for the very first time would fail
 - Fixed a missing nil check when using ROM Folder Quickload without first restarting Bizhawk
 - When performing an auto-update, the Tracked Data is now first saved to the TDAT file, then the update occurs (mostly non-impactful change)
 - Added two extra routes names for trainer battles in RSE: "Weather Institute 1F" and "Weather Institute 2F"
+
 ### Version 7.0.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.0.0)
 - The Tracker can now update itself automatically, no longer requiring you to download and install via Github releases (hurray!)
 - A new Pokémon icon set: Virtual Pet by Ryastoise
@@ -254,15 +278,18 @@
 - Improved error message pop-ups to notify you if something goes wrong
 - Easier Pokémon/move/ability lookup by clicking on the drop-down box and typing to autocomplete
 - Minor bug fixes relating to battle data being revealed and Move Info summaries having typos
+
 ### Version 0.5.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v0.5.2)
 - Pokémon Stadium Portraits: An option to use alternate game sprites for a more modern look
 - Pokémon and Move info look up screens allow you to search for any Pokemon or Move to learn more information
 - Form popups now appear relatively on top of your Bizhawk window, instead of a random monitor or hidden somewhere
+
 ### Version 0.5.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v0.5.1)
 - Ability to upgrade Tracker at any time, even during the middle of a game
 - Badges are automatically tracked as you earn them
 - Auto PC heal tracking is back, simply click the checkbox to turn them on
 - Better Ruby/Sapphire support
+
 ### Version 0.5.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v0.5.0)
 - Optimized code for better performance
 - Enemy abilities can be manually/automatically tracked
