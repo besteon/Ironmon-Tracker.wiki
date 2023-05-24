@@ -1,7 +1,7 @@
 ## 7.x.x - Auto-Updates, Extensions, & Support for MGBA, Bizhawk 2.9, Mac, and Linux
 ### Version 7.5.4 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.5.4)
 - Fixed an issue with Double Battles where Trace incorrectly revealed and tracked the wrong Pokémon's ability
-- Fixed an issue with the Team Viewer where some nicknames were shown incorrectly
+- Fixed an issue with the Team Viewer where some Pokémon names were shown incorrectly
 - Fixed an issue with the Log Viewer where evos involving Mr. Mime would break
 - Introduce preliminary support for additional non-English languages
 
