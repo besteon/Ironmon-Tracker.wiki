@@ -1,3 +1,19 @@
+## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.0.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.0.0)
+- Preliminary/Initial [multi-language support](https://user-images.githubusercontent.com/4258818/254057395-e2b48598-e285-470d-b721-3649dc32fc6c.png) for Spanish, German, French, Italian. Easily swap to any supported language on the Tracker, even if it's different from the game you're playing.
+   - Help us translate the tracker through our [online discussion thread](https://github.com/besteon/Ironmon-Tracker/discussions/389).
+- [Emulator crash recovery](https://user-images.githubusercontent.com/4258818/253790021-169276d3-8220-4a14-9664-fc7d4d62a009.png), periodically saves your game and can restore it if a crash occurs
+- [Log Viewer search and filtering](https://github-production-user-asset-6210df.s3.amazonaws.com/4258818/254066334-7377e9bd-a6fa-4195-b12c-f6a114889ff0.png)
+- [On-screen game play timer](https://user-images.githubusercontent.com/4258818/252785223-279d51ad-acfd-4619-8232-b9078ba47b2f.png)
+- Added "Release Notes" to the Update screen
+- Fixed an issue with the auto-updater crashing on Bizhawk 2.8
+- Fixed a few issues when using Quickload to play a different Pokémon game
+- Fixed the Levitate ability revealing under some conditions when it shouldn't
+- Fixed a rare issue where "Heals in Bag" momentarily would show 9999
+- Fixed an issue where Wally losing in the catching tutorial resulted in a Game Over
+- New UI updates on several screens
+- If you notice some Tracker Extensions stopped working, please check each one for updates from the Tracker Extensions menu
+
 ## 7.x.x - Auto-Updates, Extensions, & Support for MGBA, Bizhawk 2.9, Mac, and Linux
 ### Version 7.5.4 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v7.5.4)
 - Fixed an issue with Double Battles where Trace incorrectly revealed and tracked the wrong Pokémon's ability
