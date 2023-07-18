@@ -1,4 +1,6 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.0.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.0.1)
+- Fixed an issue where the Crash Recovery screen would appear after a successful Tracker update
 ### Version 8.0.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.0.1)
 - Fixed an issue when using both on-screen timer and repel usage
 - Fixed an issue with move names being invisible on the Move History screen
