@@ -1,4 +1,8 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.0.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.0.1)
+- Fixed an issue when using both on-screen timer and repel usage
+- Fixed an issue with move names being invisible on the Move History screen
+- "Release Notes" will now properly appear on the Tracker screen after a successfully update
 ### Version 8.0.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.0.0)
 - Preliminary/Initial [multi-language support](https://user-images.githubusercontent.com/4258818/254057395-e2b48598-e285-470d-b721-3649dc32fc6c.png) for Spanish, German, French, Italian. Easily swap to any supported language on the Tracker, even if it's different from the game you're playing.
    - Help us translate the tracker through our [online discussion thread](https://github.com/besteon/Ironmon-Tracker/discussions/389).
