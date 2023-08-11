@@ -1,4 +1,6 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.1.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.1.1)
+- Fixed an issue where clicking on Route info map button wouldn't work
 ### Version 8.1.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.1.0)
 - New Log Viewer UI updates and features, including [Routes](https://user-images.githubusercontent.com/4258818/259355750-37a4fad6-389a-4b65-8de1-0d12a2e56ee4.png) and their [details](https://user-images.githubusercontent.com/4258818/259356415-bbe8e8ff-23ca-4666-a787-a3c971802c49.png)!
 - Improved Log Viewer searching, such as searching for what trainers have Pokémon with certain moves or abilities
