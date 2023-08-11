@@ -1,4 +1,14 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.1.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.1.0)
+- New Log Viewer UI updates and features, including [Routes](https://user-images.githubusercontent.com/4258818/259355750-37a4fad6-389a-4b65-8de1-0d12a2e56ee4.png) and their [details](https://user-images.githubusercontent.com/4258818/259356415-bbe8e8ff-23ca-4666-a787-a3c971802c49.png)!
+- Improved Log Viewer searching, such as searching for what trainers have Pokémon with certain moves or abilities
+- Added [Open Book Play Mode](https://user-images.githubusercontent.com/4258818/260086555-c2b0358f-9079-412d-abc7-9a46f085114f.png), a different type of gameplay than regular Ironmon
+   - When enabled, this reveals info from the randomizer log while you actively play through the game.
+   - While you shouldn't use this for regular Ironmon playthroughs, its great for Ironmon events!
+- Friendship evo progress is now shown on the "FRIEND" letters, slowly filling up as you gain friendship
+- [Bizhawk 2.9] Added a Quickload option to refocus emulator window after a new game is loaded
+- [MGBA] Fixed an issue where physical & special move categories weren't displaying properly
+- Fixed a rare error caused by disabling the Crash Recovery feature
 ### Version 8.0.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.0.3)
 - [v8.0.3] Fixed a critical bug that prevented the Tracker from loading on Mac and Linux
 - [v8.0.2] Fixed an issue with the Crash Recovery screen appearing after a successful Tracker update when it shouldn't
