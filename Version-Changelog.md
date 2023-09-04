@@ -1,4 +1,13 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.2.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.2.0)
+- New interactive Pokémon Icon Set: [Walking Pals](https://user-images.githubusercontent.com/4258818/265281719-455fdc67-8e65-460a-9eff-e536ffba7928.png)! Try it out in Settings > Setup
+   - The Walking Pals Pokémon are the first animated icon set for the Tracker
+   - They will react to you playing the game, such as walking around or doing battle
+- While editing Tracker Controls, you can now "Reset to Default"
+- Fixed a bug where an enemy move would be revealed if they woke up and hit themselves from confusion
+- Fixed a bug where choosing not to randomize Trainer names/classes would break the Log Viewer
+- Fixed an issue where clicking on a pop-up window would also click on the Tracker screen behind it
+- UI improvements to the Log Viewer and Survival PC Heal tracking (click the heart icon to auto-track pc heals)
 ### Version 8.1.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.1.1)
 - Fixed an issue where clicking on Route info map button wouldn't work
 ### Version 8.1.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.1.0)
