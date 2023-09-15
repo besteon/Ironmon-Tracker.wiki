@@ -1,4 +1,11 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.3.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.3.0)
+- You can now look up all possible [Randomized Evos](https://user-images.githubusercontent.com/4258818/266699708-174a0b8a-281d-459a-bc9e-129c8c66f18c.png) by clicking on a Pokémon's icon; percentages shown are estimates (Shoutout to brdy and Harkenn)
+- A simple [Coverage Calculator](https://user-images.githubusercontent.com/4258818/266700515-e001d5ec-f9bf-4c6a-99c6-b01609e2c31a.png) has been added under Extras > Tools
+- Fixed a critical bug where changing Quickload settings would incorrectly overwrite your attempts count. In addition, the Quickload screen setup UI has been updated to help show what settings you are using
+- Fixed a bug where manually loading saved Tracker notes would fail to actually load them into the Tracker
+- Fixed a bug where the "Congratulations" screen would change to "GameOver" after leaving the Hall of Fame
+- Fixed a bug where the drop-down list of Themes would grow in size
 ### Version 8.2.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.2.0)
 - New animated Pokémon Icon Set: [Walking Pals](https://user-images.githubusercontent.com/4258818/265281719-455fdc67-8e65-460a-9eff-e536ffba7928.png)! Try it out in Settings > Setup
    - Walking Pals Pokémon are the first interactive, animated icon set for the Tracker
