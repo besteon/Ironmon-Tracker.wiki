@@ -82,8 +82,8 @@ The following extensions have been verified by the Tracker project team.
 3. Move the contents of the extracted folder to the `extensions` folder found in your main Tracker folder
    > ![image](https://user-images.githubusercontent.com/4258818/217638749-918254cf-3871-471b-bc52-4b514a5e049c.png)
 4. Click the Gear icon on the Tracker screen to access the settings, then click the "Extensions" button
-5. On the Extensions menu, enable "Allow custom code to run" (if it is currently disabled)
-6. Click the "Refresh" button to have the Tracker check for newly installed extensions
+5. On the Extensions menu, make sure to enable "Allow custom code to run" (if it is currently disabled)
+6. Click the "Install New" button to have the Tracker check for newly installed extensions
 7. Click on each individual extension to **enable** or **disable** it
 
 ### Usage Notes
