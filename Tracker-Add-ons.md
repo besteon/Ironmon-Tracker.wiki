@@ -75,6 +75,7 @@ The following extensions have been verified by the Tracker project team.
 | [Auto-Pedometer](https://github.com/jtigues/AutoPedometerTrackerExtension/releases/latest) | ninjafriend | 1.1 | Automatically enables the Tracker's pedometer in Mt. Moon and the Underground Tunnels. | [README](https://github.com/jtigues/AutoPedometerTrackerExtension/blob/main/README.md) |
 | [Tourney Point Tracker](https://github.com/UTDZac/CrozwordsTourney-IronmonExtension/releases/latest) | UTDZac | 3.3 | This extension adds extra functionality to the Tracker for counting and displaying points, great for friendly competitions. | [README](https://github.com/UTDZac/CrozwordsTourney-IronmonExtension/blob/main/README.md) |
 | [Pokémon Infinite Fusion](https://github.com/UTDZac/InfiniteFusion-IronmonExtension/releases/latest) | UTDZac | 1.4 | Fuse two Pokémon together from the Pokémon Infinite Fusion game. | [README](https://github.com/UTDZac/InfiniteFusion-IronmonExtension/blob/main/README.md) |
+| [Calc Atk Dmg Calculator](https://github.com/UTDZac/CalcAtk-IronmonExtension/releases/latest) | UTDZac | 0.2 | Estimate an enemy Pokémon's attacking stat using a reverse damage formula calculation. | [README](https://github.com/UTDZac/CalcAtk-IronmonExtension/blob/main/README.md) |
 
 ### Install and Setup
 1. Download any of the [User-Created Extensions](#user-created-extensions) above or create your own using the `CodeExtensionTemplate.lua.txt` example
