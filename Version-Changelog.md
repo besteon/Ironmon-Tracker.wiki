@@ -1,4 +1,14 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.3.6 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.3.6)
+- You can now click on the "Heals in bag" on the Tracker to [see all of the items in your item bag](https://user-images.githubusercontent.com/4258818/272361505-4cc15595-f93a-475d-83ca-d6f5cc2d9e4b.png)
+- Added option to show Pokémon nicknames on Tracker; look under Settings > Setup
+- Future Tracker updates should hopefully no longer require restarting the Bizhawk emulator
+- Tracker info and screen transitions are now more accurate when doing battles
+- Log Viewer now supports randomized Pokémon types and moves
+- Reworked the internal Tracker data and notes for a smoother gameplay experience
+- Better error message detection when Quickload fails because of missing/wrong Java
+- General improvements to Tracker startup speed
+- Fix the Game Over screen (again) after beating the game
 ### Version 8.3.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.3.0)
 - You can now look up all possible [Randomized Evos](https://user-images.githubusercontent.com/4258818/266699708-174a0b8a-281d-459a-bc9e-129c8c66f18c.png) by clicking on a Pokémon's icon; percentages shown are estimates (Shoutout to brdy and Harkenn)
 - A simple [Coverage Calculator](https://user-images.githubusercontent.com/4258818/266700515-e001d5ec-f9bf-4c6a-99c6-b01609e2c31a.png) has been added under Extras > Tools
