@@ -1,7 +1,7 @@
 ## Contents
 1. [Download the latest release](#step-1-download-the-latest-release)
    1. [Already have the Tracker?](#already-have-the-tracker)
-   2. [Easy/Express Install Method](#easy-express-install-method)
+   2. [Easy/Express Install Method](#easyexpress-install-method)
    3. [Original Install Method](#original-install-method)
 2. [Load the Tracker script into your emulator](#step-2-load-the-tracker-script-into-your-emulator)
    1. [Install for Bizhawk](#install-for-bizhawk)
