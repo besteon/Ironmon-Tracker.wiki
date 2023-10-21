@@ -6,6 +6,7 @@
 2. [Load the Tracker script into your emulator](#step-2-load-the-tracker-script-into-your-emulator)
    1. [Install for Bizhawk](#install-for-bizhawk)
       - [Notes for Linux Users](#notes-for-linux-users)
+      - [Note for Parallels on Mac OS Users](#note-for-parallels-on-mac-os-users)
    2. [Install for mGBA](#install-for-mgba)
 3. [Setup the Ironmon Tracker](#step-3-setup-the-ironmon-tracker)
 4. [Start Playing!](#step-4-start-playing)
@@ -62,6 +63,11 @@
 ### Notes for Linux Users
    1. We recommend using [Bizhawk version 2.9 or higher](https://github.com/TASEmulators/BizHawk/releases/). This version of Bizhawk contains quite a few compatibility updates to allow many Tracker features to work. Using version 2.8 may cause unexpected issues.
    2. You will also want to download and install the [Franklin Gothic Medium](https://fontsgeek.com/fonts/Franklin-Gothic-Medium-Regular) font if you don't have it installed already, otherwise the font size / UI scaling will be all messed up.
+
+### Note for Parallels on Mac OS Users
+Very occasionally we've seen people attempting to run Bizhawk on Mac OS via Parallels Desktop and having issues (particularly file permission issues like "unable to save custom theme" errors).
+
+While we're not too familiar with using Parallels or how to set things up there, usually what fixed the issues for these people is putting the tracker folder on "This PC" instead of "Documents" / elsewhere so give that a try if you have similar issues.
 
 ### Install for mGBA
    1. If you haven't already, download the [latest mGBA version](https://mgba.io/downloads.html) (0.10.0 or higher is required)
