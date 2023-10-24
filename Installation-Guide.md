@@ -39,7 +39,9 @@
       > ![image](https://user-images.githubusercontent.com/4258818/183278070-f7ff3d40-8254-4aeb-90ca-b7acbeef7a80.png)
    3. _Optional_: Move the entire folder somewhere easy to find, such as "My Documents"
 
-   > **Note**: Avoid keeping the Tracker folder and files inside of a **OneDrive** folder. This will prevent several of the Tracker's features from working properly, including the auto-updater.
+   > **Notes**:
+* Avoid keeping the Tracker folder and files inside of a **OneDrive** folder or any folder whose full path contains an accented character (e.g. C:\Users\usérname\Pokemon\Tracker\). This will prevent several of the Tracker's features from working properly, including the auto-updater.
+* Also avoid keeping the Tracker folder in any System folders, such as directly in "C:\", or "C:\Program Files", as the Operating System can prevent the Tracker from updating files here.
 
 ## Step 2: Load the Tracker script into your emulator
 
