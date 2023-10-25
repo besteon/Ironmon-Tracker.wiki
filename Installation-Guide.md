@@ -37,11 +37,13 @@
    1. Download the latest `Ironmon-Tracker-#.#.#.zip` file at the bottom of the [latest release](https://github.com/besteon/Ironmon-Tracker/releases/latest) page
    2. Extract the contents of the `.zip` file with right-click -> "Extract All" in Windows, or by using a program such as 7-zip
       > ![image](https://user-images.githubusercontent.com/4258818/183278070-f7ff3d40-8254-4aeb-90ca-b7acbeef7a80.png)
-   3. _Optional_: Move the entire folder somewhere easy to find, such as "My Documents"
-
-   > **Notes**: 
-* Avoid keeping the Tracker folder and files inside of a **OneDrive** folder or any folder whose full path contains an accented character (e.g. C:\Users\usérname\Pokemon\Tracker\). This will prevent several of the Tracker's features from working properly, including the auto-updater.
-* Also avoid keeping the Tracker folder in any System folders, such as directly in "C:\", or "C:\Program Files", as the Operating System can prevent the Tracker from updating files here.
+   3. _Optional_: Move the **entire** folder somewhere easy to find, such as "Documents". Avoid the following:
+      - **OneDrive** folders (Note that OneDrive can take over your user folders such as "Desktop" and "Documents").
+         - `C:\Users\username\OneDrive\Desktop\Tracker` will not work as OneDrive will restrict access to the Tracker's files.
+      - Filepaths where any folder name has non-english characters such as ü and é.
+         - `C:\Users\üsernáme\Pokémon\Tracker\` will not work as the Tracker is unable to handle non-english characters when looking for its files.
+      - System folders.
+         - Directly on `C:\` or in `C:\Program Files` will not work as the Operating System can restrict access to files in these locations.
 
 ## Step 2: Load the Tracker script into your emulator
 
@@ -57,9 +59,9 @@
       > ![image](https://user-images.githubusercontent.com/4258818/183259095-5a1f0f20-e4b4-4a6c-9031-a6b1684a1980.png)
    7. The Ironmon Tracker should now be loaded and appear on Bizhawk
       - If you haven't loaded a ROM yet, the Lua Console should look something like this:
-         > ![image](https://user-images.githubusercontent.com/106463662/199049049-b5f87ce5-9a0b-4c58-9f0f-9d6a8c39941f.png)
+         > ![image](https://github.com/besteon/Ironmon-Tracker/assets/106463662/743e0213-4346-4290-9bb6-90179fbd9430)
       - Once you load a ROM, then it should look something like this:
-         > ![image](https://user-images.githubusercontent.com/106463662/199057775-1d38211b-2684-4ff9-8198-54f516efffa6.png)
+         > ![image](https://github.com/besteon/Ironmon-Tracker/assets/106463662/0a6b409c-5039-47cd-bd71-380a27821add)
       - If you see no output at all, see [here](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting#nothing-happens-and-no-error-messages-or-output-is-shown-in-the-lua-console) as you may have accidentally clicked on `New Script` instead of `Open Script`
 
 ### Notes for Linux Users
@@ -81,8 +83,8 @@ While we're not too familiar with using Parallels or how to set things up there,
    5. Then locate the `Ironmon-Tracker.lua` file in the Tracker folder, and open it
       > ![image](https://user-images.githubusercontent.com/4258818/183259095-5a1f0f20-e4b4-4a6c-9031-a6b1684a1980.png)
    6. Once the tracker is loaded and you've loaded a ROM into mGBA the scripting window should look something like this:
-      > The tracker is text-based and only in the scripting window itself due to current limitations with mGBA's lua scripting
-      > ![mGBATracker](https://user-images.githubusercontent.com/106463662/216979860-19ebaf78-f000-4eb1-8f14-f974d693779b.png)
+      > **NOTE: The tracker is text-based and only in the scripting window itself due to current limitations with mGBA's lua scripting**
+      > ![image](https://github.com/besteon/Ironmon-Tracker/assets/106463662/e8e72e77-f635-4940-b6d6-bbad47657956)
 
 ## Step 3: Setup the Ironmon Tracker
    1. At this point, you can load up a game ROM and/or unpause your game if you haven't already
