@@ -76,7 +76,7 @@ The following extensions have been verified by the Tracker project team.
 | [Tourney Point Tracker](https://github.com/UTDZac/CrozwordsTourney-IronmonExtension/releases/latest) | UTDZac | 3.3 | This extension adds extra functionality to the Tracker for counting and displaying points, great for friendly competitions. | [README](https://github.com/UTDZac/CrozwordsTourney-IronmonExtension/blob/main/README.md) |
 | [Pokémon Infinite Fusion](https://github.com/UTDZac/InfiniteFusion-IronmonExtension/releases/latest) | UTDZac | 2.0 | Fuse two Pokémon together from the Pokémon Infinite Fusion game. | [README](https://github.com/UTDZac/InfiniteFusion-IronmonExtension/blob/main/README.md) |
 | [Calc Atk Dmg Calculator](https://github.com/UTDZac/CalcAtk-IronmonExtension/releases/latest) | UTDZac | 1.1 | Estimate an enemy Pokémon's attacking stat using a reverse damage formula calculation. | [README](https://github.com/UTDZac/CalcAtk-IronmonExtension/blob/main/README.md) |
-| [Sprite Is Me](https://github.com/UTDZac/SpriteIsMe-IronmonExtension/releases/latest) | UTDZac | 1.0 | You become the Pokémon! | [README](https://github.com/UTDZac/SpriteIsMe-IronmonExtension/blob/main/README.md) |
+| [Sprite Is Me](https://github.com/UTDZac/SpriteIsMe-IronmonExtension/releases/latest) | UTDZac | 1.1 | You become the Pokémon! | [README](https://github.com/UTDZac/SpriteIsMe-IronmonExtension/blob/main/README.md) |
 
 ### Install and Setup
 1. Download any of the [User-Created Extensions](#user-created-extensions) above or create your own using the `CodeExtensionTemplate.lua.txt` example
