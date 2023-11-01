@@ -1,7 +1,7 @@
 ## Contents
-- [Introduction to Quickload](#introduction-to-quickload)
+- [Introduction to New Runs](#introduction-to-new-runs)
 - [Requirements](#requirements)
-- [Choose a Quickload mode](#choose-a-quickload-mode)
+- [Choose a mode to load a New Run](#choose-a-mode-to-load-a-new-run)
 - [Setup for Bizhawk only](#setup-for-bizhawk)
    1. [Mode 1: Use premade ROMs](#bizhawk-mode-1-use-premade-roms)
    2. [Mode 2: Generate ROM each time](#bizhawk-mode-2-generate-rom-each-time)
@@ -9,10 +9,10 @@
    1. [Mode 1: Use premade ROMs](#simple-mode-1-use-premade-roms)
    2. [Mode 2: Generate ROM each time](#simple-mode-2-generate-rom-each-time)
 
-## Introduction to Quickload
-The Ironmon Tracker offers a feature to allow you to Quickload a new game ROM to play. While this looks like you are "resetting" your game, this process is actually loading up a completely different randomized game ROM. This is especially helpful if you are playing a randomized Pokémon game and want to restart your game to a different randomized ROM with different Pokémon.
+## Introduction to New Runs
+The Ironmon Tracker offers a feature to allow you to quickly load a new game ROM to play, called "New Runs". While this looks like you are "resetting" your game, this process is actually loading up a completely different randomized game ROM. This is especially helpful if you are playing a randomized Pokémon game and want to restart your game to a different randomized ROM with different Pokémon.
 
-To activate Quickload, press the `A + B + Start` buttons all-at-once on your controller. These use the same buttons you mapped in the Bizhawk emulator under Bizhawk -> Config -> Controllers or in mGBA under the Tracker Setup screen on the left sidebar.
+To trigger a New Run, press the `A + B + Start` buttons all-at-once on your controller. These use the same buttons you mapped in the Bizhawk emulator under Bizhawk -> Config -> Controllers or in mGBA under the Tracker Setup screen on the left sidebar.
 
 ## Requirements
 
@@ -20,8 +20,8 @@ You will need:
 - Java 64-bit Offline - [Download](https://www.java.com/en/download/manual.jsp)
 - Randomizer ZX Program - [Download](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/releases/latest)
 
-## Choose a Quickload mode
-To setup the Quickload feature, you'll first want to decide what Quickload mode or method you'd like to use. There are two different ways use it, each requiring it's own setup. You can only have one of these two modes active at any given time, but you can always swap to using the other mode later if you want.
+## Choose a mode to load a New Run
+To setup the New Runs feature, you'll first need to decide what mode or method that Tracker will use to load the New Run. There are two different ways use it, each requiring it's own setup. You can only have one of these two modes active at any given time, but you can always swap to using the other mode later if you want.
 
 - Mode #1: **Use premade ROMs**
 - Mode #2: **Generate a ROM each time**
@@ -31,7 +31,7 @@ The first mode "**Use premade ROMs**" requires that you create multiple ROMs bef
 ***
 
 ## Setup for Bizhawk
-Click on the Gear icon on the Tracker screen to access the settings navigation menu. Click the `Quickload` menu option to be taken to the Quickload Setup screen.
+Click on the Gear icon on the Tracker screen to access the settings navigation menu. Click the `New Runs` menu option to be taken to the New Runs Setup screen.
    > ![SettingsGear](https://user-images.githubusercontent.com/106463662/227988315-89447994-38cb-41e7-bf9d-f58220555371.png)
 
 ![image](https://user-images.githubusercontent.com/4258818/186506615-bfa9da6a-deaf-46b1-83e5-0667995b610e.png)
@@ -42,13 +42,13 @@ Click on the Gear icon on the Tracker screen to access the settings navigation m
    1. If you haven't already, first create a batch of randomized ROMs using the Randomizer program's batch feature in its Settings menu
    2. Ensure that the ROMs are numbered in sequential order, such as EmeraldKaizo1.gba, EmeraldKaizo2.gba, etc.
    3. Select the checkbox for "Use premade ROMs" by clicking on the box.
-   4. Set the "ROMs Folder" on the Quickload Setup screen of the Tracker.
+   4. Set the "ROMs Folder" on the New Runs Setup screen of the Tracker.
       - Select the folder that contains the ROMs you created in step 1 by selecting any of the ROMs in that folder
    5. Finally, make sure the ROM you currently have loaded in the emulator is a ROM in this folder. If you're unsure, simply close your current ROM through Bizhawk, then open a ROM from this folder.
 
 ### Bizhawk Mode 2: Generate ROM each time
 
-With this mode you can have the Tracker generate a new randomized ROM for you each time you activate Quickload. This mode uses your Randomizer ZX program through the command line to generate a randomized ROM, so you don't need to keep the program open on the side. It takes approximately 2-4 seconds to create a ROM, depending on your computer's hardware.
+With this mode you can have the Tracker generate a new randomized ROM for you each time you use the New Run button combo. This mode uses your Randomizer ZX program through the command line to generate a randomized ROM, so you don't need to keep the program open on the side. It takes approximately 2-4 seconds to create a ROM, depending on your computer's hardware.
 
 When used, it will overwrite the current existing generated seed (if it exists) with the new one, backing up the previous seed in the tracker folder.
 > Note: Do **NOT** press quick-load in this mode when you intend to **continue** a run, otherwise you may get [this issue](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting#i-loaded-a-save-to-continue-my-run-and-my-pok%C3%A9mons-statsability-are-different).
@@ -70,9 +70,9 @@ When used, it will overwrite the current existing generated seed (if it exists) 
 ***
 
 ## Simple Alternative Setup for mGBA or Bizhawk
-The Quickload feature is a feature of the Ironmon Tracker that allows you to easily load a new game ROM to play, without having to go through any menus or do it manually. To use the Quickload feature of the Tracker, you'll need to provide it with all of the required files it needs. The Tracker will use these files to load up a new game ROM each time you activate Quickload by pressing the button combination (`A + B + START` by default).
+The Ironmon Tracker's New Runs feature that allows you to easily load a new game ROM to play, without having to go through any menus or do it manually. To use the New Runs feature, you'll need to provide it with all of the required files it needs. The Tracker will use these files to load up a new game ROM each time you activate a New Run by pressing the button combination (`A + B + START` by default).
 
-Regardless of which Quickload mode you choose, you'll be putting the required files in the `quickload` folder found inside your main Tracker folder
+Regardless of which New Run mode you choose, you'll be putting the required files in the `quickload` folder found inside your main Tracker folder
 
 ### Simple Mode 1: Use premade ROMs
 You will need to provide the Tracker with all of the randomized game ROM files that you made.
@@ -80,7 +80,7 @@ You will need to provide the Tracker with all of the randomized game ROM files t
    > ![image](https://user-images.githubusercontent.com/4258818/209045427-00526a12-23bf-4261-93d8-f0cee747a766.png)
 
 **Setup:**
-  1. First, change the Quickload setting on the tracker to "Use premade ROMs". Do this by typing `OPTION "30"` in the command box, or if 30 is no longer correct, use the correct option number surrounded by quotes
+  1. First, change the New Runs setting on the tracker to "Use premade ROMs". Do this by typing `OPTION "30"` in the command box, or if 30 is no longer correct, use the correct option number surrounded by quotes
       > ![image](https://user-images.githubusercontent.com/4258818/233691874-383b8687-5d2a-4784-9534-e254ac75406d.png)
   2. If you haven't already, create a batch of randomized ROMs using the Randomizer program.
   3. Ensure that the ROMs are numbered in sequential order, such as FireRed1.gba, FireRed2.gba, etc
@@ -93,7 +93,7 @@ You will need to provide the Tracker with **three** files in order for it to cre
    > ![image](https://user-images.githubusercontent.com/4258818/209045164-9f542bdd-2cb8-4a45-b42e-0c77840d924b.png)
 
 **Setup:**
-  1. First, change the Quickload setting on the tracker to "Generate a ROM each time". Do this by typing `OPTION "31"` in the command box, or if 31 is no longer correct, use the correct option number surrounded by quotes
+  1. First, change the New Runs setting on the tracker to "Generate a ROM each time". Do this by typing `OPTION "31"` in the command box, or if 31 is no longer correct, use the correct option number surrounded by quotes
       > ![image](https://user-images.githubusercontent.com/4258818/233691655-80cac42f-84a4-4c90-9d4f-4c69dcb2fdc7.png)
   2. Copy & paste the **JAR file** (typically named "PokeRandoZX.jar") from the Randomizer folder into the `quickload` folder
   3. Copy & paste the **GBA ROM file** you want to use for creating a randomized game, and place it into the `quickload` folder
