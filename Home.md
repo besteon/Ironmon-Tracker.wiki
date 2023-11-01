@@ -6,7 +6,7 @@ This wiki documents various features and options available with the Ironmon-Trac
 - [Installation Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Installation-Guide)
 - [Quickstart User's Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Quickstart-Guide)
 - [Streamer Setup Tips](https://github.com/besteon/Ironmon-Tracker/wiki/Streamer-Setup-Tips)
-- [Quick-load a new ROM](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM)
+- [New Runs Setup](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup)
 - [Tracker Settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings)
 
 ## Additional Information
