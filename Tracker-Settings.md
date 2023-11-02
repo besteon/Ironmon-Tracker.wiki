@@ -11,7 +11,7 @@ As of Tracker v7.5.2, the settings screen contains the following menus:
 | [Setup](#tracker-setup) | Configuration options for the main Tracker screen, such as Pokémon icon sets |
 | [Extras](#tracker-extras) | Toggles for Tracker extras, such as the [Animated Pokémon popouts](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#animated-pokemon-pop-out)<br />Extra features such as viewing randomizer logs and the [Time Machine](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List#time-machine) |
 | [Gameplay](#gameplay-options) | Toggle options for gameplay-related features of the Tracker |
-| Quickload | Setup options for the [Tracker Quickload](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM) feature|
+| New Runs | Setup options for the Tracker's [New Runs feature](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup)|
 | [Theme](#theme-library) | Configuration options for customizing your Tracker's color themes |
 | [Data](#manage-tracked-data) | Allows you to manually manage the game data tracked while you play |
 | Stats | Displays various fun stats about your runs! |
