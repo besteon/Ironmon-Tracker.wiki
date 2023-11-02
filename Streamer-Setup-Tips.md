@@ -17,7 +17,7 @@ To separate the screens:
 3. Now you have two separate sources that you can resize and move around to suit your layout!
 
 ## Automatic Attempts Counter
-The Tracker includes an "attempts counter" that is incremented automatically when you [Quickload](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM) a new game ROM. The counter is a simple way to track how many games, or attempts, you go through.
+The Tracker includes an "attempts counter" that is incremented automatically when you load a [New Run](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup). The counter is a simple way to track how many games, or attempts, you go through.
 
 If this number is ever out of sync or looks wrong for any reason, you can edit it by clicking on the number. A dialog prompt will open asking for a new attempts number.
    > ![image](https://user-images.githubusercontent.com/4258818/201850592-1d508174-4221-4449-a540-aeff03da91a9.png)
