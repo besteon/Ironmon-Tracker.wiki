@@ -92,9 +92,9 @@ While we're not too familiar with using Parallels or how to set things up there,
       - If you are using **Bizhawk**, click the Gear icon near the top of the Ironmon Tracker screen to edit [tracker settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings) and customize your Tracker's theme
          > ![SettingsGear](https://user-images.githubusercontent.com/106463662/227987938-c9e42a52-f33d-436a-a989-ce36536d136f.png)
       - If you are using **mGBA**, click on the different screens that appear on the left sidebar to see available options. You can turn an option ON or OFF by typing a command into the bottom of the script window. For example: `OPTION "2"` will toggle the option labeled with #2 to ON/OFF.
-   3. If you want to use the [quickload feature](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM) to load up the next seed, then be sure to set this up under Tracker Setup -> Quick-load
-      - When you ask the Tracker to Quickload, it loads up a new game ROM based on your chosen Quickload mode
-      - Quickload activates when you press `A + B + START` all at once on your controller
+   3. If you want to use the [New Runs feature](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup) to load up the next seed, then be sure to set this up under Tracker Setup -> New Runs
+      - When you activate the Tracker's New Runs feature, it automatically creates a new randomized ROM or loads the next one from a batch you provide
+      - Load a New Run by pressing and holding `A + B + START` all at once on your controller
 
 ## Step 4: Start Playing!
    1. Now that you've got everything setup, you're ready to start playing and enjoy using the Tracker
