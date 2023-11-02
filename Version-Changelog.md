@@ -1,4 +1,14 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.3.8 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.3.8)
+- Fixed an issue where Game Over screen would appear at random times while playing Emerald, Ruby, or Sapphire
+- Early pivot route info ("Walking Seen 2/5")  now shows outside of battle too
+- Base EXP yield info now shown on the info page when clicking on the Pokémon icon. If you're currently in battle with that Pokémon, it will be the true EXP yield amount instead, based on the level of the Pokémon you're battling and shown in green
+- Renamed "Quickload" to "New Runs", to help clarify the feature always loads a new game ROM and not an old ROM from a previous playthrough
+- Fixed an issue where Pokémon names became fully capitalized if "Show nicknames" was enabled but no nickname was set
+- Fixed an issue where the Update Screen would incorrectly notify of a new update when none was available
+- Fixed move summaries for several multi-hit moves that were incorrectly stating the move made contact
+- Coverage Calculator now automatically includes Hidden Power's type if it's set by the player
+- Further internal data cleanup (Pokémon, Trainers, Battle stuff, etc) and optimization
 ### Version 8.3.6 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.3.6)
 - You can now click on the "Heals in bag" on the Tracker to [see all of the items in your item bag](https://user-images.githubusercontent.com/4258818/272361505-4cc15595-f93a-475d-83ca-d6f5cc2d9e4b.png)
 - Added option to show Pokémon nicknames on Tracker; look under Settings > Setup
