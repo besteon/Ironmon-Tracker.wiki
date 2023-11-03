@@ -34,7 +34,9 @@ The first mode "**Use premade ROMs**" requires that you create multiple ROMs bef
 Click on the Gear icon on the Tracker screen to access the settings navigation menu. Click the `New Runs` menu option to be taken to the New Runs Setup screen.
    > ![SettingsGear](https://user-images.githubusercontent.com/106463662/227988315-89447994-38cb-41e7-bf9d-f58220555371.png)
 
-![image](https://user-images.githubusercontent.com/4258818/186506615-bfa9da6a-deaf-46b1-83e5-0667995b610e.png)
+![image](https://github.com/besteon/Ironmon-Tracker/assets/4258818/3c4a7611-428b-4597-a62c-4e6a61a8bf9f) ![image](https://github.com/besteon/Ironmon-Tracker/assets/4258818/b05a365e-a8de-4f68-8843-d02cf25f7d82)
+
+
 
 ### Bizhawk Mode 1: Use premade ROMs
 
