@@ -1,4 +1,7 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.3.9 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.3.9)
+- Fixed an issue with the Coverage Calculator incorrectly counting single-typed Pokémon as dual-type.
+- Fixed an issue where the step counter could get stuck at 0 steps at the beginning of a new game.
 ### Version 8.3.8 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.3.8)
 - Fixed an issue where Game Over screen would appear at random times while playing Emerald, Ruby, or Sapphire
 - Early pivot route info ("Walking Seen 2/5")  now shows outside of battle too
