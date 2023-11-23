@@ -51,6 +51,8 @@ Finally, it's time to connect the Tracker to Streamerbot.
    - If clicking the Connect button still shows a red "X" and "Offline", then the Connection Folder still needs to be "Set".
    - If the status stays yellow "Online: Waiting for connection...", then the Connection Folder is set to the wrong folder, or the Streamerbot application is not currently open and running (try restarting it).
 
+> Note: By default, the Tracker will automatically try and connect each time it starts up. You can disable this by unchecking the "Auto-connect on startup" option. If you do, however, then the Tracker will not connect when you load a new game through the [New Runs](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup) Tracker feature.
+
 ![image](https://github.com/besteon/Ironmon-Tracker/assets/4258818/822b849b-bcea-4091-8a94-0ec20c7d4d01)
 
 # Manage Events
@@ -85,7 +87,11 @@ Reward events are optional to use; add as few or as many as you link. In order t
 
 ## Game Triggers
 
-... WORK IN PROGRESS ...
+Unlike chat commands or stream rewards, game events are triggered from the Pokémon game itself. At the moment, there aren't any game events available by default.
+
+They can, however, be added through custom Tracker extensions. See the [Integrating with Tracker Extensions](#integrating-with-tracker-extensions) section below.
+
+![image](https://github.com/besteon/Ironmon-Tracker/assets/4258818/078585d8-684e-48dd-952a-204b3c67bc72)
 
 # Developer Section
 
@@ -93,7 +99,19 @@ The Stream Connect feature offers a handful of developer options for those knowl
 
 ## Integrating with Tracker Extensions
 
-... WORK IN PROGRESS ...
+Custom Tracker extensions can add new Stream Connect events to enhance your stream viewers experience.
+
+To add a new event, add code to your extension's `startup` function:
+- For chat commands or stream rewards, use `EventHandler.addNewEvent(event)`
+- For game triggers, use `EventHandler.addNewGameEvent(eventKey, fulfillFunc, name)`
+
+You'll also want to remove this event when the extension is disabled. To do so, simply add this code to your extensions `unload` function: `EventHandler.removeEvent(eventKey)`
+
+Command and Reward events will trigger automatically when a stream viewer uses them. For Game events, the Tracker extension will need to trigger these itself, based on whatever conditions you decide on. To trigger game events, use: `EventHandler.triggerEvent(eventKey, input)`
+
+For more information on these Tracker code functions, check out the [code documentation on Github](https://github.com/besteon/Ironmon-Tracker/tree/main/ironmon_tracker/network/EventHandler.lua#L62-L125).
+
+Example Tracker Extension: [Download Link](#)
 
 ## Connection Folder Override
 By default, the Streamerbot application folder contains a "data" folder which is used to share data between Streamerbot and the Tracker. If you want to use a different folder located elsewhere on your computer, you can create an Action in Streamerbot to override this.
