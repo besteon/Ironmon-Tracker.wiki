@@ -38,6 +38,7 @@ Open Bizhawk, your Pokémon game, and the Ironmon Tracker.
    - To import in Streamerbot, click the "Import" button at the top of the Streamerbot application. Paste the code string in the top-most box. Then click Import / OK.
    - **Be sure to restart Streamerbot after importing.** This is required each time you import code from the Tracker.
 3. Next to the Connection Folder, click the "Set" button. Then locate the "data" folder found inside your Streamerbot folder. Click on any JSON file in that folder and hit OK.
+   - Example: `\Documents\Streamer.bot-x64-0.1.19\data\`
 
 ![image](https://github.com/besteon/Ironmon-Tracker/assets/4258818/6c55c0c2-1723-48f9-82c3-ccc952d74db8)
 
@@ -53,16 +54,34 @@ Finally, it's time to connect the Tracker to Streamerbot.
 ![image](https://github.com/besteon/Ironmon-Tracker/assets/4258818/822b849b-bcea-4091-8a94-0ec20c7d4d01)
 
 # Manage Events
+The Tracker uses "events" to send information back to Twitch chat and change what's shown on the Tracker itself. Any external source (e.g. Streamerbot) or internal source (e.g. custom Tracker extensions) can trigger an event on the Tracker.
 
-... WORK IN PROGRESS ...
+**Example Events:**
+- Someone on your stream uses a channel point redeem to pick the left starter ball in the lab.
+- Someone enters the chat command `!ability` to see info about you lead Pokémon's ability, displayed as text in chat.
+- Someone enters the chat command `!heals` to see all of the healing items in your bag, displayed as text in chat.
 
 ## Commands
+This screen shows all available chat commands commands that your stream viewers can use to communicate with the Tracker. The command description is on top (e.g. "Ability Info") while the command itself is below it (e.g. "!ability")
 
-... WORK IN PROGRESS ...
+- You can **enable/disable** any individual command by clicking the checkbox on the left. Disabled commands won't be processed by the Tracker, and no response will be given if anyone tries to use it.
+- You can **rename** any command if you want, but it's recommended to leave them as default. Renaming can be helpful if you have other chatbots with similar command names.
+   - Note: commands must start with the character `!`, followed by any alpha-numeric combination; no spaces. 
+- Click the "**Role Permissions**" to change who is allowed to use your commands. By default, everyone can use them, however for larger streams you may find restricting commands to only a certain sub-group of chat viewers is ideal.
+
+![image](https://github.com/besteon/Ironmon-Tracker/assets/4258818/1582768b-41a9-451e-bebc-bd879160687f)
 
 ## Rewards
+This screen shows all available channel point redeems that your stream viewers can use to interact with the Tracker. The reward description and function is on top (e.g. "Change Tracker Theme"), and the Twitch reward it's linked up to on your channel will be shown below it.
 
-... WORK IN PROGRESS ...
+Reward events are optional to use; add as few or as many as you link. In order to use these Rewards events, you'll first need to link them to your Twitch Channel Rewards. In this way, when a stream viewer redeems a reward, the Tracker will detect that event and perform the associated action or change.
+
+- **To link a reward, click the "Add" button next to the reward event you want to use**. Then select your Twitch channel point redeem to link it to. If you don't have one yet you want to use, simply create one through Twitch dashboard or Streamerbot "Channel Point Rewards"
+   > Note: It's recommended to create or move your existing Twitch rewards to Streamerbot if you want automatically fulfill/cancel redeems for you.
+- You can **enable/disable** any individual reward by clicking the checkbox on the left. Disabling a reward on the Tracker won't disable it on your Twitch rewards list, so you may want to disable it there too. 
+- You can also change the "**Options**" for each individual reward, such as sending a message if the reward was successfully completed or allowing the Tracker/Streamerbot to fulfill or cancel the Twitch redemption for you.
+
+![image](https://github.com/besteon/Ironmon-Tracker/assets/4258818/6ad6a105-ae28-4b5c-8cc4-3c1dab54bcbd)
 
 ## Game Triggers
 
@@ -70,7 +89,7 @@ Finally, it's time to connect the Tracker to Streamerbot.
 
 # Developer Section
 
-... WORK IN PROGRESS ...
+The Stream Connect feature offers a handful of developer options for those knowledgeable with Tracker Code or who are more familiar with Streamerbot. Read more about them below.
 
 ## Integrating with Tracker Extensions
 
