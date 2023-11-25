@@ -123,7 +123,7 @@ Command and Reward events will trigger automatically when a stream viewer uses t
 For more information on these Tracker code functions, check out the [code documentation on Github](https://github.com/besteon/Ironmon-Tracker/tree/main/ironmon_tracker/network/EventHandler.lua#L62-L125).
 
 ### Example Tracker Extension
-My Custom In-Game Events: `CustomStreamEvents.lua` [(Download Link)](#)
+My Custom In-Game Events: `CustomStreamEvents.lua` [(Download Link)](https://github.com/besteon/Ironmon-Tracker/tree/main/ironmon_tracker/Debug/CustomStreamEvents.lua)
 
 ## Connection Folder Override
 **Note:** This override is completely optional. You don't need to use it unless you want to change which folder the Tracker & Streamerbot use to communicate with each other.
