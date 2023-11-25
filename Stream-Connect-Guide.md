@@ -80,14 +80,14 @@ This screen shows all available chat commands commands that your stream viewers 
 - You can **enable/disable** any individual command by clicking the checkbox on the left. Disabled commands won't be processed by the Tracker, and no response will be given if anyone tries to use it.
 - You can **rename** any command if you want, but it's recommended to leave them as default. Renaming can be helpful if you have other chatbots with similar command names.
    - **Note:** A command must start with the character `!`, followed by any alpha-numeric combination; no spaces. 
-- Click the "**Role Permissions**" to change who is allowed to use your commands. By default, everyone can use them, however for larger streams you may find restricting commands to only a certain sub-group of chat viewers is ideal.
+- Click the "**Role Permissions**" button to change who is allowed to use your commands. By default, everyone can use them, however for larger streams you may find restricting commands to only a certain sub-group of chat viewers is ideal.
 
 ![Commands](https://github.com/besteon/Ironmon-Tracker/assets/4258818/2ce680e6-caec-40a0-9b6e-5679b550713d)
 
 ## Rewards
 This screen shows all available channel point redeems that your stream viewers can use to interact with the Tracker. The reward description and function is on top (e.g. "Change Tracker Theme"), and the Twitch reward it's linked up to on your channel will be shown below it.
 
-Reward events are optional to use; add as few or as many as you link. In order to use these Rewards events, you'll first need to link them to your Twitch Channel Rewards. In this way, when a stream viewer redeems a reward, the Tracker will detect that event and perform the associated action or change.
+Reward events are optional to use; add as few or as many as you like. In order to use these Rewards events, you'll first need to link them to your Twitch Channel Rewards. In this way, when a stream viewer redeems a reward, the Tracker will detect that event and perform the associated action or change.
 
 - **To link a reward, click the "Add" button next to the reward event you want to use**. Then select your Twitch channel point redeem to link it to. If you don't have one yet you want to use, simply create one through Twitch dashboard or Streamerbot "Channel Point Rewards"
    - **Note:** It's recommended to create or move your existing Twitch rewards to Streamerbot if you want automatically fulfill/cancel redeems for you.
