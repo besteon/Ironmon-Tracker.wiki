@@ -85,20 +85,20 @@ This screen shows all available chat commands commands that your stream viewers 
 ![Commands](https://github.com/besteon/Ironmon-Tracker/assets/4258818/2ce680e6-caec-40a0-9b6e-5679b550713d)
 
 ## Rewards
-This screen shows all available channel point redeems that your stream viewers can use to interact with the Tracker. The reward description and function is on top (e.g. "Change Tracker Theme"), and the Twitch reward it's linked up to on your channel will be shown below it.
+This screen shows all available channel point redeems that your stream viewers can use to interact with the Tracker. The reward description and function is on top (e.g. "Change Tracker Theme"), and the Twitch channel redeem it's linked up to on your channel will be shown below it.
 
 Reward events are optional to use; add as few or as many as you like. In order to use these Rewards events, you'll first need to link them to your Twitch Channel Rewards. In this way, when a stream viewer redeems a reward, the Tracker will detect that event and perform the associated action or change.
 
 - **To link a reward, click the "Add" button next to the reward event you want to use**. Then select your Twitch channel point redeem to link it to. If you don't have one yet you want to use, simply create one through Twitch dashboard or Streamerbot "Channel Point Rewards"
    - **Note:** It's recommended to create or move your existing Twitch rewards to Streamerbot if you want automatically fulfill/cancel redeems for you.
 - You can **enable/disable** any individual reward by clicking the checkbox on the left. Disabling a reward on the Tracker won't disable it on your Twitch rewards list, so you may want to disable it there too. 
-- You can also change the "**Options**" for each individual reward, such as sending a message if the reward was successfully completed or allowing the Tracker/Streamerbot to fulfill or cancel the Twitch redemption for you.
+- You can also change the "**Options**" for each individual reward, such as sending a message if the reward was successfully completed or allowing Streamerbot to fulfill or cancel the Twitch redemption for you.
 
 ![Rewards](https://github.com/besteon/Ironmon-Tracker/assets/4258818/e0c103ab-76f4-41d5-aca4-62d44e8f5ea8)
 
 ## Game Triggers
 
-Unlike chat commands or stream rewards, game events are triggered from the Pokémon game itself. At the moment, there aren't any game events available by default.
+Unlike chat commands or channel rewards, game events are triggered from the Pokémon game itself. At the moment, there aren't any game events available by default.
 
 They can, however, be added through custom Tracker extensions. See the [Integrating with Tracker Extensions](#integrating-with-tracker-extensions) section below.
 
