@@ -1,4 +1,10 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.4.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.4.0)
+- New [Stream Connect](https://github.com/besteon/Ironmon-Tracker/wiki/Stream-Connect-Guide) feature!
+   - You can now connect your Tracker to your Twitch stream, allowing viewers to use chat commands to get info from the Tracker.
+   - Click the "Help" button on the Stream Connect screen to learn more about setting this up.
+- Added a fun sparkle effect when you encounter a shiny Pokémon
+- Added a safety check to prevent custom extensions from crashing the Tracker on startup
 ### Version 8.3.9 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.3.9)
 - Fixed an issue with the Coverage Calculator incorrectly counting single-typed Pokémon as dual-type.
 - Fixed an issue where the step counter could get stuck at 0 steps at the beginning of a new game.
