@@ -21,28 +21,41 @@ With Stream Connect, you and your stream viewers can use:
 For now, the only supported network connection mode is through Text.
 
 ## Install Streamerbot
-1. **Download:** If you haven't already, download the Streamerbot application on your computer. [Download link](https://streamer.bot/downloads)
-   - When you do, **avoid putting Streamerbot in a folder that syncs to the cloud, such as OneDrive or Dropbox.**
-   - The Text mode makes frequent updates to text files on your computer; if you have them syncing to the cloud this can 1) prevent the network from working and 2) use a lot of data on your internet connection.
-   - If you can't avoid putting it on a cloud-sync folder, you can [define an override](#connection-folder-override) for the Tracker to use instead.
-2. **Extract:** After you download and extract the zip file, you can open the Streamerbot application, `Streamer.bot.exe`, from the extracted folder. Take note of the other folders nearby, we'll come back to these later.
-3. **Login:** Connect your Twitch account to Streamerbot by logging in. Click the "Platforms" tab near the top, then "Twitch", then "Accounts". If you have a bot account, connect that too. Learn more about setting up a [secondary bot account here](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=en_US#AdditionalAccounts).
+1. **Download:** 
+   1. If you haven't already, download the Streamerbot application on your computer. [Download link](https://streamer.bot/downloads)
+   2. When you do, **avoid putting Streamerbot in a folder that syncs to the cloud, such as OneDrive or Dropbox.**
+   3. The Text mode makes frequent updates to text files on your computer; if you have them syncing to the cloud this can 1) prevent the network from working and 2) use a lot of data on your internet connection.
+   4. If you can't avoid putting it on a cloud-sync folder, you can [define an override](#connection-folder-override) for the Tracker to use instead.
+2. **Extract:**
+   1. After you download and extract the zip file, you can open the Streamerbot application, `Streamer.bot.exe`, from the extracted folder.
+   2. Take note of the other folders nearby, we'll come back to these later.
+3. **Login:**
+   1. Connect your Twitch account to Streamerbot by logging in through the application.
+   2. Click the "Platforms" tab near the top, then "Twitch", then "Accounts".
+   3. If you have a bot account, connect that too. Learn more about setting up a [secondary bot account here](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=en_US#AdditionalAccounts).
 
 ![Streamerbot-Accounts](https://github.com/besteon/Ironmon-Tracker/assets/4258818/2094deb1-e8c9-4b7e-bf89-7ec68eb90ebc)
 
 ## Setup Stream Connect on Streamerbot
-1. **Status Screen:** On Bizhawk with your Tracker open, click the Tracker settings gear icon -> Streaming -> Stream Connect.
-2. **Import Code:** Under the Status tab, click "Get Streamerbot Code", then import the code string using Streamerbot's Import button.
-   - To import in Streamerbot, click the "Import" button at the top of the Streamerbot application. Paste the code string in the top-most box. Then click Import / OK.
-   - **Be sure to restart Streamerbot after importing.** This is required each time you import code from the Tracker.
-3. **Link-up Connection Folder:** Next to the Connection Folder, click the "Set" button. Then locate the "data" folder found inside your Streamerbot folder. Click on any JSON file in that folder and hit OK.
-   - Example: `\Documents\Streamer.bot-x64-0.1.19\data\`
+1. **Open Stream Connect:**
+   1. On Bizhawk with your Tracker open, click the Tracker settings gear icon -> Streaming -> Stream Connect.
+2. **Import Code:**
+   1. Under the Status tab, click "Get Streamerbot Code" and copy the entire code string that appears.
+   2. Then on Streamerbot, near the top of the application, click the big "Import" button.
+   3. Paste the code string into the top-most box. Then click Import / OK.
+   4. **Be sure to restart Streamerbot after importing.** This is required each time you import code from the Tracker.
+3. **Link-up Connection Folder:**
+   1. Next to the Connection Folder, click the "Set" button. Then locate the "data" folder found inside your Streamerbot folder.
+   2. Click on any JSON file in that folder and hit OK.
+   3. Example: `\Documents\Streamer.bot-x64-0.1.19\data\`
 
 ![Stream-Connect-Overlay](https://github.com/besteon/Ironmon-Tracker/assets/4258818/da31a3b8-c9fb-4cc7-9f05-39885d649b52)
 
 ## Connect the Tracker
-1. **Status Screen:** Go to the Stream Connect screen overlay: Tracker settings -> Streaming -> Stream Connect.
-2. **Connect:** Under the Status tab, click the "Connect" button near the top.
+1. **Open Stream Connect:**
+   1. Go to the Stream Connect screen overlay: Tracker settings -> Streaming -> Stream Connect.
+2. **Connect:**
+   1. Under the Status tab, click the "Connect" button near the top.
 3. **Finished!**
 
 If done correctly, the Tracker should establish a connection after a few seconds.
