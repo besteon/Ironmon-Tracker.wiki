@@ -45,9 +45,10 @@ For now, the only supported network connection mode is through Text.
    3. Paste the code string into the top-most box. Then click Import / OK.
    4. **Be sure to restart Streamerbot after importing.** This is required each time you import code from the Tracker.
 3. **Link-up Connection Folder:**
-   1. Next to the Connection Folder, click the "Set" button. Then locate the "data" folder found inside your Streamerbot folder.
-   2. Click on any JSON file in that folder and hit OK.
-   3. Example: `\Documents\Streamer.bot-x64-0.1.19\data\`
+   1. Back on the Tracker, next to the "Connection Folder" section, click the "Set" button.
+   2. Then locate the "data" folder found inside your Streamerbot folder.
+   3. Click on any `.json` file in that folder and hit OK.
+   4. Example: `\Documents\Streamer.bot-x64-0.1.19\data\`
 
 ![Stream-Connect-Overlay](https://i.imgur.com/ulJ9FsA.png)
 
