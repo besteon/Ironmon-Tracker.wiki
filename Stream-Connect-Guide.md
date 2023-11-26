@@ -53,11 +53,7 @@ For now, the only supported network connection mode is through Text.
 ![Stream-Connect-Overlay](https://i.imgur.com/ulJ9FsA.png)
 
 ## Connect the Tracker
-1. **Open Stream Connect:**
-   1. Go to the Stream Connect screen overlay: Tracker settings -> Streaming -> Stream Connect.
-2. **Connect:**
-   1. Under the Status tab, click the "Connect" button near the top.
-3. **Finished!**
+Finally, on the Stream Connect's Status tab, click the "Connect" button near the top.
 
 If done correctly, the Tracker should establish a connection after a few seconds.
    - If clicking the Connect button still shows a red "X" and "Offline", then the Connection Folder still needs to be "Set".
