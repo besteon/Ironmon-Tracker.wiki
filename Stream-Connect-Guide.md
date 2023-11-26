@@ -34,7 +34,7 @@ For now, the only supported network connection mode is through Text.
    2. Click the "Platforms" tab near the top, then "Twitch", then "Accounts".
    3. If you have a bot account, connect that too. Learn more about setting up a [secondary bot account here](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=en_US#AdditionalAccounts).
 
-![Streamerbot-Accounts](https://github.com/besteon/Ironmon-Tracker/assets/4258818/2094deb1-e8c9-4b7e-bf89-7ec68eb90ebc)
+![Streamerbot-Accounts](https://i.imgur.com/IE1u36S.png)
 
 ## Setup Stream Connect on Streamerbot
 1. **Open Stream Connect:**
@@ -49,7 +49,7 @@ For now, the only supported network connection mode is through Text.
    2. Click on any JSON file in that folder and hit OK.
    3. Example: `\Documents\Streamer.bot-x64-0.1.19\data\`
 
-![Stream-Connect-Overlay](https://github.com/besteon/Ironmon-Tracker/assets/4258818/da31a3b8-c9fb-4cc7-9f05-39885d649b52)
+![Stream-Connect-Overlay](https://i.imgur.com/ulJ9FsA.png)
 
 ## Connect the Tracker
 1. **Open Stream Connect:**
@@ -64,7 +64,7 @@ If done correctly, the Tracker should establish a connection after a few seconds
 
 **Note:** By default, the Tracker will automatically try and connect each time it starts up. You can disable this by unchecking the "Auto-connect on startup" option. If you do, however, then the Tracker will not connect when you load a new game through the [New Runs](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup) Tracker feature.
 
-![Steam-Connected](https://github.com/besteon/Ironmon-Tracker/assets/4258818/5e9dc2bf-e71c-4e11-a9e2-4da9817716c1)
+![Steam-Connected](https://i.imgur.com/EXqOSyL.png)
 
 # Manage Events
 The Tracker uses "events" to send information back to Twitch chat and change what's shown on the Tracker itself. Any external source (e.g. Streamerbot) or internal source (e.g. custom Tracker extensions) can trigger an event on the Tracker.
@@ -82,7 +82,7 @@ This screen shows all available chat commands commands that your stream viewers 
    - **Note:** A command must start with the character `!`, followed by any alpha-numeric combination; no spaces. 
 - Click the "**Role Permissions**" button to change who is allowed to use your commands. By default, everyone can use them, however for larger streams you may find restricting commands to only a certain sub-group of chat viewers is ideal.
 
-![Commands](https://github.com/besteon/Ironmon-Tracker/assets/4258818/2ce680e6-caec-40a0-9b6e-5679b550713d)
+![Commands](https://i.imgur.com/Uwp5Uyi.png)
 
 ## Rewards
 This screen shows all available channel point redeems that your stream viewers can use to interact with the Tracker. The reward description and function is on top (e.g. "Change Tracker Theme"), and the Twitch channel redeem it's linked up to on your channel will be shown below it.
@@ -94,7 +94,7 @@ Reward events are optional to use; add as few or as many as you like. In order t
 - You can **enable/disable** any individual reward by clicking the checkbox on the left. Disabling a reward on the Tracker won't disable it on your Twitch rewards list, so you may want to disable it there too. 
 - You can also change the "**Options**" for each individual reward, such as sending a message if the reward was successfully completed or allowing Streamerbot to fulfill or cancel the Twitch redemption for you.
 
-![Rewards](https://github.com/besteon/Ironmon-Tracker/assets/4258818/e0c103ab-76f4-41d5-aca4-62d44e8f5ea8)
+![Rewards](https://i.imgur.com/fsPHEjB.png)
 
 ## Game Triggers
 
@@ -102,7 +102,7 @@ Unlike chat commands or channel rewards, game events are triggered from the Pok√
 
 They can, however, be added through custom Tracker extensions. See the [Integrating with Tracker Extensions](#integrating-with-tracker-extensions) section below.
 
-![Game](https://github.com/besteon/Ironmon-Tracker/assets/4258818/c77f806f-d02a-45b3-9cdc-b7d5c6cb9853)
+![Game](https://i.imgur.com/kZfGaud.png)
 
 # Developer Section
 
@@ -132,7 +132,7 @@ By default, the Streamerbot application folder contains a "data" folder which is
 
 This will create a new Action for you with a trigger and a sub-action. Double-click the sub-action to change the override value, replacing "NONE" with the full folder path to the folder you wish to use.
 
-![Subactions](https://github.com/besteon/Ironmon-Tracker/assets/4258818/1ade7edd-0952-4aed-9859-34e20287aace)
+![Subactions](https://i.imgur.com/fttXKw0.png)
 
 ### Import the below code into Streamerbot:
 
