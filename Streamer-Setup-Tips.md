@@ -3,6 +3,7 @@
 2. [Automatic Attempts Counter](#automatic-attempts-counter)
 3. [Customize the New Game screen](#customize-the-new-game-screen)
 4. [Animated Pokemon Pop-out](#animated-pokemon-pop-out)
+5. [Connect Tracker to Twitch](#connect-tracker-to-twitch)
 
 ## Separating the Screens
 If you've been watching other Ironmon streamers, you've most likely seen that they have the tracker screen separated from the game in their stream layout. It isn't possible to separate these natively on the Bizhawk window, however you can separate them in OBS or similar for your layout.
@@ -48,3 +49,13 @@ This feature add-on allows the Tracker display the lead Pokémon in your party a
 > Note: the transparent window only works on Bizhawk, the mGBA implementation instead makes a GIF file in the tracker folder that you can set as an image source
 >
 > ![image](https://user-images.githubusercontent.com/4258818/184241184-77186359-247e-422c-ace3-3cd4bf905bf5.png)
+
+## Connect Tracker to Twitch
+Stream Connect is a feature of the Ironmon Tracker that allows the Tracker to communicate with external programs, such as Streamerbot. It does so using a custom built network framework.
+
+With Stream Connect, you and your stream viewers can use:
+- **Chat Commands**: Twitch viewers can use chat commands to get data from the Tracker
+- **Channel Point Redeems**: Twitch viewers can redeem rewards on your channel for fun Tracker effects
+- **In-Game Events**: Build custom Streamerbot triggers using a Tracker extension to respond to in-game changes, like defeating a Gym Leader
+
+Read more about this feature here: [Stream Connect Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Stream-Connect-Guide)
