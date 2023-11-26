@@ -24,7 +24,7 @@ You will need:
 To setup the New Runs feature, you'll first need to decide what mode or method that Tracker will use to load the New Run. There are two different ways use it, each requiring it's own setup. You can only have one of these two modes active at any given time, but you can always swap to using the other mode later if you want.
 
 - Mode #1: **Use premade ROMs**
-- Mode #2: **Generate a ROM each time**
+- Mode #2: **Generate a ROM each time** _(Recommended)_
 
 The first mode "**Use premade ROMs**" requires that you create multiple ROMs beforehand, while the second mode "**Generate a ROM each time**" requires you provide the Tracker with three files in order to create the ROMs for you.
 
