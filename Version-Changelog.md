@@ -1,5 +1,5 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
-### Version 8.4.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.4.0)
+### Version 8.4.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.4.1)
 - New [Stream Connect](https://github.com/besteon/Ironmon-Tracker/wiki/Stream-Connect-Guide) feature!
    - You can now connect your Tracker to your Twitch stream, allowing viewers to use chat commands to get info from the Tracker.
    - Click the "Help" button on the Stream Connect screen to learn more about setting this up.
