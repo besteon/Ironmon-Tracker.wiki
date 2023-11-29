@@ -34,13 +34,15 @@
 
 Sometimes people have issues where the tracker fails to load files correctly (either failing to load entirely or causing huge lag on the emulator) or is unable to write files such as the `RandomizerErrorLog.txt`
 
-This is often caused by one of two things:
-- Permission issues with the folder the tracker is in, notably:
-   - OneDrive (or similar cloud storage)
-   - Desktop
+This is often caused by one of the following:
+- The tracker still being in a ZIP file (you need to extract it first)
+- The tracker being stored in a folder where permission issues block the tracker from accessing its files, for example:
+   - In a OneDrive (or similar cloud storage) folder
+     - Note that your "Desktop" or "Documents" folders might actually be OneDrive folders
    - Directly on the system drive (the C drive)
-   - Program Files
-- Special/non-english characters being present in any of the folders the tracker is in, e.g. `C:\Users\user\Pokémon\...`
+   - In Program Files
+- Special/non-english characters being present in any of the folders the tracker is in
+   - e.g. `C:\Users\user\Pokémon\Ironmon Tracker` won't work because of the `é` in `Pokémon`
 
 If you have any issues like this, move the tracker folder to another folder if yours is currently in one of the mentioned troublesome locations and/or remove any special characters in any folders containing the tracker folder
 
