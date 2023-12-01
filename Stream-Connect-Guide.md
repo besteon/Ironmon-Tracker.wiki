@@ -122,6 +122,11 @@ For more information on these Tracker code functions, check out the [code docume
 ### Example Tracker Extension
 My Custom In-Game Events: `CustomStreamEvents.lua` [(Download Link)](https://github.com/besteon/Ironmon-Tracker/tree/main/ironmon_tracker/Debug/CustomStreamEvents.lua)
 
+### Example Streamerbot Trigger
+After adding a Tracker Game event, you'll want to add an Action & Trigger on Streamerbot to receive that event notification. These Tracker events will update a global variable on Streamerbot. The variable name is something you choose when writing the Game event. In this way, you're link the Tracker to Streamerbot through global variable updates. When an update occurs, you can perform any Sub-Action you want through Streamerbot, such as playing a sound effect.
+
+![StreamerbotTrigger](https://i.imgur.com/UNXH4v4.png)
+
 ## Connection Folder Override
 **Note:** This override is completely optional. You don't need to use it unless you want to change which folder the Tracker & Streamerbot use to communicate with each other.
 
