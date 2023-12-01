@@ -109,6 +109,25 @@ The Stream Connect feature offers a handful of developer options for those knowl
 
 Custom Tracker extensions can add new Stream Connect events to enhance your stream viewers experience.
 
+### How it works
+```mermaid
+flowchart LR
+    subgraph Tracker
+        direction TB
+        t1[Extension Code] --> t2[Trigger Game Event]
+        t2 --> t3[Send Global Variable]
+    end
+    subgraph Streamerbot
+        direction TB
+        s1[Global Var Updated] --> s2[Trigger Action]
+    end
+    g1[Pokémon Game] --> Tracker
+    Tracker --> Streamerbot
+```
+
+Write Tracker extension code to watch for conditions to occur in the Pokémon game being played. When they do, trigger your custom Game event to send information to Streamerbot; info is sent/received through Global Variables.
+
+### Code Usage
 To add a new event, add code to your extension's `startup` function:
 - For chat commands or stream rewards, use `EventHandler.addNewEvent(event)`
 - For game triggers, use `EventHandler.addNewGameEvent(eventKey, fulfillFunc, name)`
