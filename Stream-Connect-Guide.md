@@ -115,17 +115,17 @@ flowchart LR
     subgraph Tracker
         direction TB
         t1[Extension Code] --> t2[Trigger Game Event]
-        t2 --> t3[Send Global Variable]
+        t2 --> t3[[Send Global Variable]]
     end
     subgraph Streamerbot
         direction TB
-        s1[Global Var Updated] --> s2[Trigger Action]
+        s1[[Global Variable Updated]] --> s2[Trigger Action]
     end
     g1[Pokémon Game] --> Tracker
     Tracker --> Streamerbot
 ```
 
-Write Tracker extension code to watch for conditions to occur in the Pokémon game being played. When they do, trigger your custom Game event to send information to Streamerbot; info is sent/received through Global Variables.
+Write Tracker extension code to watch for conditions to occur in the game. When they do, trigger your custom Game event to send information to Streamerbot; info is sent/received through Global Variables.
 
 ### Code Usage
 To add a new event, add code to your extension's `startup` function:
@@ -142,7 +142,7 @@ For more information on these Tracker code functions, check out the [code docume
 My Custom In-Game Events: `CustomStreamEvents.lua` [(Download Link)](https://github.com/besteon/Ironmon-Tracker/blob/dev/ironmon_tracker/Debug/CustomStreamEvents.lua)
 
 ### Example Streamerbot Trigger
-After adding a Tracker Game event, you'll want to add an Action & Trigger on Streamerbot to receive that event notification. These Tracker events will update a global variable on Streamerbot. The variable name is something you choose when writing the Game event. In this way, you're link the Tracker to Streamerbot through global variable updates. When an update occurs, you can perform any Sub-Action you want through Streamerbot, such as playing a sound effect.
+The Tracker sends information to Streamerbot by updating Global Variables on Streamerbot. To watch for this change, add a new Action and a Trigger for "Global Variable Updated" with the criteria being the name of the Global Variable to watch for. Then add any Sub-Actions you want, which will perform Streamerbot tasks such as playing a sound effect or changing your stream overlay.
 
 ![StreamerbotTrigger](https://i.imgur.com/UNXH4v4.png)
 
