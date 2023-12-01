@@ -139,7 +139,7 @@ Command and Reward events will trigger automatically when a stream viewer uses t
 For more information on these Tracker code functions, check out the [code documentation on Github](https://github.com/besteon/Ironmon-Tracker/tree/main/ironmon_tracker/network/EventHandler.lua#L62-L125).
 
 ### Example Tracker Extension
-My Custom In-Game Events: `CustomStreamEvents.lua` [(Download Link)](https://github.com/besteon/Ironmon-Tracker/tree/main/ironmon_tracker/Debug/CustomStreamEvents.lua)
+My Custom In-Game Events: `CustomStreamEvents.lua` [(Download Link)](https://github.com/besteon/Ironmon-Tracker/blob/dev/ironmon_tracker/Debug/CustomStreamEvents.lua)
 
 ### Example Streamerbot Trigger
 After adding a Tracker Game event, you'll want to add an Action & Trigger on Streamerbot to receive that event notification. These Tracker events will update a global variable on Streamerbot. The variable name is something you choose when writing the Game event. In this way, you're link the Tracker to Streamerbot through global variable updates. When an update occurs, you can perform any Sub-Action you want through Streamerbot, such as playing a sound effect.
