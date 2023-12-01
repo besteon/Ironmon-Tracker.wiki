@@ -119,7 +119,7 @@ flowchart LR
     end
     subgraph Streamerbot
         direction TB
-        s1[[Global Variable Updated]] --> s2[Do Action(s)]
+        s1[[Global Variable Updated]] --> s2[Do Actions]
     end
     g1[Pokémon Game] --> Tracker
     Tracker --> Streamerbot
