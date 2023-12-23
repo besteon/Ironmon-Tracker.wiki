@@ -1,4 +1,11 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.4.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.4.2)
+- After defeating a trainer, the Tracker will now show how many trainers are left to defeat in the current area.
+- New bottom-box Carousel options available in Settings > Setup, such as adjusting the rotation speed.
+- The Pokémon's gender can now be displayed on the Tracker screen. Option is under Settings > Extras.
+- [Stream Connect] Fixed command input always being set to lowercase. If you use Streamerbot, please re-import code from Tracker's Stream Connect page (v1.0.5).
+- [Stream Connect] Added a !favorites command to display your favorite starters.
+- Fixed a bug with old data appearing when using Retry Battle.
 ### Version 8.4.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.4.1)
 - New [Stream Connect](https://github.com/besteon/Ironmon-Tracker/wiki/Stream-Connect-Guide) feature!
    - You can now connect your Tracker to your Twitch stream, allowing viewers to use chat commands to get info from the Tracker.
