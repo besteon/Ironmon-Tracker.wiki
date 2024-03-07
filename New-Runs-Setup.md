@@ -15,13 +15,19 @@ The Ironmon Tracker offers a feature to allow you to quickly load a new game ROM
 To trigger a New Run, press the `A + B + Start` buttons all-at-once on your controller. These use the same buttons you mapped in the Bizhawk emulator under Bizhawk -> Config -> Controllers or in mGBA under the Tracker Setup screen on the left sidebar.
 
 ```mermaid
+---
+title: "How it works:"
+---
 flowchart LR
-    g1["Randomized Pokémon Game"]
+    g1["Pokémon Game
+(Non-Randomized)"]
     g2(["`Button Combo:
 **A + B + START**`"])
-    g3["`**NEW** Randomized Pokémon Game`"]
+    g3["`**NEW** Randomized 
+    Pokémon Game`"]
     g1 --> g2
     g2 --> g3
+    g3 --> g2
 ```
 
 ## Requirements
