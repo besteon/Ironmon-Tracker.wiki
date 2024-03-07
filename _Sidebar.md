@@ -10,6 +10,8 @@
 
 [Tracker Settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings)
 
+[Stream Connect Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Stream-Connect-Guide)
+
 ## Additional Information
 
 [Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
