@@ -8,6 +8,7 @@ This wiki documents various features and options available with the Ironmon-Trac
 - [Streamer Setup Tips](https://github.com/besteon/Ironmon-Tracker/wiki/Streamer-Setup-Tips)
 - [New Runs Setup](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup)
 - [Tracker Settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings)
+- [Stream Connect Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Stream-Connect-Guide)
 
 ## Additional Information
 - [Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
