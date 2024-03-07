@@ -48,16 +48,16 @@ The first mode "**Use premade ROMs**" requires that you create multiple ROMs bef
 
 ## ROM Creation: Bizhawk (Recommended)
 
-Click on the Gear icon on the Tracker screen to access the settings navigation menu. Click the `New Runs` menu option to be taken to the New Runs Setup screen.
-   > ![SettingsGear](https://user-images.githubusercontent.com/106463662/227988315-89447994-38cb-41e7-bf9d-f58220555371.png)
-
-![image](https://github.com/besteon/Ironmon-Tracker/assets/4258818/3c4a7611-428b-4597-a62c-4e6a61a8bf9f) ![image](https://github.com/besteon/Ironmon-Tracker/assets/4258818/b05a365e-a8de-4f68-8843-d02cf25f7d82)
-
 With this mode you can have the Tracker generate a new randomized ROM for you each time you use the New Run button combo. This mode uses your Randomizer ZX program through the command line to generate a randomized ROM, so you don't need to keep the program open on the side. It takes approximately 2-4 seconds to create a ROM, depending on your computer's hardware.
 
 When used, it will overwrite the current existing generated seed (if it exists) with the new one, backing up the previous seed in the tracker folder.
 
 > Note: Do **NOT** press the New Run button combo if you intend to **continue** a run with a save file. The button combo always creates a **new** seed, it doesn't load your last played game. If you do this by accident, it can cause [this issue](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting#i-loaded-a-save-to-continue-my-run-and-my-pok%C3%A9mons-statsability-are-different).
+
+Click on the Gear icon on the Tracker screen to access the settings navigation menu. Click the `New Runs` menu option to be taken to the New Runs Setup screen.
+   > ![SettingsGear](https://user-images.githubusercontent.com/106463662/227988315-89447994-38cb-41e7-bf9d-f58220555371.png)
+
+![image](https://github.com/besteon/Ironmon-Tracker/assets/4258818/3c4a7611-428b-4597-a62c-4e6a61a8bf9f) ![image](https://github.com/besteon/Ironmon-Tracker/assets/4258818/b05a365e-a8de-4f68-8843-d02cf25f7d82)
 
 **Setup:**
    1. First select the checkbox for "Generate ROM each time". Next you'll supply each of the three required files
