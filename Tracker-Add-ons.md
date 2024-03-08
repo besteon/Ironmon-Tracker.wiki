@@ -78,6 +78,7 @@ The following extensions have been verified by the Tracker project team.
 | [Calc Atk Dmg Calculator](https://github.com/UTDZac/CalcAtk-IronmonExtension/releases/latest) | UTDZac | 1.1 | Estimate an enemy Pokémon's attacking stat using a reverse damage formula calculation. | [README](https://github.com/UTDZac/CalcAtk-IronmonExtension/blob/main/README.md) |
 | [Sprite Is Me](https://github.com/UTDZac/SpriteIsMe-IronmonExtension/releases/latest) | UTDZac | 1.3 | You become the Pokémon! | [README](https://github.com/UTDZac/SpriteIsMe-IronmonExtension/blob/main/README.md) |
 | [Death Quotes](https://github.com/UTDZac/DeathQuotes-IronmonExtension/releases/latest) | UTDZac | 1.1 | Let's you change the death quotes that appear on the Game Over screen. | [README](https://github.com/UTDZac/DeathQuotes-IronmonExtension/blob/main/README.md) |
+| [Faster Battle Intro](https://github.com/mdmurphy2/Ironmon-fastforward/releases/latest) | Subwild | 1.2 | This simple extension fast forwards the battle animation. | [README](https://github.com/mdmurphy2/Ironmon-fastforward/blob/main/README.md) |
 
 ### Install and Setup
 1. Download any of the [User-Created Extensions](#user-created-extensions) above or create your own using the `CodeExtensionTemplate.lua.txt` example
