@@ -82,7 +82,7 @@ The following extensions have been verified by the Tracker project team.
 | [Smacker Tracker](https://github.com/WaffleSmacker/SmackerTracker-IronmonExtension/releases/latest) | WaffleSmacker | 1.0 | Keep data from all your Ironmon seeds and view them in a dashboard. | [README](https://github.com/WaffleSmacker/SmackerTracker-IronmonExtension/blob/main/README.md) |
 
 ### Install and Setup
-1. Download any of the [User-Created Extensions](#user-created-extensions) above or create your own using the `CodeExtensionTemplate.lua.txt` example
+1. Download any of the [User-Created Extensions](#user-created-extensions) above or create your own using the [`CodeExtensionTemplate.lua.txt`](https://github.com/besteon/Ironmon-Tracker/blob/main/extensions/CodeExtensionTemplate.lua.txt) example
 2. Extract the downloaded zip file, using a program such as 7-zip or Windows -> Extract All
 3. Move the contents of the extracted folder to the `extensions` folder found in your main Tracker folder
    > ![image](https://user-images.githubusercontent.com/4258818/217638749-918254cf-3871-471b-bc52-4b514a5e049c.png)
