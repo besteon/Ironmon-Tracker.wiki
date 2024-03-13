@@ -8,7 +8,7 @@
    - ["Can't have lua running in two host threads at a time!"](#cant-have-lua-running-in-two-host-threads-at-a-time)
    - ["My old in-game save is showing on newly generated seeds"](#my-old-in-game-save-is-showing-on-newly-generated-seeds)
    - ["I loaded a save to continue my run and my Pokémon's stats/ability are different"](#i-loaded-a-save-to-continue-my-run-and-my-pokémons-statsability-are-different)
-- **Quick-Load randomization errors**
+- **New Runs randomization errors**
    - ["Invalid maximum heap size: -Xmx4608M"](#invalid-maximum-heap-size--xmx4608m)
    - ["java.lang.UnsupportedOperationException: Cannot read settings from a newer version of the randomizer."](#javalangunsupportedoperationexception-cannot-read-settings-from-a-newer-version-of-the-randomizer)
 
@@ -70,7 +70,8 @@ If you have any issues like this, move the tracker folder to another folder if y
 ### "Can't have lua running in two host threads at a time!"
 
 **Cause:**
-- Having the "Autoload Last Slot" toggle turned on in `File -> Load State` when quick-loading seeds with savestates.
+- Having the "Autoload Last Slot" toggle turned on in `File -> Load State` when using the New Runs feature and loading seeds that have savestates.
+- This toggle option interrupts the tracker's New Runs process.
 
 **Fix:**
 - Disable the "Autoload Last Slot" toggle.
@@ -91,18 +92,18 @@ If you have any issues like this, move the tracker folder to another folder if y
 
 **Cause:**
 - This usually happens when you load a save/savestate on a different ROM (or different random seed) than the save/savestate was initially made on. The pokémon carries through in the save/savestate, but the pokémon's data in the ROM is now different than before.
-   - This often happens if you mistakenly use the tracker's quick-load to try and "reload" a run to continue.
+   - This often happens if you mistakenly use the tracker's New Runs feature to try and "reload" a run to continue.
 
 **Fix:**
 - The only proper fix is to load the original ROM that the save/savestate was made on, if it still exists.
 - You can see the last ROMs you had open in `File -> Recent ROM`(Bizhawk) / `File -> Recent` (mGBA). This list is ordered from most recent at the top.
-- If you're using the tracker to [generate new seeds](https://github.com/besteon/Ironmon-Tracker/wiki/Quick-load-a-new-ROM#bizhawk-mode-2-generate-rom-each-time):
-   - **Don't** press the quick-load combo unless you mean to start a **new** run. The tracker overwrites the current seed with the newly generated one.
-   - A backup of the old seed *does* get made in the tracker folder. Usually named something like `Kaizo_PreviousAttempt.gba`. Try loading this ROM and your save and see if it's your original run.
+- If you're using the tracker to [generate new seeds](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup#ROM-Creation-Bizhawk-Recommended):
+   - **Don't** press the New Runs button combo unless you mean to start a **new** run. The tracker overwrites the current seed with the newly generated one.
+   - A backup of the old seed *does* get made in the tracker folder. Usually named something like `FRLG_Kaizo_PreviousAttempt.gba`. Try loading this ROM and your save and see if it's your original run. You can also rename this file to the current `FRLG_Kaizo_AutoRandomized.gba` (or whatever it is for you) to make it match the save/savestate for loading.
 
 ---
 
-## Quick-Load randomization errors
+## New Run randomization errors
 > Meanings of common errors shown in the `RandomizerErrorLog.txt` file
 
 ### "Invalid maximum heap size: -Xmx4608M"
@@ -125,5 +126,5 @@ If you have any issues like this, move the tracker folder to another folder if y
 **Fix 2:**
 - Open your own randomizer version. Load up your ROM and the right randomization settings using e.g. a settings string from the Ironmon Discord.
 - Click on "Save Settings" to save a `.rnqs` settings file.
-- Select your new `.rnqs` file for the settings file option in the tracker quick-load settings.
+- Select your new `.rnqs` file for the settings file option in the tracker's New Runs settings.
 
