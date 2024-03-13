@@ -41,6 +41,7 @@ This is often caused by one of the following:
      - Note that your "Desktop" or "Documents" folders might actually be OneDrive folders
    - Directly on the system drive (the C drive)
    - In Program Files
+   - In a folder you created directly on the C drive / in your Users folder / etc (where Windows assigns strict permissions by default)
 - Special/non-english characters being present in any of the folders the tracker is in
    - e.g. `C:\Users\user\Pokémon\Ironmon Tracker` won't work because of the `é` in `Pokémon`
 
@@ -91,15 +92,25 @@ If you have any issues like this, move the tracker folder to another folder if y
 ### "I loaded a save to continue my run and my Pokémon's stats/ability are different"
 
 **Cause:**
-- This usually happens when you load a save/savestate on a different ROM (or different random seed) than the save/savestate was initially made on. The pokémon carries through in the save/savestate, but the pokémon's data in the ROM is now different than before.
+- This usually happens when you load a save/savestate on a different ROM (or different random seed) than the one you created the save/savestate on. The pokémon carries through in the save/savestate, but the pokémon's data in the ROM is now different than before.
    - This often happens if you mistakenly use the tracker's New Runs feature to try and "reload" a run to continue.
 
 **Fix:**
 - The only proper fix is to load the original ROM that the save/savestate was made on, if it still exists.
-- You can see the last ROMs you had open in `File -> Recent ROM`(Bizhawk) / `File -> Recent` (mGBA). This list is ordered from most recent at the top.
+   - If the save/savestate does not appear for you then you have not loaded the correct ROM.
+   - If the stats change drastically on levelling up then it is also not the correct ROM.
 - If you're using the tracker to [generate new seeds](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup#ROM-Creation-Bizhawk-Recommended):
-   - **Don't** press the New Runs button combo unless you mean to start a **new** run. The tracker overwrites the current seed with the newly generated one.
-   - A backup of the old seed *does* get made in the tracker folder. Usually named something like `FRLG_Kaizo_PreviousAttempt.gba`. Try loading this ROM and your save and see if it's your original run. You can also rename this file to the current `FRLG_Kaizo_AutoRandomized.gba` (or whatever it is for you) to make it match the save/savestate for loading.
+   - Note the name of the ROM that the tracker creates for you. It's based on the settings file you choose so will be named something like `FRLG_Kaizo_AutoRandomized.gba`. If you're on bizhawk you'll see the ROM name in the window title (with underscores replaced by spaces):
+      > ![image](https://github.com/besteon/Ironmon-Tracker/assets/106463662/2180be85-7034-49c1-8690-aa2a7505b5b6)
+
+      > If you're on mGBA then it won't show the ROM name by default. You *can* toggle a setting to show the ROM name in the window title however the window title will not update for tracker-generated ROMs due to [this bug](https://github.com/mgba-emu/mgba/issues/2760).
+   - **DO NOT** press the New Runs button combo unless you mean to start a **new** run. The tracker overwrites the current seed with the newly generated one.
+   - Instead use `File -> Open ROM` (Bizhawk) / `File -> Load ROM` (mGBA) and navigate to your tracker folder to find your `AutoRandomized` ROM.
+   - Alternatively you can load it through `File -> Recent ROM` (Bizhawk) / `File -> Recent` (mGBA), as it should be at/near the top of the list.
+- If you accidentally pressed the New Runs combo and overwrote your `AutoRandomized` ROM:
+   - A backup of the previous ROM *does* get made in the tracker folder. Usually it'll be named something like `FRLG_Kaizo_PreviousAttempt.gba`.
+   - Try loading this ROM and your save and see if it's your original run (verify by levelling up and seeing if the stat changes make sense).
+   - You can also rename this file to the current `FRLG_Kaizo_AutoRandomized.gba` (or whatever it is for you) to make it match the save/savestate for loading.
 
 ---
 
