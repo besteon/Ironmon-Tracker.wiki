@@ -1,4 +1,10 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.4.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.4.3)
+- Added wild encounter tracking for Safari Zone
+- Added a help notification for a common with folder paths that include accented characters (such as 'é')
+- Added support for additional config options in `Settings.ini` for Steam Deck (i.e. "Java Path")
+- Fixed a rare issue where starting a new game didn't display the Pokémon on the Tracker until the first battle begun
+- Several internal code changes to accommodate future extension development
 ### Version 8.4.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.4.2)
 - After defeating a trainer, the Tracker will now show how many trainers are left to defeat in the current area.
 - New bottom-box Carousel options available in Settings > Setup, such as adjusting the rotation speed.
