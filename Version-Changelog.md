@@ -1,4 +1,10 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.5.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.5.0)
+- You can now see the held items of each Pokémon on a Trainer's team in the Log Viewer
+- Added [Super Kaizo](https://github.com/PyroMikeGit/SuperKaizoIronMON) randomizer settings file for Fire Red, Leaf Green, and Emerald
+- Updated Stream Connect's `!route` command to accept encounter type as a parameter, such as `!route super rod` to see everything you've caught with the Super Rod
+- Several internal code updates to accommodate extension developers
+- [Linux] Fixed an issue where the Crash Recovery screen would incorrectly appear when a new seed was created
 ### Version 8.4.4 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.4.4)
 - Added Randomizer settings file for new [Super Kaizo ruleset](https://github.com/PyroMikeGit/SuperKaizoIronMON)
 ### Version 8.4.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.4.3)
