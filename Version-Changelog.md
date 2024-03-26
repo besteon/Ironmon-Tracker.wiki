@@ -1,6 +1,6 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
 ### Version 8.4.4 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.4.4)
-- Added Randomizer settings file for new [Super Kaizo ruleset](https://pastebin.com/cfYFCRGT)
+- Added Randomizer settings file for new [Super Kaizo ruleset](https://github.com/PyroMikeGit/SuperKaizoIronMON)
 ### Version 8.4.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.4.3)
 - Added wild encounter tracking for Safari Zone areas
 - Added a help notification for a common issue with folder paths that include accented characters (such as 'é')
