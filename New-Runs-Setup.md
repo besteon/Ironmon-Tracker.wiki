@@ -68,8 +68,8 @@ Click on the Gear icon on the Tracker screen to access the settings navigation m
       - Alternatively, you can make your own Randomizer Settings file and choose that
 
 **Usage Notes:**
-- If you use the preloaded Settings files (`.rnqs`) that come with the Tracker, then you must use a matching Randomizer ZX version (`.jar` file)
-   - The preloaded Settings files were created with version 4.5.1 of the Randomizer ZX program
+- If you use the preloaded Settings files (`.rnqs`) that come with the Tracker, then you must use a matching Randomizer ZX version or higher (`.jar` file)
+   - The preloaded Settings files were created with version 4.5.1 of the Randomizer ZX program. So use 4.5.1 or higher, such as 4.6.0
 - If you notice [old save data](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting#my-old-in-game-save-is-showing-on-newly-generated-seeds) from a previous game keeps appearing, you can clear it out by pressing the following button combo on the opening screen before starting a game: `SELECT + UP + B`
 - If you get randomization errors when trying to use this quick-load mode, refer to our [FAQs](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting#quick-load-randomization-errors) to see if your error is listed with a solution.
 
