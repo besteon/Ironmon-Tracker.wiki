@@ -27,7 +27,7 @@ This feature add-on allows the Tracker display the lead Pokémon in your party a
    - **Bizhawk:** Toggle the "Animated Pokemon Popout" setting in the [Tracker Setup](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#tracker-setup) menu, which you can access by clicking the Gear icon near the top of the Ironmon Tracker. 
       - If this option is highlighted in red (or your theme's "Negative Text" color), then the Tracker doesn't detect the `pokemonAnimated` folder. In this case carefully go through the previous steps again and make sure this folder is in the right place, extracted out of the zip file, and that you've reloaded the Tracker script.
          > ![image](https://user-images.githubusercontent.com/106463662/189154810-01140883-5f14-4f46-9f17-291d6cb179de.png)
-   - **mGBA:** Toggle the option by entering the command `OPTION "7"` into the scripting console. You can check if the setting is enabled under the `GENERAL SETUP` sidebar menu.
+   - **mGBA:** Toggle the option by entering the command `OPTION "9"` into the scripting console. The option number may have changed, so double-check. You can check if the setting is enabled under the `GENERAL SETUP` sidebar menu.
       > ![image](https://user-images.githubusercontent.com/106463662/209174345-c25bd60f-d26c-4794-b24b-9293c50a5a0d.png)
 
 6. Finally, check out the Usage Notes below for adding the animated pokemon to your stream layout.
