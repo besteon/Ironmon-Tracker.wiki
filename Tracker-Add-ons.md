@@ -68,6 +68,8 @@ The following extensions have been verified by the Tracker project team.
 
 | Extension | Author | Version | Description | Usage Instructions |
 | :---: | :---: | :---: | :---: | :---: |
+| [Emerald & FireRed Nat. Dex](https://github.com/CyanSMP64/NatDexExtension/releases/latest) | CyanSMP64 | 1.1.0 | The original ROM hack designed for the IronMON challenge with a total of 1209 different Pokémon. | [Wiki](https://github.com/CyanSMP64/NatDexExtension/wiki) |
+| [Smacker Tracker](https://github.com/WaffleSmacker/SmackerTracker-IronmonExtension/releases/latest) | WaffleSmacker | 1.1 | Keep data from all your Ironmon seeds and view them in a dashboard. | [README](https://github.com/WaffleSmacker/SmackerTracker-IronmonExtension/blob/main/README.md) |
 | [Auto Pokémon Themes](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/releases/latest) | Fellshadow | 1.2 | Automatically load unique custom themes for each of your lead Pokémon. | [README](https://github.com/Fellshadow/Ironmon-Tracker-AutoPokemonThemes/blob/main/README.md) |
 | [Pokémon Stadium Brows](https://github.com/jtigues/BrowsTrackerAddOn/releases/latest) | ninjafriend | 1.2 | Puts eyebrows on all the Pokémon while on the Tracker Screen. | [README](https://github.com/jtigues/BrowsTrackerAddOn) |
 | [Walking Pixel Pokémon](https://github.com/UTDZac/IronmonTracker-WalkingPixelPokemon/releases/latest) | eiphzor | 2.0 | Replaces the [Animated Pokémon Pop-out](#animated-pokemon-pop-out) sprites with walking pixel variants from HGSS. | [README](https://github.com/UTDZac/IronmonTracker-WalkingPixelPokemon/blob/main/README.md) |
@@ -79,7 +81,6 @@ The following extensions have been verified by the Tracker project team.
 | [Sprite Is Me](https://github.com/UTDZac/SpriteIsMe-IronmonExtension/releases/latest) | UTDZac | 1.4 | You become the Pokémon! | [README](https://github.com/UTDZac/SpriteIsMe-IronmonExtension/blob/main/README.md) |
 | [Death Quotes](https://github.com/UTDZac/DeathQuotes-IronmonExtension/releases/latest) | UTDZac | 1.1 | Let's you change the death quotes that appear on the Game Over screen. | [README](https://github.com/UTDZac/DeathQuotes-IronmonExtension/blob/main/README.md) |
 | [Faster Battle Intro](https://github.com/mdmurphy2/Ironmon-fastforward/releases/latest) | Subwild | 1.2 | This simple extension fast forwards the battle animation. | [README](https://github.com/mdmurphy2/Ironmon-fastforward/blob/main/README.md) |
-| [Smacker Tracker](https://github.com/WaffleSmacker/SmackerTracker-IronmonExtension/releases/latest) | WaffleSmacker | 1.0 | Keep data from all your Ironmon seeds and view them in a dashboard. | [README](https://github.com/WaffleSmacker/SmackerTracker-IronmonExtension/blob/main/README.md) |
 
 ### Install and Setup
 1. Download any of the [User-Created Extensions](#user-created-extensions) above or create your own using the [`CodeExtensionTemplate.lua.txt`](https://github.com/besteon/Ironmon-Tracker/blob/main/extensions/CodeExtensionTemplate.lua.txt) example
