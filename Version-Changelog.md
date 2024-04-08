@@ -1,4 +1,10 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.5.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.5.1)
+- Added an option to Ball Pick Reward in Stream Connect to change the language for "Left", "Middle", and "Right"
+- Fixed a compatibility issue when using Open Book Play Mode with the Nat. Dex extension
+- [mGBA] Added an Extensions screen for installing and enabling new extensions
+- [mGBA] Fixed an issue with the HELP command not working as intended
+- [mGBA] Fixed an issue with [Animated Pokémon Pop-out](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#animated-pokemon-pop-out) not working at all on Mac
 ### Version 8.5.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.5.0)
 - You can now see the held items of each Pokémon on a Trainer's team in the Log Viewer
 - Added [Super Kaizo](https://github.com/PyroMikeGit/SuperKaizoIronMON) randomizer settings file for Fire Red, Leaf Green, and Emerald
