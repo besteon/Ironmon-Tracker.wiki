@@ -1,4 +1,12 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.5.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.5.2)
+- Add Stream Connect support for Youtube (update your [Streamerbot's Import Code](https://github.com/besteon/Ironmon-Tracker/wiki/Stream-Connect-Guide#setup-stream-connect-on-streamerbot) if you wish to use this)
+- When looking at a Pokémon in the Log Viewer, you can now see its unlearnable Gym TMs
+- You can now click the empty Ability of a Pokémon to set a note about it's ability
+- Removed the coloring of stat numbers based on a Pokémon's nature, for easier mobile viewing experience
+   - This is now a setting in Theme options you can turn on/off
+- Fixed incorrect Vermilion City Super Rod fishing encounter data (FireRed/LeafGreen)
+- Fixed NW and SW Safari zones encounters show in the Log Viewer (Ruby/Sapphire/Emerald)
 ### Version 8.5.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.5.1)
 - Added an option to Ball Pick Reward in Stream Connect to change the language for "Left", "Middle", and "Right"
 - Fixed a compatibility issue when using Open Book Play Mode with the Nat. Dex extension
