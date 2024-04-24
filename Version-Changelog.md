@@ -1,4 +1,13 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.5.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.5.3)
+- Added support for playing with champred's patch that changes all moves to use the Physical/Special split
+   - View the online release notes for a patch download link: [Download v1](https://github.com/champred/pokeemerald/releases/tag/split-v1)
+- OHKO move accuracy is now automatically calculated and shown
+- Unlearnable Gym TMs in the Log Viewer are now more subtle. You can disable these from the Log Viewer options tab.
+- [Ruby/Sapphire/Emerald] An icon showing that your Pokémon has PokéRus now displays on the Tracker screen
+- Added a 1 second cooldown when using the New Run feature, to prevent it from occurring twice in a row
+- Fixed an issue where the Tracker could not detect a battle had ended when playing on a French FireRed ROM
+- Fixed some typos and cleaned up several buttons and texts for popup windows
 ### Version 8.5.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.5.2)
 - Add Stream Connect support for Youtube (update your [Streamerbot's Import Code](https://github.com/besteon/Ironmon-Tracker/wiki/Stream-Connect-Guide#setup-stream-connect-on-streamerbot) if you wish to use this)
 - When looking at a Pokémon in the Log Viewer, you can now see its unlearnable Gym TMs
