@@ -13,8 +13,8 @@
 Stream Connect is a feature of the Ironmon Tracker that allows the Tracker to communicate with external programs, such as Streamerbot. It does so using a custom built network framework.
 
 With Stream Connect, you and your stream viewers can use:
-- **Chat Commands**: Twitch viewers can use chat commands to get data from the Tracker
-- **Channel Point Redeems**: Twitch viewers can redeem rewards on your channel for fun Tracker effects
+- **Chat Commands**: Viewers can use chat commands to get data from the Tracker
+- **Channel Point Redeems**: Viewers can redeem rewards on your channel for fun Tracker effects
 - **In-Game Events**: Build custom Streamerbot triggers using a Tracker extension to respond to in-game changes, like defeating a Gym Leader
 
 # Install and Setup: Text Mode
@@ -30,9 +30,9 @@ For now, the only supported network connection mode is through Text.
    1. After you download and extract the zip file, you can open the Streamerbot application, `Streamer.bot.exe`, from the extracted folder.
    2. Take note of the other folders nearby, we'll come back to these later.
 3. **Login:**
-   1. Connect your Twitch account to Streamerbot by logging in through the application.
-   2. Click the "Platforms" tab near the top, then "Twitch", then "Accounts".
-   3. If you have a bot account, connect that too. Learn more about setting up a [secondary bot account here](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=en_US#AdditionalAccounts).
+   1. Connect your Twitch or Youtube account to Streamerbot by logging in through the application.
+   2. Click the "Platforms" tab near the top, then "Twitch" or "Youtube", then "Accounts".
+   3. If you have a Twitch bot account, connect that too. Learn more about setting up a [secondary bot account here](https://help.twitch.tv/s/article/creating-an-account-with-twitch?language=en_US#AdditionalAccounts).
 
 ![Streamerbot-Accounts](https://i.imgur.com/IE1u36S.png)
 
@@ -64,7 +64,7 @@ If done correctly, the Tracker should establish a connection after a few seconds
 ![Steam-Connected](https://i.imgur.com/EXqOSyL.png)
 
 # Manage Events
-The Tracker uses "events" to send information back to Twitch chat and change what's shown on the Tracker itself. Any external source (e.g. Streamerbot) or internal source (e.g. custom Tracker extensions) can trigger an event on the Tracker.
+The Tracker uses "events" to send information back to your stream's chat, as well as change what's shown on the Tracker itself. Any external source (e.g. Streamerbot) or internal source (e.g. custom Tracker extensions) can trigger an event on the Tracker.
 
 **Example Events:**
 - Someone on your stream uses a channel point redeem to pick the left starter ball in the lab.
@@ -82,6 +82,8 @@ This screen shows all available chat commands commands that your stream viewers 
 ![Commands](https://i.imgur.com/Uwp5Uyi.png)
 
 ## Rewards
+> NOTE: Rewards are only available on Twitch.
+
 This screen shows all available channel point redeems that your stream viewers can use to interact with the Tracker. The reward description and function is on top (e.g. "Change Tracker Theme"), and the Twitch channel redeem it's linked up to on your channel will be shown below it.
 
 Reward events are optional to use; add as few or as many as you like. In order to use these Rewards events, you'll first need to link them to your Twitch Channel Rewards. In this way, when a stream viewer redeems a reward, the Tracker will detect that event and perform the associated action or change.
