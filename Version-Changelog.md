@@ -1,4 +1,12 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.5.4 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.5.4)
+- While playing Open Book mode, clicking the magnifying glass button now takes you to the current route with trainers
+- Fixed Poliwhirl's evolution data in the Log Viewer; the Water stone and Level 37 evo targets were incorrectly swapped
+- [Stream Connect] Added a !ballqueue command to display the current status of the ball picker queue
+- Fixed the super rod encounter levels for Vermilion City
+- Fixed a few description typos for certain move summaries (thanks austinmilt)
+- Fixed an issue when clicking the bottom-box area of the Tracker while it was empty
+- Added developer support for configuration path overrides
 ### Version 8.5.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.5.3)
 - Added support for playing with champred's patch that changes all moves to use the Physical/Special split
    - View the online release notes for a patch download link: [Download v1](https://github.com/champred/pokeemerald/releases/tag/split-v1)
