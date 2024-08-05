@@ -30,6 +30,11 @@
 
 **Notes**: Click on the note icon in the bottom bar on the enemy Pokémon view to leave a note about the Pokémon you are facing!
 
+**Survival PokéCenter Heal Tracking**: Enable "Track PC Heals" under [Tracker Setup](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#tracker-setup) to track your remaining PC Heals for Survival Ironmon. The heart icon is a toggle to enable/disable auto-tracking, but you can always use the +/- buttons to manually adjust.
+> ![image](https://github.com/user-attachments/assets/dff9a718-6d4d-4bf9-bd35-e3ea1856d3ae) ![image](https://github.com/user-attachments/assets/6da86830-3491-4bdd-9e66-0fc27956ffb9)
+
+
+
 ---
 
 ## Pokémon, Move, and Route Info Look ups
