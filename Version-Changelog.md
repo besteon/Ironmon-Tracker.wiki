@@ -1,4 +1,10 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.6.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.6.0)
+- [Stream Connect] Added option for !ballqueue command to display the pick as a message in stream chat
+- [Extras > Option] New option to show an estimated catch rate for catching wilds with a Poké Ball
+- [Extras > Option] New option to change displayed "Heals %" to show a whole number: total the heal amount
+- [MGBA] Added several new commands: Revo, Coverage, Pivots, Dungeon, Progress, Heals, TMs, Search, SearchNotes
+- Fixed Hidden Power displaying incorrectly as a STAB move while viewing a log
 ### Version 8.5.4 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.5.4)
 - While playing Open Book mode, clicking the magnifying glass button now takes you to the current route with trainers
 - Fixed Poliwhirl's evolution data in the Log Viewer; the Water stone and Level 37 evo targets were incorrectly swapped
