@@ -94,7 +94,7 @@ If done correctly, the Tracker should establish a connection after a few seconds
 | log |  |  | **Log Randomizer Settings**: If the log has been opened, displays shareable randomizer settings from the log for current game. |
 | ballqueue |  |  | **Ball Queue**: Displays the size of the ball queue and the current pick, if any.  |
 | about |  |  | **About the Tracker**: Displays info about the Ironmon Tracker and game being played. |
-| help | ✔️ | command-name | **Command Help**: Displays a list of all commands, or help info for a specified "command". |
+| help | ✔️ | command | **Command Help**: Displays a list of all commands, or help info for a specified "command". |
 
 ## Command Options
 
