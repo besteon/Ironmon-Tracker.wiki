@@ -1,6 +1,8 @@
 # Stream Connect Guide
 - [What is Stream Connect?](#what-is-stream-connect)
 - [Install and Setup: Text Mode](#install-and-setup-text-mode)
+- [List of Commands](#list-of-commands)
+- [List of Rewards](#list-of-rewards)
 - [Manage Events](#manage-events)
    - [Commands](#commands)
    - [Rewards](#rewards)
@@ -62,6 +64,40 @@ If done correctly, the Tracker should establish a connection after a few seconds
 **Note:** By default, the Tracker will automatically try and connect each time it starts up. You can disable this by unchecking the "Auto-connect on startup" option. If you do, however, then the Tracker will not connect when you load a new game through the [New Runs](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup) Tracker feature.
 
 ![Steam-Connected](https://i.imgur.com/EXqOSyL.png)
+
+# List of Commands
+
+- ✔️: Commands that usually require a parameter to use (e.g. a Pokémon name or route name) will use contextual information if available (e.g. the 1st Pokémon on the team or the route the player is on)
+- ❌: Commands that require a parameter to use, as they need information that cannot be assumed contextually
+
+| Command | Contextual | Parameters | Description |
+| :---: | :---: | :---: | :---: |
+| pokemon | ✔️ | name | **Pokémon Info**: Displays useful game info for a Pokémon. |
+| bst | ✔️ | name | **Pokémon BST**: Displays the base stat total (BST) for a Pokémon. |
+| weak | ✔️ | name | **Pokémon Weaknesses**: Displays the weaknesses for a Pokémon. |
+| move | ✔️ | name | **Move Info**: Displays game info for a move. |
+| ability | ✔️ |name | **Ability Info**: Displays game info for a Pokémon's ability. |
+| route | ✔️ | name | **Route Info**: Displays trainer and wild encounter info for a route or area. |
+| dungeon | ✔️ | name | **Dungeon Info**: Displays info about which trainers have been defeated for an area. |
+| unfought |  | dungeon sevii | **Unfought Trainers**: Displays a summary of areas with trainers that have yet to be defeated. **Params**: "dungeon" will include partially completed dungeons, "sevii" will include trainers on Sevii Islands. |
+| pivots |  |  | **Pivots Seen**: Displays known early game wild encounters for an area. |
+| revo | ✔️ | name target-evo | **Pokémon Random Evolutions**: Displays randomized evolution possibilities for a Pokémon. **Params**: "target-evo" if more than one natural evo available (e.g. Eevee > Espeon). |
+| coverage | ✔️ | type-list fully evolved | **Move Coverage Effectiveness**: For a list of move types, checks all Pokémon matchups for effectiveness. **Params**: "fully evolved" will only check against Pokémon that cannot evolve. |
+| heals |  | hp pp status berries | **Heals in Bag**: Displays all healing items in the bag, or only those for a specified "category". **Params**: "hp" for HP healing items, "pp" for PP, "status" for status, "berries" for berry items. |
+| tms |  | gym hm # | **TM Lookup**: Displays all TMs in the bag, or only those for a specified "category" or "TM #". **Params**: "gym" displays only TMs from Gym leaders, "hm" for acquired HMs, "#" for a single TM number. |
+| search | ❌ | name | **Search Tracked Info**: Search tracked info for a Pokémon, move, or ability "name". |
+| searchnotes | ❌ | word(s) | **Search Notes on Pokémon**: Displays a list of Pokémon with any matching "word(s)". |
+| favorites |  |  | **Favorite Starters**: Displays the list of favorites used for picking a starter. |
+| theme | ✔️ | name | **Theme Export**: Displays the name and code string for a Tracker theme. **Params**: the "name" of a theme available in the Theme Library. |
+| gamestats |  |  | **Game Stats**: Displays fun stats for the current game. |
+| progress | | sevii | **Game Progress**: Displays fun progress percentages for the current game. **Params**: "sevii" will count trainers on Sevii Islands. |
+| log |  |  | **Log Randomizer Settings**: If the log has been opened, displays shareable randomizer settings from the log for current game. |
+| ballqueue |  |  | **Ball Queue**: Displays the size of the ball queue and the current pick, if any.  |
+| about |  |  | **About the Tracker**: Displays info about the Ironmon Tracker and game being played. |
+| help | ✔️ | command-name | **Command Help**: Displays a list of all commands, or help info for a specified "command". |
+
+
+# List of Rewards
 
 # Manage Events
 The Tracker uses "events" to send information back to your stream's chat, as well as change what's shown on the Tracker itself. Any external source (e.g. Streamerbot) or internal source (e.g. custom Tracker extensions) can trigger an event on the Tracker.
