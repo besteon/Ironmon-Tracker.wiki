@@ -96,8 +96,27 @@ If done correctly, the Tracker should establish a connection after a few seconds
 | about |  |  | **About the Tracker**: Displays info about the Ironmon Tracker and game being played. |
 | help | ✔️ | command-name | **Command Help**: Displays a list of all commands, or help info for a specified "command". |
 
+## Command Options
+
+- **Show Ball Queue info on startup**: When the Tracker starts up and at the start of each new game, this will display the current Ball Queue in chat.
 
 # List of Rewards
+
+| Reward | Options | Description |
+| :---: | :---: | :---: |
+| Pick Starter Ball (One Try) | left middle right random | Let's the viewer pick the lab starter ball. Works for only a single attempt against the lab rival. |
+| Pick Starter Ball (Until Out) | left middle right random | Let's the viewer pick the lab starter ball. Stays active until the player wins the lab rival battle. |
+| Change Starter Favorite: #1 | name | Let's the viewer change the Pokémon favorite in slot 1. |
+| Change Starter Favorite: #2 | name | Let's the viewer change the Pokémon favorite in slot 2. |
+| Change Starter Favorite: #3 | name | Let's the viewer change the Pokémon favorite in slot 3. |
+| Change Starter Favorite: # NAME | slot name | Let's the viewer change the Pokémon favorite in a specified slot "#". Must provide both |
+| Change Tracker Theme | name code | Changes the Tracker theme: supply a theme code or a name of an existing theme. |
+| Change Tracker Language | language | Changes the Tracker's language. Options are: English, French, German, Italian, Spanish |
+
+## Reward Options
+
+- **Send chat message if successful**: After the reward is completed in full, this will display an informative message in chat
+- **Auto-complete the redeem**: After the reward is completed in full, this will remove/complete it from the Twitch reward queue. (NOTE: This will only work for rewards created through Streamerbot.)
 
 # Manage Events
 The Tracker uses "events" to send information back to your stream's chat, as well as change what's shown on the Tracker itself. Any external source (e.g. Streamerbot) or internal source (e.g. custom Tracker extensions) can trigger an event on the Tracker.
