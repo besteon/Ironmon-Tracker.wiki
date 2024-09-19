@@ -1,4 +1,8 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.6.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.6.1)
+- Can now display your Pokémon's IVs & EVs in the log viewer after a game over
+- [Stream Connect] Added the command !unfought to list routes and dungeons with undefeated trainers
+- [MGBA] Add EXP yield to Pokemon info screen
 ### Version 8.6.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.6.0)
 - [Stream Connect] Added option for !ballqueue command to display the pick as a message in stream chat
 - [Extras > Option] New option to show an estimated catch rate for catching wilds with a Poké Ball
