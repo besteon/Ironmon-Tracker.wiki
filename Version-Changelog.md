@@ -1,4 +1,7 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.6.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.6.2)
+- Fixed a critical error that prevented the Tracker from self-updating in some cases
+- [MGBA] Added the UNFOUGHT() command included in the previous patch
 ### Version 8.6.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.6.1)
 - Can now display your Pokémon's IVs & EVs in the log viewer after a game over
 - [Stream Connect] Added the command !unfought to list routes and dungeons with undefeated trainers
