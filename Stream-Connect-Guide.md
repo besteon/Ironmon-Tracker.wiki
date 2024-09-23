@@ -98,6 +98,7 @@ If done correctly, the Tracker should establish a connection after a few seconds
 
 ## Command Options
 
+- **Role Permissions**: Use this to individually select which user are allowed to use the Tracker Commands based on their role(s). By default, all users ("Everyone") can use the commands. These settings apply to all commands; it's not currently possible to adjust role permissions on a per-command basis.
 - **Show Ball Queue info on startup**: When the Tracker starts up and at the start of each new game, this will display the current Ball Queue in chat.
 
 # List of Rewards
