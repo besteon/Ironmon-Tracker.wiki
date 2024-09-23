@@ -194,7 +194,7 @@ You'll also want to remove this event when the extension is disabled. To do so, 
 
 Command and Reward events will trigger automatically when a stream viewer uses them. For Game events, the Tracker extension will need to trigger these itself, based on whatever conditions you decide on. To trigger game events, use: `EventHandler.triggerEvent(eventKey, input)`
 
-For more information on these Tracker code functions, check out the [code documentation on Github](https://github.com/besteon/Ironmon-Tracker/tree/main/ironmon_tracker/network/EventHandler.lua#L56-L119).
+For more information on these Tracker code functions, check out the [code documentation on Github](https://github.com/besteon/Ironmon-Tracker/tree/main/ironmon_tracker/network/EventHandler.lua#L77-L129).
 
 ### Example Tracker Extension
 My Custom In-Game Events: `CustomStreamEvents.lua` [(Download Link)](https://github.com/besteon/Ironmon-Tracker/blob/dev/ironmon_tracker/Debug/CustomStreamEvents.lua)
