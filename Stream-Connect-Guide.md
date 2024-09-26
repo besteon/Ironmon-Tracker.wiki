@@ -207,8 +207,9 @@ The Tracker sends information to Streamerbot by updating Global Variables on Str
 ## Connection Folder Override
 **Note:** This override is completely optional. You don't need to use it unless you want to change which folder the Tracker & Streamerbot use to communicate with each other.
 
-
 By default, the Streamerbot application folder contains a "data" folder which is used to share data between Streamerbot and the Tracker. If you want to use a different folder located elsewhere on your computer, you can create an Action in Streamerbot to override this. The below import code will create a new Action for you with a trigger and a sub-action.
+
+**Note:** You may have this override action already, if so, you can skip the steps 1-2 below.
 
 ### Setup
 1. On Streamerbot, click the "Import" button near the top
