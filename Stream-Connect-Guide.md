@@ -55,11 +55,11 @@ For now, the only supported network connection mode is through Text.
 ![Stream-Connect-Overlay](https://i.imgur.com/ulJ9FsA.png)
 
 ## Connect the Tracker
-Finally, on the Stream Connect's Status tab, click the "Connect" button near the top.
+Finally, on the Stream Connect's Status tab, click the **"Connect"** button near the top.
 
 If done correctly, the Tracker should establish a connection after a few seconds.
-   - If clicking the Connect button still shows a red "X" and "Offline", then the Connection Folder still needs to be "Set".
-   - If the status stays yellow "Online: Waiting for connection...", then the Connection Folder is set to the wrong folder, or the Streamerbot application is not currently open and running (try restarting it).
+   - If clicking the Connect button still shows a red "X" and **"Offline"**, then the Connection Folder still needs to be "Set".
+   - If the status stays yellow **"Online: Waiting for connection..."**, then the Connection Folder is set to the wrong folder, or the Streamerbot application is not currently open and running (try restarting it).
 
 **Note:** By default, the Tracker will automatically try and connect each time it starts up. You can disable this by unchecking the "Auto-connect on startup" option. If you do, however, then the Tracker will not connect when you load a new game through the [New Runs](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup) Tracker feature.
 
