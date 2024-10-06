@@ -1,9 +1,10 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
 ### Version 8.7.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.7.0)
-- You can now press the 'R' button outside of battle to see a list of Trainers on the route, or to see early game / Safari Zone pivots. Try it out!!
+- You can now press the **R button** outside of battle to see a list of Trainers on the route, or to see early game / Safari Zone pivots. Try it out!!
+   - (Press **L+R** together to go back to the normal Tracker screen)
 - While battling a Trainer, click the battle balls icon to see their Trainer Card: displays their Pokémon levels, any IVs, AI Script, and more
 - New ["Edit Controls"](https://github.com/besteon/Ironmon-Tracker/pull/479) screen under Setup > Controls
-- On any screen with the left/right paging arrows, you can press 'L' or R' controller button to show previous/next page
+- On any screen with the left/right paging arrows, press the **L or R** controller button to show previous/next page
 - Hidden Power's actual typing and power is now shown for your Pokémon on the Log Viewer after a game over
 - Fixed an issue where the your Pokémon's Move History would log an incorrect move under rare circumstances
 - [Stream Connect] The !weak command now also lists the Pokémon's resistances
