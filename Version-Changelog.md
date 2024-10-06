@@ -6,7 +6,7 @@
 - New ["Edit Controls"](https://github.com/besteon/Ironmon-Tracker/pull/479) screen under Setup > Controls
 - On any screen with the left/right paging arrows, press the **L or R** controller button to show previous/next page
 - Hidden Power's actual typing and power is now shown for your Pokémon on the Log Viewer after a game over
-- Fixed an issue where your Pokémon's Move History would log an incorrect move under rare circumstances
+- Fixed an issue where a Pokémon's Move History would log an incorrect move under rare circumstances
 - [Stream Connect] The !weak command now also lists the Pokémon's resistances
 - [Stream Connect] The !pivots command now contextually displays highest-level Safari Zone encounters per area
 - [Stream Connect] The !ballqueue startup message now shows when you enter the lab instead of immediately
