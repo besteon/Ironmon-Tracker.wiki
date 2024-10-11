@@ -1,4 +1,14 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.7.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.7.2)
+- Fixed an issue where pressing the R button to mark a stat would incorrectly show a different screen
+- Fixed an issue with Nat Dex compatibility for the new LR Button Mode Tracker setting override
+- [FRLG] Fixed an issue where the Rival's true name was revealed instead of the name entered by the player
+- Added a way to unbind a Tracker Controller button
+- The Trainers on route info screen now shows all trainers for a given dungeon/area if more than one floor.
+- [Stream Connect] Can now use the parameter "nodoubles" with the !unfought command to exclude double battles
+- Several minor UI improvements and internal data fixes
+### Version 8.7.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.7.1)
+- Fix an issue where Tracker updater would say it failed, even though it succeeded, and wouldn't properly auto-restart
 ### Version 8.7.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.7.0)
 - You can now press the **R button** outside of battle to see a list of Trainers on the route, or to see early game / Safari Zone pivots. Try it out!!
    - (Press **L+R** together to go back to the normal Tracker screen)
