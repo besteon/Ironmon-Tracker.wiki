@@ -79,7 +79,7 @@ If done correctly, the Tracker should establish a connection after a few seconds
 | ability | ✔️ |name | **Ability Info**: Displays game info for a Pokémon's ability. |
 | route | ✔️ | name | **Route Info**: Displays trainer and wild encounter info for a route or area. |
 | dungeon | ✔️ | name | **Dungeon Info**: Displays info about which trainers have been defeated for an area. |
-| unfought |  | dungeon sevii | **Unfought Trainers**: Displays a list of areas ordered by lowest-level, undefeated trainers. **Params**: "dungeon" will check partially completed dungeons, "sevii" will check trainers on Sevii Islands. |
+| unfought |  | dungeon sevii | **Unfought Trainers**: Displays a list of areas ordered by lowest-level, undefeated trainers. **Params**: "dungeon" will check partially completed dungeons, "sevii" will check trainers on Sevii Islands, "nodoubles" will exclude double battles. |
 | pivots | ✔️ | safari | **Pivots Seen**: Displays known early game wild encounters for an area. **Params**: "safari" will show high-level encounters from Safari Zone areas (4 per area). |
 | revo | ✔️ | name target-evo | **Pokémon Random Evolutions**: Displays randomized evolution possibilities for a Pokémon. **Params**: "target-evo" if more than one natural evo available (e.g. Eevee > Espeon). |
 | coverage | ✔️ | type-list fully evolved | **Move Coverage Effectiveness**: For a list of move types, checks all Pokémon matchups for effectiveness. **Params**: "fully evolved" will only check against Pokémon that cannot evolve. |
