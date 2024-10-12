@@ -33,8 +33,9 @@ flowchart LR
 ## Requirements
 
 You will need:
-- Java 64-bit Offline - [Download](https://www.java.com/en/download/manual.jsp)
 - Randomizer ZX Program - [Download](https://github.com/Ajarmar/universal-pokemon-randomizer-zx/releases/latest)
+- Java 64-bit Offline - [Download](https://www.java.com/en/download/manual.jsp)
+   - After installing Java, restart your computer.
 
 ## Choose a mode to load a New Run
 To setup the New Runs feature, you'll first need to decide what mode or method that Tracker will use to load the New Run. There are two different ways use it, each requiring it's own setup. You can only have one of these two modes active at any given time, but you can always swap to using the other mode later if you want.
