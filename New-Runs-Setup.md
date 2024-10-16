@@ -30,6 +30,12 @@ flowchart LR
     g3 --> g2
 ```
 
+The ROM(s) that the Tracker creates via the New Run feature can be found in your Tracker folder on your computer. There will be two ROMs in the folder: one is your current game ROM and the other is the ROM you were playing just before:
+
+#### ROM Labels
+- "Auto Randomized" - The ROM with this filename is the current randomized ROM you are playing. (e.g. seed 4 if you are on attempt #4)
+- "Previous Attempt" - The ROM with this filename was the previously randomized ROM (e.g. seed 3 if you are on attempt #4)
+
 ## Requirements
 
 You will need:
