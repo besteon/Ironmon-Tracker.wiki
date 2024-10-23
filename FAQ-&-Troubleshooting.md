@@ -87,6 +87,8 @@ If you have any issues like this, move the tracker folder to another folder if y
 **Fix:**
 - Press `Up + B + Select` on the title screen of the game, you should see a menu like below to delete the in-game save.
    > ![Testing Maps 2022-09-14 12 17 12](https://user-images.githubusercontent.com/106463662/190140655-bcd2da74-1c35-44cb-8fb2-7b2499d0d414.png)
+- If you instead see a "Berry Program Update" menu then that means the game only registered `B + Select` (the combination to open this menu), to get the correct menu try holding `Up` first and *then* press `B + Select` while holding `Up`
+   > ![Berry_Program_Update_FRLG](https://github.com/user-attachments/assets/62094610-7f18-4779-bf8d-70cfed67a5f9)
 - If you don't want to have to keep doing this, you could use savestates to save progress mid-run instead, which would still carry between seeds but not show on the main menu / be as intrusive.
 
 ### "I loaded a save to continue my run and my Pokémon's stats/ability are different"
