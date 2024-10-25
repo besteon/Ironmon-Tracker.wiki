@@ -1,4 +1,9 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.8.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.8.0)
+- New [Notebook](https://github.com/besteon/Ironmon-Tracker/pull/484) feature: view and edit your notes on Pokémon or trainers. Access from the main Tracker menu.
+- New [Note Grading](https://github.com/besteon/Ironmon-Tracker/pull/486) feature: take great notes to get a great score!
+- The pivots/trainer "R" button shortcut now works in early game cities.
+- Fixed an issue with the L/R button game setting for Nat. Dex. Emerald.
 ### Version 8.7.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.7.2)
 - Fixed an issue where pressing the R button to mark a stat would incorrectly show a different screen
 - Fixed an issue with Nat Dex compatibility for the new LR Button Mode Tracker setting override
