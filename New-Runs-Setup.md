@@ -55,7 +55,7 @@ The first mode "**Generate a ROM each time**" requires you provide the Tracker w
 
 ## ROM Creation: Bizhawk (Recommended)
 
-With this mode you can have the Tracker generate a new randomized ROM for you each time you use the New Run button combo. This mode uses your Randomizer ZX program through the command line to generate a randomized ROM, so you don't need to keep the program open on the side. It takes approximately 2-4 seconds to create a ROM, depending on your computer's hardware.
+With this mode you can have the Tracker generate a new randomized ROM for you each time you use the New Run button combo. This mode uses your Randomizer ZX program through the command line to generate a randomized ROM, **you do not need to use the randomizer program yourself as this mode takes care of that part for you**. It takes approximately 2-4 seconds to create a ROM, depending on your computer's hardware.
 
 When used, it will overwrite the current existing generated seed (if it exists) with the new one, backing up the previous seed in the tracker folder.
 
@@ -69,10 +69,14 @@ Click on the Gear icon on the Tracker screen to access the settings navigation m
 **Setup:**
    1. First select the checkbox for "Generate ROM each time". Next you'll supply each of the three required files
    2. Choose the "**Randomizer JAR**" file by clicking the SET button. A file prompt will appear asking you to select the `.jar` file used by your Randomizer program. This file can be found in your Randomizer folder usually named: `PokeRandoZX.jar`
-   3. Choose the "**Source ROM**" file by clicking the SET button. A file prompt will appear asking you to select the `.gba` file which will be used by the Randomizer program. This is usually a vanilla, unmodified Pokémon game ROM.
-      - Note: Do *not* use an already randomized ROM
+   3. Choose the "**Source ROM**" file by clicking the SET button. A file prompt will appear asking you to select the `.gba` file which will be used by the Randomizer program. This is usually a vanilla, unmodified ROM or a ROM that has been patched with a QoL patch
+      - Do **not** use an already randomized ROM, this feature does the randomizing for you
+      - If you intend to use a QoL patch, then apply that patch to the vanilla ROM first and then set the resulting patched ROM as the source ROM here
+      - If you end up providing an already randomized ROM here you will see "weird"/incorrect things like the rival in the first fight of the game having a level 12 Pokémon
    4. Choose the "**Settings File**" file by clicking the SET button. A file prompt will appear asking you to select one of the preloaded IronMon rule sets ending in `.rnqs`
-      - Alternatively, you can make your own Randomizer Settings file and choose that
+      - Alternatively, you can make your own Randomizer Settings file and choose that, if you are wanting to use custom settings rather than the regular IronMon settings
+
+> With these files, you are essentially asking the tracker "Please randomize this **Source ROM** using this **Randomizer JAR** and applying the settings from this **Settings File** then load the result into my emulator" when you press the set Button combo
 
 **Usage Notes:**
 - If you use the preloaded Settings files (`.rnqs`) that come with the Tracker, then you must use a matching Randomizer ZX version or higher (`.jar` file)
