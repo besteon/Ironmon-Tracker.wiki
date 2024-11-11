@@ -1,4 +1,14 @@
 ## 8.x.x - Multi-Language Support & Crash Recovery
+### Version 8.9.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.9.0)
+- Game Over screen will now appear more quickly when a run ends
+   - You can adjust this setting under Gameplay > Game Over
+- [FRLG] Fixed total trainer counts for Notebook summary page
+- [RS/Emerald] Added in wild encounter levels for several areas, including Safari Zones
+- [Emerald] Fixed some areas being marked incorrectly (game & log viewer)
+- Full Restore item is now also listed under the Status tab of the Heals in Bag screen
+- [Stream Connect] New !trainer command to output useful info about the trainer being fought
+- [Stream Connect] New Game trigger for Game Over. Add a [Streamerbot Action Trigger](https://github.com/besteon/Ironmon-Tracker/wiki/Stream-Connect-Guide#example-streamerbot-trigger) for your own fun effects
+- Reorganized and moved several Tracker options (Setup, Extras, Gameplay)
 ### Version 8.8.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.8.0)
 - New [Notebook](https://github.com/besteon/Ironmon-Tracker/pull/484) feature: view and edit your notes on Pokémon or trainers. Access from the main Tracker menu.
 - New [Note Grading](https://github.com/besteon/Ironmon-Tracker/pull/486) feature: take great notes to get a great score!
