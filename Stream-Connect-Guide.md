@@ -76,7 +76,8 @@ If done correctly, the Tracker should establish a connection after a few seconds
 | bst | ✔️ | name | **Pokémon BST**: Displays the base stat total (BST) for a Pokémon. |
 | weak | ✔️ | name | **Pokémon Weaknesses**: Displays the weaknesses for a Pokémon. |
 | move | ✔️ | name | **Move Info**: Displays game info for a move. |
-| ability | ✔️ |name | **Ability Info**: Displays game info for a Pokémon's ability. |
+| ability | ✔️ | name | **Ability Info**: Displays game info for a Pokémon's ability. |
+| trainer | ✔️ | name id | **Trainer Info**: Displays info about the most recent trainer fought, or for a specific trainer. **Params**: "name" for a trainer's common name, or "id" for a specific trainer id number. |
 | route | ✔️ | name | **Route Info**: Displays trainer and wild encounter info for a route or area. |
 | dungeon | ✔️ | name | **Dungeon Info**: Displays info about which trainers have been defeated for an area. |
 | unfought |  | dungeon sevii | **Unfought Trainers**: Displays a list of areas ordered by lowest-level, undefeated trainers. **Params**: "dungeon" will check partially completed dungeons, "sevii" will check trainers on Sevii Islands, "nodoubles" will exclude double battles. |
