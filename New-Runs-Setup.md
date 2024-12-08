@@ -43,6 +43,8 @@ You will need:
 - Java 64-bit Offline - [Download](https://www.java.com/en/download/manual.jsp)
    - After installing Java, restart your computer.
 
+> Note: If you find the New Run feature doesn't work at all and doesn't even give an error, this is likely because Java is not properly installed. You can check if Java is properly installed by opening a Command Prompt or Terminal window, then entering the following command: `java -version` . It should output some text that includes "Java HotSpot(TM) 64-Bit Server VM (build ##.###.### ...)"
+
 ## Choose a mode to load a New Run
 To setup the New Runs feature, you'll first need to decide what mode or method that Tracker will use to load the New Run. There are two different ways use it, each requiring it's own setup. You can only have one of these two modes active at any given time, but you can always swap to using the other mode later if you want.
 
