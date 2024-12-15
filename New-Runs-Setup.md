@@ -91,9 +91,7 @@ The Ironmon Tracker's New Runs feature that allows you to easily load a new game
 
 Regardless of which New Run mode you choose, you'll be putting the required files in the `quickload` folder found inside your main Tracker folder
 
-You will need to provide the Tracker with **three** files in order for it to create a randomized ROM for you. Place each file in the `quickload` folder found inside your main Tracker folder.
-
-   > ![image](https://user-images.githubusercontent.com/4258818/209045164-9f542bdd-2cb8-4a45-b42e-0c77840d924b.png)
+You will need to provide the Tracker with **all three files** in order for it to create a randomized ROM for you. Place each file in the `quickload` folder found inside your main Tracker folder. (See images below)
 
 **Setup:**
   1. First, change the New Runs setting on the tracker to "Generate a ROM each time". Do this by typing `OPTION "36"` in the command box, or if 36 is no longer correct, use the correct option number surrounded by quotes
@@ -105,6 +103,10 @@ You will need to provide the Tracker with **three** files in order for it to cre
       - This file is the Randomizer settings/options that determine how you want your game to be randomized
       - You can either use one of the preloaded IronMon settings files found in the Tracker folder: `/ironmon_tracker/RandomizerSettings`
       - Or you can make your own settings file using the Randomizer program, loading the settings you want, then clicking Save Settings
+
+Here is what your `quickload` folder should look like after completing the above steps
+
+   > ![image](https://user-images.githubusercontent.com/4258818/209045164-9f542bdd-2cb8-4a45-b42e-0c77840d924b.png)
 
 ***
 
