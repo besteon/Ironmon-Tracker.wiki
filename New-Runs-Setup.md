@@ -96,7 +96,7 @@ You will need to provide the Tracker with **three** files in order for it to cre
    > ![image](https://user-images.githubusercontent.com/4258818/209045164-9f542bdd-2cb8-4a45-b42e-0c77840d924b.png)
 
 **Setup:**
-  1. First, change the New Runs setting on the tracker to "Generate a ROM each time". Do this by typing `OPTION "31"` in the command box, or if 31 is no longer correct, use the correct option number surrounded by quotes
+  1. First, change the New Runs setting on the tracker to "Generate a ROM each time". Do this by typing `OPTION "36"` in the command box, or if 36 is no longer correct, use the correct option number surrounded by quotes
       > ![image](https://user-images.githubusercontent.com/4258818/233691655-80cac42f-84a4-4c90-9d4f-4c69dcb2fdc7.png)
   2. Copy & paste the **JAR file** (typically named "PokeRandoZX.jar") from the Randomizer folder into the `quickload` folder
   3. Copy & paste the **GBA ROM file** you want to use for creating a randomized game, and place it into the `quickload` folder
