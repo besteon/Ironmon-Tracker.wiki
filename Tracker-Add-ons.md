@@ -81,7 +81,7 @@ The following extensions have been verified by the Tracker project team.
 | [Sprite Is Me](https://github.com/UTDZac/SpriteIsMe-IronmonExtension/releases/latest) | UTDZac | 1.4 | You become the Pokémon! | [README](https://github.com/UTDZac/SpriteIsMe-IronmonExtension/blob/main/README.md) |
 | [Death Quotes](https://github.com/UTDZac/DeathQuotes-IronmonExtension/releases/latest) | UTDZac | 1.1 | Let's you change the death quotes that appear on the Game Over screen. | [README](https://github.com/UTDZac/DeathQuotes-IronmonExtension/blob/main/README.md) |
 | [Faster Battle Intro](https://github.com/mdmurphy2/Ironmon-fastforward/releases/latest) | Subwild | 1.2 | This simple extension fast forwards the battle animation. | [README](https://github.com/mdmurphy2/Ironmon-fastforward/blob/main/README.md) |
-| [Encounter Automation (Pivot Hunter)](https://github.com/jciii91/ironmon-encounter-automation/releases/latest) | jciii91 | 1.0 | Automate encounter searching for IronMon players. |
+| [Encounter Automation](https://github.com/jciii91/ironmon-encounter-automation/releases/latest) | jciii91 | 1.0 | Automate encounter searching for IronMon players. (Pivot Hunter) | [README](https://github.com/jciii91/ironmon-encounter-automation/blob/main/README.md) |
 
 ### Install and Setup
 1. Download any of the [User-Created Extensions](#user-created-extensions) above or create your own using the [`CodeExtensionTemplate.lua.txt`](https://github.com/besteon/Ironmon-Tracker/blob/main/extensions/CodeExtensionTemplate.lua.txt) example
