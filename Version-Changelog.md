@@ -7,7 +7,7 @@
 - Your [starting Pokemon's moveset is now automatically tracked](https://github.com/besteon/Ironmon-Tracker/pull/494) in the Tracker's move history
 - Defeated Trainers in the Notebook now display the Pokemon that were on their team; clickable to add/edit notes
 - Routes/Dungeons in the Notebook now count total Pokemon among all trainers; shown in the bottom-left corner
-- Trainers in the Notebook now display properly for v1.1.3 of Nat. Dex.
+- Trainers in the Notebook now display properly for non-English games and for v1.1.3 of Nat. Dex.
 - (Emerald) Fixed an issue where some Trainers were in the wrong location within the Notebook
 - Fixed a rare [issue](https://github.com/besteon/Ironmon-Tracker/pull/500) where not all 4 moves of an opposing Pokemon would display even if all 4 were used in that battle
 - Fixed a rare issue where, in a doubles battle, using Earthquake with an allied Levitate Pokemon would reveal an opposing Pokemon's ability
