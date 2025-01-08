@@ -11,7 +11,7 @@
 - (Emerald) Fixed an issue where some Trainers were in the wrong location within the Notebook
 - Fixed a rare [issue](https://github.com/besteon/Ironmon-Tracker/pull/500) where not all 4 moves of an opposing Pokemon would display even if all 4 were used in that battle
 - Fixed a rare issue where, in a doubles battle, using Earthquake with an allied Levitate Pokemon would reveal an opposing Pokemon's ability
-- Fixed an issue where the 2nd type on a Pokemon in the Notework was incorrect
+- Fixed an issue where the 2nd type on a Pokemon in the Notebook was incorrect
 - For Tracker developers: [All GameSettings addresses are now stored as JSON files](https://github.com/besteon/Ironmon-Tracker/pull/505), one per game version. Refer to new TrackerAPI endpoints and GameSettings.lua documentation for usage details
 ## 8.x.x - Multi-Language Support & Crash Recovery
 ### Version 8.9.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.9.0)
