@@ -1,3 +1,18 @@
+## 9.x.x - New Run Profiles & Developer Enhancements
+### Version 9.0.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.0.0)
+- (New) [New Run Profiles](https://github.com/besteon/Ironmon-Tracker/pull/499): easily create and swap between different IronMON rulesets, such as Ultimate and Super Kaizo
+- (New) [Ball Catch Rate screen](https://github.com/besteon/Ironmon-Tracker/pull/492): click the catch rate percentage text to see catch rates for all Poke Balls
+- (New) [Battle Details screen](https://github.com/besteon/Ironmon-Tracker/pull/428): records and shows all the invisible or lingering effects that occur during battle (e.g. confusion, future sight, weather, etc.)
+- (New) Gameplay option to display starter ball info in the lab, helpful for seeing the BST of all those new, modern Pokemon (Nat. Dex.)
+- Your [starting Pokemon's moveset is now automatically tracked](https://github.com/besteon/Ironmon-Tracker/pull/494) in the Tracker's move history
+- Defeated Trainers in the Notebook now display the Pokemon that were on their team; clickable to add/edit notes
+- Routes/Dungeons in the Notebook now count total Pokemon among all trainers; shown in the bottom-left corner
+- Trainers in the Notebook now display properly for v1.1.3 of Nat. Dex.
+- (Emerald) Fixed an issue where some Trainers were in the wrong location within the Notebook
+- Fixed a rare [issue](https://github.com/besteon/Ironmon-Tracker/pull/500) where not all 4 moves of an opposing Pokemon would display even if all 4 were used in that battle
+- Fixed a rare issue where, in a doubles battle, using Earthquake with an allied Levitate Pokemon would reveal an opposing Pokemon's ability
+- Fixed an issue where the 2nd type on a Pokemon in the Notework was incorrect
+- For Tracker developers: [All GameSettings addresses are now stored as JSON files](https://github.com/besteon/Ironmon-Tracker/pull/505), one per game version. Refer to new TrackerAPI endpoints and GameSettings.lua documentation for usage details
 ## 8.x.x - Multi-Language Support & Crash Recovery
 ### Version 8.9.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v8.9.0)
 - Game Over screen will now appear more quickly when a run ends
