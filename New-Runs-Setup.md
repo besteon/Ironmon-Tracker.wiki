@@ -66,17 +66,19 @@ When used, it will overwrite the current existing generated seed (if it exists) 
 Click on the Gear icon on the Tracker screen to access the settings navigation menu. Click the `New Runs` menu option to be taken to the New Runs Setup screen.
    > ![SettingsGear](https://user-images.githubusercontent.com/106463662/227988315-89447994-38cb-41e7-bf9d-f58220555371.png)
 
-![image](https://github.com/besteon/Ironmon-Tracker/assets/4258818/3c4a7611-428b-4597-a62c-4e6a61a8bf9f) ![image](https://github.com/besteon/Ironmon-Tracker/assets/4258818/b05a365e-a8de-4f68-8843-d02cf25f7d82)
+![image](https://github.com/user-attachments/assets/c7304ebf-8475-4a72-ab2e-b2d2b739610e) ![image](https://github.com/user-attachments/assets/cf228672-45f8-44ad-9349-450e028080eb)
 
 **Setup:**
-   1. First select the checkbox for "Generate ROM each time". Next you'll supply each of the three required files
-   2. Choose the "**Randomizer JAR**" file by clicking the SET button. A file prompt will appear asking you to select the `.jar` file used by your Randomizer program. This file can be found in your Randomizer folder usually named: `PokeRandoZX.jar`
-   3. Choose the "**Source ROM**" file by clicking the SET button. A file prompt will appear asking you to select the `.gba` file which will be used by the Randomizer program. This is usually a vanilla, unmodified ROM or a ROM that has been patched with a QoL patch
+   1. Click the box below "Active Profile" to add a new profile. Or click the "Profiles" tab, then click "Add new"
+   2. For "**Mode**", choose "Generate new ROMs"
+   3. For "**Source ROM**", click the [...] button. A file prompt will appear asking you to select the `.gba` file which will be used by the Randomizer program. This is usually a vanilla, unmodified ROM or a ROM that has been patched with a QoL patch
       - Do **not** use an already randomized ROM, this feature does the randomizing for you
       - If you intend to use a QoL patch, then apply that patch to the vanilla ROM first and then set the resulting patched ROM as the source ROM here
       - If you end up providing an already randomized ROM here you will see "weird"/incorrect things like the rival in the first fight of the game having a level 12 Pokémon
-   4. Choose the "**Settings File**" file by clicking the SET button. A file prompt will appear asking you to select one of the preloaded IronMon rule sets ending in `.rnqs`
-      - Alternatively, you can make your own Randomizer Settings file and choose that, if you are wanting to use custom settings rather than the regular IronMon settings
+   4. For "**Randomizer Program**", click the [...] button. A file prompt will appear asking you to select the `.jar` file used by your Randomizer program. This file can be found in your Randomizer folder usually named: `PokeRandoZX.jar`
+   5. For "**Randomizer Settings**", click the [...] button. A file prompt will appear asking you to select one of the preloaded Ironmon rule sets ending in `.rnqs` ("FRLG" stands for Fire Red Leaf Green, and "RSE" stands for Ruby Sapphire Emerald"). Read about each [Ironmon ruleset here](https://gist.github.com/UTDZac/a147c497424dfbd537d8c4b0c22b5621).
+      - Alternatively, you can make your own Randomizer Settings file and choose that, if you are wanting to use custom settings rather than the regular Ironmon settings
+   6. Review the other options, then click "Save" to complete setting up the profile
 
 > With these files, you are essentially asking the tracker "Please randomize this **Source ROM** using this **Randomizer JAR** and applying the settings from this **Settings File** then load the result into my emulator" when you press the set Button combo
 
