@@ -1,4 +1,10 @@
-## 9.x.x - New Run Profiles & Developer Enhancements
+## 9.x.x - New Run Profiles, Extensions, & Developer Enhancements
+### Version 9.1.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.1.0)
+- New [Tracker Extensions UI](https://github.com/besteon/Ironmon-Tracker/pull/511) and Features
+   - Find new, fun extensions under Settings Gear > Extensions
+   - You can now easily install new Tracker Extensions just by providing the URL to the extension
+   - Easily update all your extensions at once with a single button
+- A few minor core code updates for extension developers
 ### Version 9.0.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.0.0)
 - (New) [New Run Profiles](https://github.com/besteon/Ironmon-Tracker/pull/499): easily create and swap between different IronMON rulesets, such as Ultimate and Super Kaizo
 - (New) [Ball Catch Rate screen](https://github.com/besteon/Ironmon-Tracker/pull/492): click the catch rate percentage text to see catch rates for all Poké Balls
