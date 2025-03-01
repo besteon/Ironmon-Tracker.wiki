@@ -1,4 +1,6 @@
 ## 9.x.x - New Run Profiles, Extensions, & Developer Enhancements
+### Version 9.1.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.1.2)
+- Fixed a critical error when installing an extension via a URL
 ### Version 9.1.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.1.1)
 - Fix bug with Stream Connect failing to receive Tracker requests
 ### Version 9.1.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.1.0)
