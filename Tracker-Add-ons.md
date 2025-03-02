@@ -83,15 +83,25 @@ The following extensions have been verified by the Tracker project team.
 | [Faster Battle Intro](https://github.com/mdmurphy2/Ironmon-fastforward/releases/latest) | Subwild | 1.2 | This simple extension fast forwards the battle animation. | [README](https://github.com/mdmurphy2/Ironmon-fastforward/blob/main/README.md) |
 | [Encounter Automation](https://github.com/jciii91/ironmon-encounter-automation/releases/latest) | jciii91 | 1.0 | Automate encounter searching for IronMon players. (Pivot Hunter) | [README](https://github.com/jciii91/ironmon-encounter-automation/blob/main/README.md) |
 
-### Install and Setup
+### Easy Install
+1. Click the Gear icon on the Tracker screen to access the settings, then click the "Extensions" button
+2. Click the "General" tab
+3. Click "Install a new extension"
+4. Copy/Paste the GitHub URL of a the extension you want to install into the textbox
+5. Click "Install Extension"
+
+![image](https://github.com/user-attachments/assets/72f6956f-10ac-4740-8818-dcabcf3f301d)
+
+### Manual Install and Setup
 1. Download any of the [User-Created Extensions](#user-created-extensions) above or create your own using the [`CodeExtensionTemplate.lua.txt`](https://github.com/besteon/Ironmon-Tracker/blob/main/extensions/CodeExtensionTemplate.lua.txt) example
 2. Extract the downloaded zip file, using a program such as 7-zip or Windows -> Extract All
 3. Move the contents of the extracted folder to the `extensions` folder found in your main Tracker folder
    > ![image](https://user-images.githubusercontent.com/4258818/217638749-918254cf-3871-471b-bc52-4b514a5e049c.png)
 4. Click the Gear icon on the Tracker screen to access the settings, then click the "Extensions" button
-5. On the Extensions menu, make sure to enable "Allow custom code to run" (if it is currently disabled)
-6. Click the "Install New" button to have the Tracker check for newly installed extensions
-7. Click on each individual extension to **enable** or **disable** it
+5. Click the "Install a new extension" button to have the Tracker check for newly installed extensions
+6. A pop-up box will appear. If any new extensions are found, it will display that those were installed.
+7. Click OK/Cancel.
+8. Click the "Extensions" tab, then click on each individual extension to turn it ON (enable).
 
 ### Usage Notes
 - While it's unlikely that a Tracker update breaks any custom extensions, it is still a possibility given custom code is not maintained by the Tracker project team
