@@ -1,4 +1,18 @@
-## 9.x.x - New Run Profiles, Extensions, & Developer Enhancements
+## 9.x.x - GachaMon, New Run Profiles, Extensions, & Developer Enhancements
+### Version 9.2.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.2.0)
+- You can now use the Mouse Wheel to scroll through pages on the Tracker.
+- (New!) [GachaMon](https://github.com/besteon/Ironmon-Tracker/pull/522), a new addition to IronMON. It's a collectable card game within the Pokémon game itself!
+   - GachaMon rates how good a Pokémon is, from 1 to 5 stars
+   - Automatically collect GachaMon cards as you play
+   - Choose cards you like to keep in your Collection
+- Matching ROM detection: The Tracker will now warn you if you open a ROM that doesn't match your last saved game
+- Add a [default log path](https://github.com/besteon/Ironmon-Tracker/pull/515) for easy log viewing when not using New Run profiles (thanks AndreVolpi)
+- [Emerald] Fix several incorrectly located Trainers (thanks BitError for the help)
+- [Stream Connect] Added the !gachamon and !gachadex chat commands
+- Fix rare issue when the GameOver screen would appear while using the setting "EntirePartyFaints"
+- Fix rare infinite looping error when trying to update one or more extensions
+- Fix non-functional TrackerAPI endpoints
+- Add more developer support for external devs
 ### Version 9.1.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.1.2)
 - Fixed a critical error when installing an extension via a URL
 ### Version 9.1.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.1.1)
