@@ -5,6 +5,7 @@
    - GachaMon rates how good a Pokémon is, from 1 to 5 stars
    - Automatically collect GachaMon cards as you play
    - Choose cards you like to keep in your Collection
+   - For now, GachaMon only works on Bizhawk
 - Matching ROM detection: The Tracker will now warn you if you open a ROM that doesn't match your last saved game
 - Add a [default log path](https://github.com/besteon/Ironmon-Tracker/pull/515) for easy log viewing when not using New Run profiles (thanks AndreVolpi)
 - [Emerald] Fix several incorrectly located Trainers (thanks BitError for the help)
