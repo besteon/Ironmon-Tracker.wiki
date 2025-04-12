@@ -1,4 +1,6 @@
 ## 9.x.x - GachaMon, New Run Profiles, Extensions, & Developer Enhancements
+### Version 9.2.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.2.1)
+- Fix an issue with GachaMons missing moves if they were obtained as a Trainer Prize Card.
 ### Version 9.2.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.2.0)
 - You can now use the Mouse Wheel to scroll through pages on the Tracker.
 - (New!) [GachaMon](https://github.com/besteon/Ironmon-Tracker/pull/522), a new addition to IronMON. It's a collectable card game within the Pokémon game itself!
