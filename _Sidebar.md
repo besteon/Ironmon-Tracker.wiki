@@ -12,6 +12,8 @@
 
 [Stream Connect Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Stream-Connect-Guide)
 
+[GachaMon](https://github.com/besteon/Ironmon-Tracker/wiki/GachaMon-Collectable-Card-Game)
+
 ## Additional Information
 
 [Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
@@ -23,8 +25,6 @@
 [Tracker Add-ons](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons)
    - [Animated Pokemon Pop-out](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#animated-pokemon-pop-out)
    - [Custom Code Extensions](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#custom-code-extensions)
-
-[GachaMon](https://github.com/besteon/Ironmon-Tracker/wiki/GachaMon-Collectable-Card-Game)
 
 [FAQ & Troubleshooting](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting)
 
