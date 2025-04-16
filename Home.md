@@ -9,6 +9,7 @@ This wiki documents various features and options available with the Ironmon-Trac
 - [New Runs Setup](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup)
 - [Tracker Settings](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings)
 - [Stream Connect Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Stream-Connect-Guide)
+- [GachaMon](https://github.com/besteon/Ironmon-Tracker/wiki/GachaMon-Collectable-Card-Game)
 
 ## Additional Information
 - [Feature List](https://github.com/besteon/Ironmon-Tracker/wiki/Feature-List)
