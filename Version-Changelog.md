@@ -1,4 +1,11 @@
 ## 9.x.x - GachaMon, New Run Profiles, Extensions, & Developer Enhancements
+### Version 9.2.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.2.3)
+- Fixed an issue where the Fairy type wasn't displaying for Nat. Dex coverage calculator
+- Added a [GachaMon Help Wiki](https://github.com/besteon/Ironmon-Tracker/wiki/GachaMon-Collectable-Card-Game) link for learning more about it
+- Changed the behavior of conflicting Gachamon stars and PC Heal tracking options so that only one of the two can be toggled ON at any one time
+### Version 9.2.2 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.2.2)
+- Fix an issue with the View Log button on the Game Over screen being the wrong size
+- GachaMon prize cards obtained from Trainers now show with blue stars
 ### Version 9.2.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.2.1)
 - Fix an issue with GachaMons missing moves if they were obtained as a Trainer Prize Card.
 ### Version 9.2.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.2.0)
