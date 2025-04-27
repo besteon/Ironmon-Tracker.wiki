@@ -156,9 +156,13 @@ Reward events are optional to use; add as few or as many as you like. In order t
 
 ## Game Triggers
 
-Unlike chat commands or channel rewards, game events are triggered from the Pokémon game itself. At the moment, there is only one event trigger by default for when the player game-overs. This trigger sends data to Streamerbot in the form of a global variable which can be read to trigger however you wish on the Streamerbot end.
+Unlike chat commands or channel rewards, game events are triggered from the Pokémon game itself. Game event triggers send data to Streamerbot in the form of a **global variable** which can be handled however you wish on the Streamerbot end.
 
-More triggers can, however, be added through custom Tracker extensions. See the [Integrating with Tracker Extensions](#integrating-with-tracker-extensions) section below.
+### List of Game Triggers
+- **GameOver** - When the game is over... Send win/loss status and Pokémon ID
+- **GachaMonCapture** - When a GachaMon is captured... Send its base64 share code
+
+Additional game triggers be added through custom Tracker extensions. See the [Integrating with Tracker Extensions](#integrating-with-tracker-extensions) section below.
 
 ![Game](https://github.com/user-attachments/assets/58cdebf7-2907-425e-a386-2f1b32892d7c)
 
