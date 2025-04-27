@@ -93,7 +93,9 @@ If done correctly, the Tracker should establish a connection after a few seconds
 | gamestats |  |  | **Game Stats**: Displays fun stats for the current game. |
 | progress | | sevii | **Game Progress**: Displays fun progress percentages for the current game. **Params**: "sevii" will count trainers on Sevii Islands. |
 | log |  |  | **Log Randomizer Settings**: If the log has been opened, displays shareable randomizer settings from the log for current game. |
-| ballqueue |  |  | **Ball Queue**: Displays the size of the ball queue and the current pick, if any.  |
+| ballqueue |  |  | **Ball Queue**: Displays the size of the ball queue and the current pick, if any. |
+| gachamon | ✔️ | name | **GachaMon Info**: Displays card info for a GachaMon, most recent or specific Pokémon. **Params**: the "name" of a recently captured Pokémon. |
+| gachadex | | | **GachaDex Info**: Displays GachaDex collection stats and info. |
 | about |  |  | **About the Tracker**: Displays info about the Ironmon Tracker and game being played. |
 | help | ✔️ | command | **Command Help**: Displays a list of all commands, or help info for a specified "command". |
 
