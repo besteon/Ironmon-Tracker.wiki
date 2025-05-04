@@ -131,6 +131,8 @@ Card Version History
 ## Ratings Formulas and Calculations
 A GachaMon's Rating score is a complex numerical value determined by many different factors about the Pokémon. In general, if something about a Pokémon is beneficial, it gains points towards its Rating score. If something is helpful or is detrimental, it won't gain any points or may lose points depending on what it is. Exact details about how this is calculated, per card version, can be seen below.
 
+The base ratings for all moves and abilities are values pre-caluclated by iateyourpie, the creator of IronMON. The formula used to calculate these base ratings is secret and will not be revealed here (or within the Tracker code).
+
 \* - Ratings marked with this symbol have been changed in a future GachaMon card version
 
 ### Version 1
