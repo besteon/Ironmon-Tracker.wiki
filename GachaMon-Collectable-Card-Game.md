@@ -92,14 +92,14 @@ The "GachaDex" is essentially a PokéDex but for GachaMon cards. It will record 
 ## Stars and Ratings
 Stars are a way of grading a GachaMon on a simple scale from 1 to 5 stars, with 1-star GachaMons being weak and 5-star GachaMons being quite strong. The number of stars a GachaMon has is determined by its Rating score. The below chart shows the Rating-to-Star conversion table.
 
-| Stars | Rating |
+| Rating | Stars |
 | :-- | :-- |
-| ⭐⭐⭐⭐⭐+ | 80+ |
-| ⭐⭐⭐⭐⭐ | 67 - 79 |
-| ⭐⭐⭐⭐ | 54 - 66 |
-| ⭐⭐⭐ | 40 - 53 |
-| ⭐⭐ | 25 - 39 |
-| ⭐ | 0 - 24 |
+| 80+ | ⭐⭐⭐⭐⭐+ |
+| 67 - 79 | ⭐⭐⭐⭐⭐ |
+| 54 - 66 | ⭐⭐⭐⭐ |
+| 40 - 53 | ⭐⭐⭐ |
+| 25 - 39 | ⭐⭐ |
+| 0 - 24 | ⭐ |
 
 A GachaMon's Rating score is a numerical value calculated from many factors about the Pokémon it's based off of. This includes:
 - It's ability
