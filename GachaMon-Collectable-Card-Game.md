@@ -6,6 +6,10 @@
    4. [Keeping GachaMon Cards in Collection](#keeping-gachamon-cards-in-collection)
    5. [The GachaDex](#the-gachadex)
 2. [The Ratings System](#the-ratings-system)
+   1. [Stars and Ratings](#stars-and-ratings)
+   2. [Battle Power](#battle-power)
+   3. [GachaMon Card Versions](#gachamon-card-versions)
+   3. [Ratings Formulas and Calculations](#ratings-formulas-and-calculations)
 
 # The Basics
 ## What is GachaMon
@@ -107,7 +111,7 @@ A GachaMon's Rating score is a numerical value calculated from many factors abou
 - It's stats (and spread)
 - It's nature
 
-The Rating calculation is also influenced by the active IronMON ruleset being played. For example, an ability that is banned in Kaizo will be worth 0 points towards the GachaMon's Rating. **Note:** The ruleset being applied is automatically determined by the Tracker's New Run profile, but can be adjusted in GachaMon Overlay -> Options.
+The Rating calculation is also influenced by the active IronMON ruleset being played. For example, a move or ability that is banned in Kaizo will be worth 0 points towards the GachaMon's Rating. **Note:** The ruleset being applied is automatically determined by the Tracker's New Run profile, but can be adjusted in GachaMon Overlay -> Options.
 
 ## Battle Power
 A GachaMon's Battle Power (BP) is a fun stat on the card used exclusively for GachaMon card battling. The higher the BP, the "stronger" the GachaMon.
@@ -117,3 +121,54 @@ Battle Power is calculated from a few different factors about the GachaMon:
 - It's total move power
 - Number of different STAB moves
 - It's nature
+
+## GachaMon Card Versions
+All GachaMons have a card version associated with them (shown on the single-card view screen). This "version" is similar to printed TCG cards with stuff like "1st edition" and future, revised printings. Different card versions exists because occasionally adjustments or revisions need to be made to how a GachaMon card is created (stars, ratings, bug fixes, etc.). As such, a distinction needs to be made between early cards created with certain Ratings formulas and newer cards created with adjusted Ratings formulas.
+
+Card Version History
+1. v1 - The initial release of GachaMon (1st edition!)
+
+## Ratings Formulas and Calculations
+A GachaMon's Rating score is a complex numerical value determined by many different factors about the Pokémon. In general, if something about a Pokémon is beneficial, it gains points towards its Rating score. If something is helpful or is detrimental, it won't gain any points or may lose points depending on what it is. Exact details about how this is calculated, per card version, can be seen below.
+
+\* - Ratings marked with this symbol have been changed in a future GachaMon card version
+
+### Version 1
+Release Date: April 12th, 2025
+
+| Category | Rating Points |
+| :-- | :-- |
+| Ability base rating | +X points [(raw data)](https://github.com/besteon/Ironmon-Tracker/blob/v9.2.3/ironmon_tracker/data/GachaMonRatingSystem.json#L2-L80) |
+| Ability improves type-weakness | +50% ability base rating |
+| Ability Sand Stream | +2 points beneficial / -2 points otherwise |
+| Banned Abilities | 0 total points for the ability |
+| Move base rating | +X points [(raw data)](https://github.com/besteon/Ironmon-Tracker/blob/v9.2.3/ironmon_tracker/data/GachaMonRatingSystem.json#L81-L442) |
+| Move improved by Compoundeyes | +10% move base rating |
+| Move improved by Rock Head \* | +10% move base rating \* |
+| Move weakened by weather ability | -35% move base rating |
+| Duplicate Move typing coverage | -35% move base rating |
+| Banned Moves | 0 total points for the move |
+| Adjusted Moves for some [rulesets](https://github.com/besteon/Ironmon-Tracker/blob/v9.2.3/ironmon_tracker/data/GachaMonRatingSystem.json#L603-L651) | -50% move base rating |
+| Offensive Stat Check | _(Each estimated base stat: ATK & SPA)_ |
+| Offensive Stat base rating | +X points for estimated base stat [(raw data)](https://github.com/besteon/Ironmon-Tracker/blob/v9.2.3/ironmon_tracker/data/GachaMonRatingSystem.json#L470-L486) |
+| Offensive Stat below minimum | -5 points |
+| Offensive Stat (Physical) no physical moves | -20% stat base rating |
+| Offensive Stat (Special) no special moves | -20% stat base rating |
+| Offensive Stat max points | 20 |
+| Defensive Stat Check | _(Sum of estimated base stats: HP + DEF + SPD)_ |
+| Defensive Stat base rating | +X points for estimated base stat [(raw data)](https://github.com/besteon/Ironmon-Tracker/blob/v9.2.3/ironmon_tracker/data/GachaMonRatingSystem.json#L487-L493) |
+| Each Defensive Stat below minimum | treat its base stat as 0 |
+| Speed Stat base rating | +X points for estimated base stat [(raw data)](https://github.com/besteon/Ironmon-Tracker/blob/v9.2.3/ironmon_tracker/data/GachaMonRatingSystem.json#L494-L505) |
+| Nature is [beneficial](https://github.com/besteon/Ironmon-Tracker/blob/v9.2.3/ironmon_tracker/data/GachaMonRatingSystem.json#L444-L447) | +2 points |
+| Nature is [detrimental](https://github.com/besteon/Ironmon-Tracker/blob/v9.2.3/ironmon_tracker/data/GachaMonRatingSystem.json#L456-L459) | -1 point |
+
+### Version 2
+Release Date: _(Planned but not yet released)_
+
+| New! | Category | Rating Points |
+| :-: | :-- | :-- |
+| ✔️ | Ability Immunity | 0 points for Poison or Steel types |
+| ✔️ | Ability Water Veil | 0 points for Fire types |
+| ✔️ | Ability Magma Armor | 0 points for Ice types |
+| ✔️ | Ability Levitate | 0 points for Flying types |
+| | Move improved by Rock Head | +50% move base rating |
