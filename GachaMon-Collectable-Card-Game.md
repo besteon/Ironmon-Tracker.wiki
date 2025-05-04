@@ -88,4 +88,32 @@ The "GachaDex" is essentially a PokéDex but for GachaMon cards. It will record 
 **Note:** You can use the mouse wheel to quickly scroll up-and-down the GachaDex; it also works anywhere else on the Tracker!
 
 # The Ratings System
-_(work in progress)_
+
+## Stars and Ratings
+Stars are a way of grading a GachaMon on a simple scale from 1 to 5 stars, with 1-star GachaMons being weak and 5-star GachaMons being quite strong. The number of stars a GachaMon has is determined by its Rating score. The below chart shows the Rating-to-Star conversion table.
+
+| Stars | Rating |
+| :-- | :-- |
+| ⭐⭐⭐⭐⭐+ | 80+ |
+| ⭐⭐⭐⭐⭐ | 67 - 79 |
+| ⭐⭐⭐⭐ | 54 - 66 |
+| ⭐⭐⭐ | 40 - 53 |
+| ⭐⭐ | 25 - 39 |
+| ⭐ | 0 - 24 |
+
+A GachaMon's Rating score is a numerical value calculated from many factors about the Pokémon it's based off of. This includes:
+- It's ability
+- It's moves
+- It's stats (and spread)
+- It's nature
+
+The Rating calculation is also influenced by the active IronMON ruleset being played. For example, an ability that is banned in Kaizo will be worth 0 points towards the GachaMon's Rating. **Note:** The ruleset being applied is automatically determined by the Tracker's New Run profile, but can be adjusted in GachaMon Overlay -> Options.
+
+## Battle Power
+A GachaMon's Battle Power (BP) is a fun stat on the card used exclusively for GachaMon card battling. The higher the BP, the "stronger" the GachaMon.
+
+Battle Power is calculated from a few different factors about the GachaMon:
+- It's stars
+- It's total move power
+- Number of different STAB moves
+- It's nature
