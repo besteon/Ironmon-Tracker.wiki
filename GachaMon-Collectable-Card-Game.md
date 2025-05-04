@@ -94,7 +94,7 @@ The "GachaDex" is essentially a PokéDex but for GachaMon cards. It will record 
 # The Ratings System
 
 ## Stars and Ratings
-Stars are a way of grading a GachaMon on a simple scale from 1 to 5 stars, with 1-star GachaMons being weak and 5-star GachaMons being quite strong. The number of stars a GachaMon has is determined by its Rating score. The below chart shows the Rating-to-Star conversion table.
+**Stars** are a way of grading a GachaMon on a simple scale from 1 to 5 stars, with 1-star GachaMons being weak and 5-star GachaMons being quite strong. The number of stars a GachaMon has is determined by its **Rating** score. The below chart shows the Rating-to-Star conversion table.
 
 | Rating | Stars |
 | :-- | :-- |
@@ -114,7 +114,7 @@ A GachaMon's Rating score is a numerical value calculated from many factors abou
 The Rating calculation is also influenced by the active IronMON ruleset being played. For example, a move or ability that is banned in Kaizo will be worth 0 points towards the GachaMon's Rating. **Note:** The ruleset being applied is automatically determined by the Tracker's New Run profile, but can be adjusted in GachaMon Overlay -> Options.
 
 ## Battle Power
-A GachaMon's Battle Power (BP) is a fun stat on the card used exclusively for GachaMon card battling. The higher the BP, the "stronger" the GachaMon.
+A GachaMon's **Battle Power (BP)** is a fun stat on the card used exclusively for GachaMon card battling. The higher the BP, the "stronger" the GachaMon.
 
 Battle Power is calculated from a few different factors about the GachaMon:
 - It's stars
@@ -129,9 +129,9 @@ Card Version History
 - **Version 1** - The initial release of GachaMon (1st edition!)
 
 ## Ratings Formulas and Calculations
-A GachaMon's Rating score is a complex numerical value determined by many different factors about the Pokémon. In general, if something about a Pokémon is beneficial, it gains points towards its Rating score. If something is helpful or is detrimental, it won't gain any points or may lose points depending on what it is. Exact details about how this is calculated, per card version, can be seen below.
+A GachaMon's Rating score is a complex numerical value determined by many different factors about the Pokémon. In general, if something about a Pokémon is **beneficial**, it gains points towards its Rating score. If something is helpful or is **detrimental**, it won't gain any points or may lose points depending on what it is. Exact details about how this is calculated, per card version, can be seen below.
 
-The base ratings for all moves and abilities are values pre-caluclated by iateyourpie, the creator of IronMON. The formula used to calculate these base ratings is secret and will not be revealed here (or within the Tracker code).
+The **base ratings** for all moves and abilities are values pre-caluclated by iateyourpie, the creator of IronMON. The formula used to calculate these base ratings is secret and will not be revealed here (or within the Tracker code).
 
 \* - Ratings marked with this symbol have been changed in a future GachaMon card version
 
