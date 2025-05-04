@@ -11,6 +11,11 @@
    3. [GachaMon Card Versions](#gachamon-card-versions)
    3. [Ratings Formulas and Calculations](#ratings-formulas-and-calculations)
 
+Share this GachaMon wiki page with this shortened link: 
+```
+https://bit.ly/gachamon
+```
+
 # The Basics
 ## What is GachaMon
 GachaMon is a fun addition to the IronMON Tracker that let's you collect cards for Pokémon that you catch while playing the game. It's not a new game mode or ruleset, but rather a side game that works in the background while you play.
