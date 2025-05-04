@@ -12,7 +12,7 @@
 
 [Stream Connect Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Stream-Connect-Guide)
 
-[GachaMon](https://github.com/besteon/Ironmon-Tracker/wiki/GachaMon-Collectable-Card-Game)
+[GachaMon CCG](https://github.com/besteon/Ironmon-Tracker/wiki/GachaMon-Collectable-Card-Game)
 
 ## Additional Information
 
