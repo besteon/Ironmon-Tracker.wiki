@@ -12,6 +12,8 @@
 ## Introduction to New Runs
 The Ironmon Tracker offers a feature to allow you to quickly load a new game ROM to play, called "New Runs". While this looks like you are "resetting" your game, this process is actually loading up a completely different randomized game ROM. This is especially helpful if you are playing a randomized Pokémon game and want to restart your game to a different randomized ROM with different Pokémon.
 
+**To clarify:** You *never* play the same Ironmon ROM more than once. The "New Run" feature makes a NEW game rom each time.
+
 To trigger a New Run, press the `A + B + Start` buttons all-at-once on your controller. These use the same buttons you mapped in the Bizhawk emulator under Bizhawk -> Config -> Controllers or in mGBA under the Tracker Setup screen on the left sidebar.
 
 ```mermaid
