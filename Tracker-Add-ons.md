@@ -85,6 +85,7 @@ The following extensions have been verified by the Tracker project team.
 | [Name That Pokemon](https://github.com/ratcityretro/NameThatPokemon-IronmonExtension/releases/latest) | ratcityretro | 1.0 | Using a stream command or a redeem, your chat can automatically queue up names for your Pokémon. | [README](https://github.com/ratcityretro/NameThatPokemon-IronmonExtension/blob/main/README.md) |
 | [Faster Battle Intro](https://github.com/mdmurphy2/Ironmon-fastforward/releases/latest) | Subwild | 1.2 | This simple extension fast forwards the battle animation. | [README](https://github.com/mdmurphy2/Ironmon-fastforward/blob/main/README.md) |
 | [Encounter Automation](https://github.com/jciii91/ironmon-encounter-automation/releases/latest) | jciii91 | 1.0 | Automate encounter searching for IronMon players. (Pivot Hunter) | [README](https://github.com/jciii91/ironmon-encounter-automation/blob/main/README.md) |
+| [Safari Info Command](https://github.com/rudypdev/Pivot-IronmonExtension/releases/latest) | rudyp | 1.0 | Adds a Stream Connect command that provides info about the Safari pivot and related items. (FRLG only) | [README](https://github.com/rudypdev/Pivot-IronmonExtension/blob/main/README.md) |
 
 ### Easy Install
 1. Click the Gear icon on the Tracker screen to access the settings, then click the "Extensions" button
