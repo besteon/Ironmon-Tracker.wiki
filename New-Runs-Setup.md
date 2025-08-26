@@ -99,7 +99,7 @@ You will need to provide the Tracker with **all three files** in order for it to
 
 **Setup:**
   1. First, change the New Runs setting (previously labeled as "Quickload") on the Tracker to "Generate a ROM each time". Do this by typing `OPTION "36"` in the command box, or if 36 is no longer correct, use the correct option number surrounded by quotes
-      > ![image](https://user-images.githubusercontent.com/4258818/233691655-80cac42f-84a4-4c90-9d4f-4c69dcb2fdc7.png)
+      > <img width="475" height="429" alt="image" src="https://github.com/user-attachments/assets/71197aa1-c95a-4db7-ba35-79252a686a87" />
   2. Copy & paste the **JAR file** (typically named "PokeRandoZX.jar") from the Randomizer folder into the `quickload` folder
   3. Copy & paste the **GBA ROM file** you want to use for creating a randomized game, and place it into the `quickload` folder
       - Note: Do *not* use an already randomized game ROM
@@ -110,7 +110,7 @@ You will need to provide the Tracker with **all three files** in order for it to
 
 Here is what your `quickload` folder should look like after completing the above steps
 
-   > ![image](https://user-images.githubusercontent.com/4258818/209045164-9f542bdd-2cb8-4a45-b42e-0c77840d924b.png)
+   > <img width="629" height="164" alt="image" src="https://github.com/user-attachments/assets/f01dbcc6-cab3-4247-93ac-4eb820f35d5e" />
 
 ***
 
@@ -132,8 +132,8 @@ You will need to provide the Tracker with all of the randomized game ROM files t
    > ![image](https://user-images.githubusercontent.com/4258818/209045427-00526a12-23bf-4261-93d8-f0cee747a766.png)
 
 **Setup:**
-  1. First, change the New Runs setting on the tracker to "Use premade ROMs". Do this by typing `OPTION "30"` in the command box, or if 30 is no longer correct, use the correct option number surrounded by quotes
-      > ![image](https://user-images.githubusercontent.com/4258818/233691874-383b8687-5d2a-4784-9534-e254ac75406d.png)
+  1. First, change the New Runs setting on the tracker to "Use premade ROMs". Do this by typing `OPTION "35"` in the command box, or if 35 is no longer correct, use the correct option number surrounded by quotes
+      > <img width="475" height="429" alt="image" src="https://github.com/user-attachments/assets/71197aa1-c95a-4db7-ba35-79252a686a87" />
   2. If you haven't already, create a batch of randomized ROMs using the Randomizer program.
   3. Ensure that the ROMs are numbered in sequential order, such as FireRed1.gba, FireRed2.gba, etc
   4. Place all of the ROMs into the `quickload` folder, found in your main Tracker folder
