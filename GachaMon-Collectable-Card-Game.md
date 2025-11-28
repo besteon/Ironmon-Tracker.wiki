@@ -41,8 +41,8 @@ GachaMon cards show cool information about the Pokémon.
 ![image](https://github.com/user-attachments/assets/1783d22a-2e5d-4325-8ae7-21931912c9ab)
 
 The card itself is fairly simple, it shows:
-1. Its **[Star Rating](#todo)**
-2. Its **[Battle Power](#todo)**
+1. Its **[Star Rating](#stars-and-ratings)**
+2. Its **[Battle Power](#battle-power)**
 3. The **Pokémon Image**
 4. Its **Ability**
 5. Its **Name**
