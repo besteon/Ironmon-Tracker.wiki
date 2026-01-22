@@ -4,6 +4,7 @@
 3. [Customize the New Game screen](#customize-the-new-game-screen)
 4. [Animated Pokemon Pop-out](#animated-pokemon-pop-out)
 5. [Connect Tracker to Twitch](#connect-tracker-to-twitch)
+   1. [IronmonConnect Twitch Extension](#ironmonconnect-twitch-extension)
 
 ## Separating the Screens
 If you've been watching other Ironmon streamers, you've most likely seen that they have the tracker screen separated from the game in their stream layout. It isn't possible to separate these natively on the Bizhawk window, however you can separate them in OBS or similar for your layout.
@@ -59,3 +60,11 @@ With Stream Connect, you and your stream viewers can use:
 - **In-Game Events**: Build custom Streamerbot triggers using a Tracker extension to respond to in-game changes, like defeating a Gym Leader
 
 Read more about this feature here: [Stream Connect Guide](https://github.com/besteon/Ironmon-Tracker/wiki/Stream-Connect-Guide)
+
+### IronmonConnect Twitch Extension
+Real-time Pokemon challenge run tracking for streamers and viewers. This Twitch extension adds a cool widget to your stream to automatically display info from the Ironmon Tracker as your play.
+
+- Download: [https://ironmonconnect.com/](https://ironmonconnect.com/)
+
+<img width="376" height="425" alt="IronmonConnect Preview Image" src="https://github.com/user-attachments/assets/c535f319-26a6-44f4-90a5-584201719692" />
+
