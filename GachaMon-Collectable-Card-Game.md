@@ -172,10 +172,13 @@ Release Date: April 12th, 2025
 ### Version 2
 Release Date: _(Planned but not yet released)_
 
+The Rating-to-Star threshold needed for 5+ star has been reduced from 80 points to **77** points.
+
 | New! | Category | Rating Points |
 | :-: | :-- | :-- |
 | ✔️ | Ability Immunity | 0 points for Poison or Steel types |
 | ✔️ | Ability Water Veil | 0 points for Fire types |
 | ✔️ | Ability Magma Armor | 0 points for Ice types |
 | ✔️ | Ability Levitate | 0 points for Flying types |
-| | Move improved by Rock Head | +50% move base rating |
+| ✔️ | Move improved by Rock Head | +50% move base rating |
+| ✔️ | Weather Ball improved by weather Ability | +100% move base rating |
