@@ -181,4 +181,5 @@ The Rating-to-Star threshold needed for 5+ star has been reduced from 80 points 
 | ✔️ | Ability Magma Armor | 0 points for Ice types |
 | ✔️ | Ability Levitate | 0 points for Flying types |
 | ✔️ | Move improved by Rock Head | +50% move base rating |
+| ✔️ | "No Miss" Move improved by Hustle | +50% move base rating |
 | ✔️ | Weather Ball improved by weather Ability | +100% move base rating |
