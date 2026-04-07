@@ -1,4 +1,18 @@
 ## 9.x.x - GachaMon, New Run Profiles, Extensions, & Developer Enhancements
+### Version 9.3.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.3.0)
+- New feature! You can now click on most Trainers to see how many Pokémon they have and their levels
+   - Click on the actual Trainer sprite on the game screen (not the Tracker)
+   - Please note: Some trainer data may be missing for some areas
+   - Big thank you to drumstix576 for this awesome feature!
+- Updated GachaMon to [Version 2](https://github.com/besteon/Ironmon-Tracker/wiki/GachaMon-Collectable-Card-Game#version-2) with a better ratings formula
+   - All newly collected cards will now be v2
+- New option to reveal vanilla game info while playing a non-randomized game (ON by default)
+- Spanish and German language is now reflect on most Tracker screens texts and menus.
+   - Big thank you to Ardaninebula, JogJogi, and SleepyShisha for translations!
+- Added 2 new community rulesets for Survival Revival and Ironmon Journey
+- Fix encounter area data for wild pokemon, fishing, and some trainer locations
+- Added more external developer support for extensions and ROM hacks
+- Better error checking and help messages for setting up New Run profiles
 ### Version 9.2.3 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.2.3)
 - Fixed an issue where the Fairy type wasn't displaying for Nat. Dex coverage calculator
 - Added a [GachaMon Help Wiki](https://github.com/besteon/Ironmon-Tracker/wiki/GachaMon-Collectable-Card-Game) link for learning more about it
