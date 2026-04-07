@@ -103,8 +103,8 @@ The "GachaDex" is essentially a PokéDex but for GachaMon cards. It will record 
 
 | Rating | Stars |
 | :-- | :-- |
-| 80+ | ⭐⭐⭐⭐⭐➕ |
-| 67 - 79 | ⭐⭐⭐⭐⭐ |
+| 77+ | ★ ★ ★ ★ ★ |
+| 67 - 76 | ⭐⭐⭐⭐⭐ |
 | 54 - 66 | ⭐⭐⭐⭐ |
 | 40 - 53 | ⭐⭐⭐ |
 | 25 - 39 | ⭐⭐ |
