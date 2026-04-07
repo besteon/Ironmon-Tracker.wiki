@@ -7,7 +7,7 @@
 - Updated GachaMon to [Version 2](https://github.com/besteon/Ironmon-Tracker/wiki/GachaMon-Collectable-Card-Game#version-2) with a better ratings formula
    - All newly collected cards will now be v2
 - New option to reveal vanilla game info while playing a non-randomized game (ON by default)
-- Spanish and German language is now reflect on most Tracker screens texts and menus.
+- Spanish and German language is now reflected on most Tracker screens texts and menus.
    - Big thank you to Ardaninebula, JogJogi, and SleepyShisha for translations!
 - Added 2 new community rulesets for Survival Revival and Ironmon Journey
 - Fix encounter area data for wild pokemon, fishing, and some trainer locations
