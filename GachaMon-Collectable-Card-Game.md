@@ -170,7 +170,7 @@ Release Date: April 12th, 2025
 | Nature is [detrimental](https://github.com/besteon/Ironmon-Tracker/blob/v9.2.3/ironmon_tracker/data/GachaMonRatingSystem.json#L456-L459) | -1 point |
 
 ### Version 2
-Release Date: _(Planned but not yet released)_
+Release Date: April 6th, 2026
 
 The Rating-to-Star threshold needed for 5+ star has been reduced from 80 points to **77** points.
 
