@@ -1,4 +1,6 @@
 ## 9.x.x - GachaMon, New Run Profiles, Extensions, & Developer Enhancements
+### Version 9.3.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.3.1)
+- Fix several performance issues and text display issues
 ### Version 9.3.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.3.0)
 - New feature! You can now click on most Trainers to see how many Pokémon they have and their levels
    - Click on the actual Trainer sprite on the game screen (not the Tracker)
