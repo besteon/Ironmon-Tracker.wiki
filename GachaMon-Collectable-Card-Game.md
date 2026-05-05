@@ -118,6 +118,8 @@ A GachaMon's Rating score is a numerical value calculated from many factors abou
 
 The Rating calculation is also influenced by the active IronMON ruleset being played. For example, a move or ability that is banned in Kaizo will be worth 0 points towards the GachaMon's Rating. **Note:** The ruleset being applied is automatically determined by the Tracker's New Run profile, but can be adjusted in GachaMon Overlay -> Options.
 
+As you progress through a run, the rating score may change depending on the moves you learn. Orange stars indicate stars that have been gained since the original rating and faded stars indicate stars that have been lost from the original rating.
+
 ## Battle Power
 A GachaMon's **Battle Power (BP)** is a fun stat on the card used exclusively for GachaMon card battling. The higher the BP, the "stronger" the GachaMon.
 
