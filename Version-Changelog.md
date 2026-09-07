@@ -1,4 +1,8 @@
 ## 9.x.x - GachaMon, New Run Profiles, Extensions, & Developer Enhancements
+### Version 9.4.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.4.0)
+- Added an option to choose how the Tracker's Language setting gets used: menus, game stuff, or both
+- Fixed an issue where incorrect data was being displayed under certain conditions when viewing the Previous Log
+- Fixed a trainer id lookup issue for some IronMON ROM hacks
 ### Version 9.3.1 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.3.1)
 - Fix several performance issues and text display issues
 ### Version 9.3.0 - [Release Info](https://github.com/besteon/Ironmon-Tracker/releases/tag/v9.3.0)
