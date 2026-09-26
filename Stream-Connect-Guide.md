@@ -61,7 +61,8 @@ If done correctly, the Tracker should establish a connection after a few seconds
    - If clicking the Connect button still shows a red "X" and **"Offline"**, then the Connection Folder still needs to be "Set".
    - If the status stays yellow **"Online: Waiting for connection..."**, then the Connection Folder is set to the wrong folder, or the Streamerbot application is not currently open and running (try restarting it).
 
-**Note:** By default, the Tracker will automatically try and connect each time it starts up. You can disable this by unchecking the "Auto-connect on startup" option. If you do, however, then the Tracker will not connect when you load a new game through the [New Runs](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup) Tracker feature.
+>[!NOTE]
+>By default, the Tracker will automatically try and connect each time it starts up. You can disable this by unchecking the "Auto-connect on startup" option. If you do, however, then the Tracker will not connect when you load a new game through the [New Runs](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup) Tracker feature.
 
 ![Steam-Connected](https://i.imgur.com/EXqOSyL.png)
 
@@ -141,7 +142,8 @@ This screen shows all available chat commands commands that your stream viewers 
 ![Commands](https://i.imgur.com/Uwp5Uyi.png)
 
 ## Rewards
-> NOTE: Rewards are only available on Twitch.
+>[!NOTE]
+>Rewards are only available on Twitch.
 
 This screen shows all available channel point redeems that your stream viewers can use to interact with the Tracker. The reward description and function is on top (e.g. "Change Tracker Theme"), and the Twitch channel redeem it's linked up to on your channel will be shown below it.
 
