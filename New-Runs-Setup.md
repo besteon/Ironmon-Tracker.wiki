@@ -45,7 +45,8 @@ You will need:
 - Java 64-bit Offline - [Download](https://www.java.com/en/download/manual.jsp)
    - After installing Java, restart your computer.
 
-> Note: If you find the New Run feature doesn't work at all and doesn't even give an error, this is likely because Java is not properly installed. You can check if Java is properly installed by opening a Command Prompt or Terminal window, then entering the following command: `java -version` . It should output some text that includes "Java HotSpot(TM) 64-Bit Server VM (build ##.###.### ...)"
+>[!IMPORTANT]
+>If you find the New Run feature doesn't work at all and doesn't even give an error, this is likely because Java is not properly installed. You can check if Java is properly installed by opening a Command Prompt or Terminal window, then entering the following command: `java -version` . It should output some text that includes "Java HotSpot(TM) 64-Bit Server VM (build ##.###.### ...)"
 
 ## Choose a mode to load a New Run
 To setup the New Runs feature, you'll first need to decide what mode or method that Tracker will use to load the New Run. There are two different ways use it, each requiring it's own setup. You can only have one of these two modes active at any given time, but you can always swap to using the other mode later if you want.
@@ -63,10 +64,12 @@ With this mode you can have the Tracker generate a new randomized ROM for you ea
 
 When used, it will overwrite the current existing generated seed (if it exists) with the new one, backing up the previous seed in the tracker folder.
 
-> Note: Do **NOT** press the New Run button combo if you intend to **continue** a run with a save file. The button combo always creates a **new** seed, it doesn't load your last played game. If you do this by accident, it can cause [this issue](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting#i-loaded-a-save-to-continue-my-run-and-my-pok%C3%A9mons-statsability-are-different).
+>[!CAUTION]
+>Do **NOT** press the New Run button combo if you intend to **continue** a run that is in-progess. The button combo always creates a **new** seed, it does **not** load your last played game. If you do this by accident, it can cause [this issue](https://github.com/besteon/Ironmon-Tracker/wiki/FAQ-&-Troubleshooting#i-loaded-a-save-to-continue-my-run-and-my-pok%C3%A9mons-statsability-are-different). Instead, load the ROM you were last playing by using File > Recent ROM (Bizhawk) or File > Recent (mGBA).
 
 Click on the Gear icon on the Tracker screen to access the settings navigation menu. Click the `New Runs` menu option to be taken to the New Runs Setup screen.
-   > ![SettingsGear](https://user-images.githubusercontent.com/106463662/227988315-89447994-38cb-41e7-bf9d-f58220555371.png)
+
+![SettingsGear](https://user-images.githubusercontent.com/106463662/227988315-89447994-38cb-41e7-bf9d-f58220555371.png)
 
 ![image](https://github.com/user-attachments/assets/c7304ebf-8475-4a72-ab2e-b2d2b739610e) ![image](https://github.com/user-attachments/assets/cf228672-45f8-44ad-9349-450e028080eb)
 
@@ -82,7 +85,8 @@ Click on the Gear icon on the Tracker screen to access the settings navigation m
       - Alternatively, you can make your own Randomizer Settings file and choose that, if you are wanting to use custom settings rather than the regular Ironmon settings
    6. Review the other options, then click "Save" to complete setting up the profile
 
-> With these files, you are essentially asking the tracker "Please randomize this **Source ROM** using this **Randomizer JAR** and applying the settings from this **Settings File** then load the result into my emulator" when you press the set Button combo
+>[!NOTE]
+>In this mode, you are essentially asking the tracker "Please randomize this **Source ROM** using this **Randomizer Program** with the settings from this **Settings File**, then load the resulting randomized ROM into my emulator" when you press the set Button combo
 
 **Usage Notes:**
 - If you use the preloaded Settings files (`.rnqs`) that come with the Tracker, then you must use a matching Randomizer ZX version or higher (`.jar` file)
@@ -109,8 +113,7 @@ You will need to provide the Tracker with **all three files** in order for it to
       - Or you can make your own settings file using the Randomizer program, loading the settings you want, then clicking Save Settings
 
 Here is what your `quickload` folder should look like after completing the above steps
-
-   > <img width="629" height="164" alt="image" src="https://github.com/user-attachments/assets/f01dbcc6-cab3-4247-93ac-4eb820f35d5e" />
+<img width="629" height="164" alt="image" src="https://github.com/user-attachments/assets/f01dbcc6-cab3-4247-93ac-4eb820f35d5e" />
 
 ***
 
@@ -127,9 +130,8 @@ Click on the Gear icon on the Tracker screen to access the settings navigation m
    5. Finally, make sure the ROM you currently have loaded in the emulator is a ROM in this folder. If you're unsure, simply close your current ROM through Bizhawk, then open a ROM from this folder.
 
 ## Premade ROM Batch: mGBA
-You will need to provide the Tracker with all of the randomized game ROM files that you made.
 
-   > ![image](https://user-images.githubusercontent.com/4258818/209045427-00526a12-23bf-4261-93d8-f0cee747a766.png)
+You will need to provide the Tracker with all of the randomized game ROM files that you made/
 
 **Setup:**
   1. First, change the New Runs setting on the tracker to "Use premade ROMs". Do this by typing `OPTION "35"` in the command box, or if 35 is no longer correct, use the correct option number surrounded by quotes
@@ -137,4 +139,5 @@ You will need to provide the Tracker with all of the randomized game ROM files t
   2. If you haven't already, create a batch of randomized ROMs using the Randomizer program.
   3. Ensure that the ROMs are numbered in sequential order, such as FireRed1.gba, FireRed2.gba, etc
   4. Place all of the ROMs into the `quickload` folder, found in your main Tracker folder
+      > ![image](https://user-images.githubusercontent.com/4258818/209045427-00526a12-23bf-4261-93d8-f0cee747a766.png)
   5. Finally, load up the first ROM (smallest number) from among them into your emulator
