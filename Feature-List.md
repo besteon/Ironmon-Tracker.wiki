@@ -15,8 +15,10 @@
 
 **Stat Prediction**: Enemy Pokémon stats are unknown, but you can mark a prediction on whether you think a stat is high/low/neutral by adding a `+`, `-`, or `=` icon to the appropriate stat. This is accomplished on the enemy Pokémon by cycling through the stats with the L button and toggling the prediction with the R button, or by clicking on the box on the tracker screen.
 
-  - Note: If you want to use your controller to toggle stat prediction markers on opponent Pokémon, set "Button Mode" in the in-game options to "LR" to prevent the help menu from displaying.
-  - You may also want to go to Config -> Display -> Window tab -> disable "Allow Double-Click Fullscreen" if clicking the tracker screen for stat marking.
+>[!TIP]
+>If you want to use your controller to toggle stat prediction markers on opponent Pokémon, set "Button Mode" in the in-game options to "LR" to prevent the help menu from displaying (the tracker tries to do this automatically for you, if "Override Button Mode to LR" is enabled under the controls settings).
+>
+>You may also want to go to Bizhawk Config -> Display -> Window tab and disable "Allow Double-Click Fullscreen" to avoid accidentally toggling fullscreen while marking stats on the tracker with clicks.
 
 **Healing items**: The tracker displays the number of healing items on hand in the bag and the total percentage of max HP those items can heal when used on the currently displayed Pokémon.
 
@@ -31,7 +33,8 @@
 **Notes**: Click on the note icon in the bottom bar on the enemy Pokémon view to leave a note about the Pokémon you are facing!
 
 **Survival PokéCenter Heal Tracking**: Enable "Track PC Heals" under [Tracker Setup](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Settings#tracker-setup) to track your remaining PC Heals for Survival Ironmon. The heart icon is a toggle to enable/disable auto-tracking, but you can always use the +/- buttons to manually adjust.
-> ![image](https://github.com/user-attachments/assets/dff9a718-6d4d-4bf9-bd35-e3ea1856d3ae) ![image](https://github.com/user-attachments/assets/6da86830-3491-4bdd-9e66-0fc27956ffb9)
+
+![image](https://github.com/user-attachments/assets/dff9a718-6d4d-4bf9-bd35-e3ea1856d3ae) ![image](https://github.com/user-attachments/assets/6da86830-3491-4bdd-9e66-0fc27956ffb9)
 
 
 
@@ -57,7 +60,7 @@ Customize the way your tracker looks by editing the theme colors for any of it's
   - Want to make a small change, or change everything? Go for it! Changes will save in your Settings.ini file so they persist between play sessions.
   - Got a cool theme you want to share, or want to try using a theme someone else has created? You can use Export and Import to do just that.
 
-   > ![image](https://user-images.githubusercontent.com/106463662/227988969-876da727-868e-4efe-97d9-8341945a6e47.png)
+<img width="440" height="476" alt="image" src="https://github.com/user-attachments/assets/21fd503f-626f-4da8-b01b-9c93aeda4844" />
 
 ---
 
@@ -67,4 +70,4 @@ The Tracker periodically creates temporary savestates to act as restore points y
 
 The restore points are spaced out to try and avoid any performance issues, and are cleared when you load a new seed. If you do experience any performance issues you can toggle the feature off to see if it helps.
 
-> ![image](https://user-images.githubusercontent.com/106463662/227963992-0aaf6375-762f-4398-8dfb-87627a43a539.png)
+![image](https://user-images.githubusercontent.com/106463662/227963992-0aaf6375-762f-4398-8dfb-87627a43a539.png)
