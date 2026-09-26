@@ -17,7 +17,7 @@ As of Tracker v9.4.0, the settings screen contains the following menus:
 | Update | Informs you when an automatic update is available<br />You can also manually check for updates and/or opt-in to dev branch updates |
 | Streaming | Allows you to [customize the new game screen](https://github.com/besteon/Ironmon-Tracker/wiki/Streamer-Setup-Tips#customize-the-new-game-screen), particularly useful for streamers |
 | Extensions | Allows you to manage [Custom Code Extensions](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#custom-code-extensions) |
-| Language | Allows you to manage the tracker's displayed language (WIP) |
+| Language | Allows you to manage the tracker's displayed language (translations are WIP) |
 
 ## Tracker Setup
 - Select an icon set for Pokémon from the available options. Click on the pokémon to cycle through random preview pokémon.
