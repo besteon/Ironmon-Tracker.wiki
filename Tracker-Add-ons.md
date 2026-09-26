@@ -6,7 +6,8 @@ Occasionally a new feature will get added to the Tracker that is either quite la
  - [Custom Code Extensions](#custom-code-extensions)
 
 ## Animated Pokemon Pop-out
-> ![image](https://user-images.githubusercontent.com/4258818/184241184-77186359-247e-422c-ace3-3cd4bf905bf5.png)
+
+![image](https://user-images.githubusercontent.com/4258818/184241184-77186359-247e-422c-ace3-3cd4bf905bf5.png)
 
 ### About
 **Version Compatibility**: v0.6.1+
@@ -50,7 +51,8 @@ This feature add-on allows the Tracker display the lead Pokémon in your party a
 - mGBA's lua scripting does not currently have the functionality to open the 3D model in a pop-out window, instead an `AnimatedPokemon.gif` file will be created in the tracker's folder for the lead Pokémon in your party.
 - You can add this GIF to your stream layout as an `Image Source` in OBS/similar.
 - This GIF will already have a transparent background, so you don't need to worry about Chroma Key filters.
-   > ![image](https://user-images.githubusercontent.com/106463662/209175678-fe5393ef-96fd-4bee-bc3d-ddea69ea9a18.png)
+
+![image](https://user-images.githubusercontent.com/106463662/209175678-fe5393ef-96fd-4bee-bc3d-ddea69ea9a18.png)
 
 ## Custom Code Extensions
 
