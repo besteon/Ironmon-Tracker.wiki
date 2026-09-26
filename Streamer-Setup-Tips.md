@@ -9,7 +9,8 @@
 ## Separating the Screens
 If you've been watching other Ironmon streamers, you've most likely seen that they have the tracker screen separated from the game in their stream layout. It isn't possible to separate these natively on the Bizhawk window, however you can separate them in OBS or similar for your layout.
 
-> Note: the mGBA tracker runs text-based in the mGBA scripting window, so is already separate from the game screen.
+>[!Note]
+>The mGBA tracker runs text-based in the mGBA scripting window, so is already separate from the game screen.
 
 To separate the screens:
 1. Make **two** separate window captures of the Bizhawk window.
@@ -22,7 +23,8 @@ To separate the screens:
 The Tracker includes an "attempts counter" that is incremented automatically when you load a [New Run](https://github.com/besteon/Ironmon-Tracker/wiki/New-Runs-Setup). The counter is a simple way to track how many games, or attempts, you go through.
 
 If this number is ever out of sync or looks wrong for any reason, you can edit it by clicking on the number. A dialog prompt will open asking for a new attempts number.
-   > ![image](https://user-images.githubusercontent.com/4258818/201850592-1d508174-4221-4449-a540-aeff03da91a9.png)
+
+![image](https://user-images.githubusercontent.com/4258818/201850592-1d508174-4221-4449-a540-aeff03da91a9.png)
 
 ### Setup
 1. In OBS or similar streaming software, locate the scene you wish to add the attempts counter to
@@ -40,16 +42,18 @@ Each time you begin a new game, a new game screen is shown on the Tracker with i
 2. Then click the "Streaming" button to access the Streamer Tools page
 3. From here, you can Edit the "Attempts Count" or the "Welcome Message"
 4. Click on the Pokémon icons to change your favorites
-   > ![image](https://user-images.githubusercontent.com/4258818/210155843-3938eb21-e350-458a-bc5a-a98ba06ba4ac.png)
+
+![image](https://user-images.githubusercontent.com/4258818/210155843-3938eb21-e350-458a-bc5a-a98ba06ba4ac.png)
 
 ## Animated Pokemon Pop-out
 This feature add-on allows the Tracker display the lead Pokémon in your party as a 3D animated mode, opened in a separate transparent window. You can add this window as a source to your stream setup and display it anywhere on your overlay.
 
 - Info on downloading and setting up the add-on can be found here:
    - [Download and Setup](https://github.com/besteon/Ironmon-Tracker/wiki/Tracker-Add-ons#animated-pokemon-pop-out)
-> Note: the transparent window only works on Bizhawk, the mGBA implementation instead makes a GIF file in the tracker folder that you can set as an image source
->
-> ![image](https://user-images.githubusercontent.com/4258818/184241184-77186359-247e-422c-ace3-3cd4bf905bf5.png)
+>[!Note]
+>The transparent window only works on Bizhawk, the mGBA implementation instead makes a GIF file in the tracker folder that you can set as an image source
+
+![image](https://user-images.githubusercontent.com/4258818/184241184-77186359-247e-422c-ace3-3cd4bf905bf5.png)
 
 ## Connect Tracker to Twitch
 Stream Connect is a feature of the Ironmon Tracker that allows the Tracker to communicate with external programs, such as Streamerbot. It does so using a custom built network framework.
