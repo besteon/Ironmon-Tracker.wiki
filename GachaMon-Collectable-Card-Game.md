@@ -94,7 +94,8 @@ The "GachaDex" is essentially a PokéDex but for GachaMon cards. It will record 
 - Coll. GachaMon cards are currently in your Collection
 - Completion percentage as the % number
 
-**Note:** You can use the mouse wheel to quickly scroll up-and-down the GachaDex; it also works anywhere else on the Tracker!
+>[!TIP]
+>You can use the mouse wheel to quickly scroll up-and-down the GachaDex; it also works anywhere else on the Tracker!
 
 # The Ratings System
 
@@ -133,7 +134,8 @@ Battle Power is calculated from a few different factors about the GachaMon:
 All GachaMons have a card version associated with them (shown on the single-card view screen). This "version" is similar to printed TCG cards with "1st edition" printings as well as future, revised printings. Different card versions exist because occasionally adjustments or revisions need to be made to how a GachaMon card is created (stars, ratings, bug fixes, etc.). As such, a distinction needs to be made between early cards created with certain Ratings formulas and newer cards created with adjusted Ratings formulas.
 
 Card Version History
-- **Version 1** - The initial release of GachaMon (1st edition!)
+- [**Version 1**](#version-1) - The initial release of GachaMon (1st edition!)
+- [**Version 2**](#version-2) - Tweaks for some specific beneficial/detrimental scenarios
 
 ## Ratings Formulas and Calculations
 A GachaMon's Rating score is a complex numerical value determined by many different factors about the Pokémon. In general, if something about a Pokémon is **beneficial**, it gains points towards its Rating score. If something is helpful or is **detrimental**, it won't gain any points or may lose points depending on what it is. Exact details about how this is calculated, per card version, can be seen below.
